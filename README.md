@@ -1,31 +1,26 @@
 # DaCrew Help Desk · Nocne studio
 
-## DaCrew Help Desk · Windows x64
+## DaCrew Help Desk · BETA-testy 1.2.2 · Windows x64
 
-[Pobierz instalator 1.2.1](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v1.2.1/DaCrew-Setup-BETA-testy-1.2.1-Windows-x64.exe) · [Pierwsze uruchomienie](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v1.2.1/PIERWSZE-URUCHOMIENIE.txt)
+**[Pobierz instalator 1.2.2 (112,4 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v1.2.2/DaCrew-Setup-BETA-testy-1.2.2-Windows-x64.exe)** · [Instrukcja](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v1.2.2/PIERWSZE-URUCHOMIENIE.txt)
 
-### Co się zmieniło
+### Aktualizacja z 1.2.1
 
-- Logowanie YouTube w osobnym oknie Chrome lub Edge. Po wyświetleniu panelu kanału zamknij okno i zaczekaj na weryfikację w DaCrew.
-- Nocne studio z ręcznym sterowaniem nasłuchem na pulpicie, przypomnieniem o rutynie i podglądem OBS z regulacją tempa.
-- W Kontach wybierz przewodnik lokalny albo Grok Bot. Katalog Funkcje udostępnia 57 skrótów z opisami.
-- Pełne AI rozróżnia odpowiedź na inne polecenie, brak zgody, oczekiwanie na transmisję i aktywny nasłuch. Raport narzędzi zależy od danych zwróconych przez bota. Dostęp do konta i zgody potwierdź w Grok Bot.
+Pobierz jeden plik EXE. Zachowaj kopię profilu, zamknij DaCrew również w zasobniku i uruchom instalator. Nie musisz odinstalowywać poprzedniej wersji. W aplikacji 1.2.1 pobieranie znajdziesz w Logi → Pomoc, miejsce na dysku i aktualizacje → Sprawdź GitHub Releases.
 
-### Aktualizacja
+### Od wersji 1.2.2
 
-W starszej aplikacji otwórz Logi → Pomoc, miejsce na dysku i aktualizacje. Sprawdź wydania i pobierz 1.2.1. Automatyczne sprawdzanie przy starcie jest opcjonalne. Instalację zatwierdza użytkownik.
+- DaCrew domyślnie sprawdza aktualizacje przy starcie i zachowuje wcześniejszy wybór użytkownika. Możesz zmienić tę opcję w Kontach lub Logach.
+- Powiadomienie pokazuje numer nowej wersji i rozmiar pliku. „Później” odkłada powiadomienie do kolejnego uruchomienia.
+- Zapisz pracę i wybierz **Pobierz i zainstaluj**. Po weryfikacji pliku program sam się zamknie, zainstaluje aktualizację i uruchomi ponownie. Najlepiej zrobić to poza transmisją.
+- Przy trwającym montażu lub transferze dokończ zadanie i ponów próbę. Brak internetu nie blokuje pracy lokalnej.
 
-- Instalacja na koncie bieżącego użytkownika. Instalator rozpakowuje aplikację bez osobnego programu 7-Zip.
-- DaCrew prosi o zgodę na pobranie brakujących narzędzi. Przed ich użyciem sprawdza sumy kontrolne.
-- Grok Bot → Uruchom test lokalny sprawdza wymianę TXT i MP4, wznowienie oraz lokalne outro na sztucznym nagraniu. Próba symuluje odpowiedź bota. Realna wymiana wymaga oddzielnego połączenia z Grokiem i Dyskiem Google.
-- Zalecana jedna kontrola folderu co 30 minut. Przy braku potwierdzenia przez ponad 35 minut program wstrzymuje transfery.
+### Bezpieczeństwo
 
-Przed aktualizacją zamknij aplikację także w zasobniku i zachowaj kopię profilu oraz poprzedni instalator. Wybierz jeden plik EXE. Przy pierwszym pobraniu narzędzi potrzebujesz internetu oraz około 4 GB wolnego miejsca.
+DaCrew sprawdza podpis Ed25519 wykazu aktualizacji oraz rozmiar i sumę SHA-256 instalatora. Instalator nie ma podpisu Windows Authenticode. SmartScreen może wyświetlić ostrzeżenie. Nie wyłączaj zabezpieczeń Windows.
 
-**Wydanie testowe bez podpisu Windows Authenticode.** SmartScreen może wyświetlić ostrzeżenie. Nie wyłączaj ochrony. W przypadku wykrycia zagrożenia lub niezgodnej sumy przerwij instalację. Podpisany plik dacrew.json służy wyłącznie do sprawdzania aktualizacji w aplikacji.
+SHA-256 instalatora
 
-SHA-256 instalatora (112353062 bajtów)
-
-`a80d1d4e24c17c0280e0b5819ee2917e9f2950a1a17673dbc031ba0a5c17d17c`
+`e798327b60b236403851ccfca63a3a34ad8e126982da85fca6a83bfcf36e2a4a`
 
 [Wszystkie wydania](https://github.com/BombelDaCrew/DaCrew-Updates/releases)
