@@ -1,23 +1,23 @@
 # DaCrew Help Desk · Nocne studio
 
-## DaCrew Help Desk 1.2.6 · Windows x64
+## DaCrew Help Desk 1.2.7 · Windows x64
 
-**[Pobierz instalator EXE (112,4 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v1.2.6/DaCrew-Setup-BETA-testy-1.2.6-Windows-x64.exe)** · [Instrukcja](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v1.2.6/PIERWSZE-URUCHOMIENIE.txt)
+**[Pobierz instalator EXE (112,4 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v1.2.7/DaCrew-Setup-BETA-testy-1.2.7-Windows-x64.exe)** · [Instrukcja](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v1.2.7/PIERWSZE-URUCHOMIENIE.txt)
 
-Wystarczy jeden plik EXE. Po transmisji zrób kopię profilu i zamknij DaCrew również w zasobniku. Uruchom pobrany instalator. Aktualizacje pozostają ręczne. W aplikacji znajdziesz je w **Logi → Pomoc, miejsce na dysku i aktualizacje**.
+**Zmiana prywatności od 1.2.7** — podczas transmisji każdy nowy SHOT, również automatyczny, zleca utworzenie publicznego klipu na Twitchu. Przed włączeniem nasłuchu sprawdź **Shoty → Reguły i skrót**. Jeśli chcesz korzystać wyłącznie z przycisków i skrótu, wybierz **Tylko ręczne → Zapisz reguły**. Wcześniejsze prywatne znaczniki nie są publikowane.
 
-### Studio lokalne z Twitchem
+Wystarczy jeden plik EXE. Po transmisji zrób kopię profilu i zamknij DaCrew również w zasobniku. Uruchom pobrany instalator. Aktualizacje pozostają ręczne. Przy pierwszym uruchomieniu pobranie narzędzi wymaga internetu. Do pracy w studiu wymagane jest konto Twitch. AI jest opcjonalne.
 
-- **Połącz własny kanał Twitch** w zakładce Konta. Jest wymagany do pracy w studiu. Nasłuch, czat, SHOT i montaż działają bez abonamentu AI.
-- Wsparcie AI jest opcjonalne i domyślnie zablokowane. Odblokowanie dotyczy bieżącej sesji i kanału. Wcześniej uruchomione rutyny zewnętrzne zatrzymaj u ich dostawcy.
-- W zakładce **Funkcje** znajdziesz 28 skrótów, w tym 10 modułów twórcy. To reżyserka OBS, komendy głosowe, asystent czatu, strażnik transmisji, raporty, przygotowanie streama, interakcje z widzami, pilot w telefonie, planowanie społeczności i ręczny rejestr finansów w PLN.
-- **Przygotuj stream** sprawdza gotowość. Rozpoczęcie transmisji wymaga potwierdzenia. Przed live przetestuj scenę prywatności i zapis powtórki OBS.
-- Pilot przez QR korzysta z HTTP. Włączaj go wyłącznie w zaufanej sieci prywatnej i nie pokazuj kodu widzom. Opcjonalne tłumaczenia wymagają lokalnej usługi LibreTranslate.
+### Co nowego
+
+- **Shoty** łączą klipy, montaż, publikacje, Twitch i VOD. Po włączeniu nasłuchu program osobno sprawdza potwierdzenie Twitcha i zapis lokalny. Sprawdź uprawnienie `clips:edit` oraz możliwość tworzenia klipów na kanale. Do MP4 włącz bufor powtórek OBS lub archiwizację VOD. Odrzucenie lokalnej kopii nie usuwa publicznego klipu.
+- **Reguły i skrót** pozwalają wybrać klawisze, komendę `!shot`, uprawnienia widzów i reakcje czatu lub streamera. Wyłączenie samych reakcji pozostawia komendy. Sprawdź czas pomijania początku transmisji.
+- **Pulpit i widok kompaktowy** mają szybki dostęp do reżyserki, kontroli transmisji i głośności wybranego źródła OBS. Pilot w telefonie ma pięć zakładek. Korzystaj z niego tylko w zaufanej sieci lokalnej. HTTP nie szyfruje ruchu.
+- **Społeczność** pozwala wpisać osobno pytanie i 2–5 odpowiedzi do ankiety. W **Statystyki → Transmisje live** porównasz 20 wskaźników z czasu działania studia. Część pomiarów wymaga dodatkowych uprawnień.
+- **Logi i raport** zawierają pole „Co nie działa?” przed zapisem raportu JSON lub dziennika TXT. Sprawdź treść przed udostępnieniem. Raport zostaje na komputerze.
 
 Instalator nie ma podpisu Windows Authenticode. SmartScreen może pokazać ostrzeżenie. Pozostaw włączone zabezpieczenia.
 
 SHA-256 instalatora
 
-`8662969421d94ed7e7693675d72744617cd59a253144d1d99a150b13a7e5f1e5`
-
-[Wszystkie wydania](https://github.com/BombelDaCrew/DaCrew-Updates/releases)
+`1d22f007d047c6f4bbdfee37ed0de040a5683a1764d7043264306a98b5f96511`
