@@ -1,12 +1,14 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.4.0 • Windows x64
+## DaCrew Help Desk 2.4.1 • Windows x64
 
-**[Pobierz jeden instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.0/DaCrew-Setup-BETA-testy-2.4.0-Windows-x64.exe)**
+**[Pobierz jeden instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.1/DaCrew-Setup-BETA-testy-2.4.1-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.0/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.0/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.1/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.1/DaCrew-AI-Instrukcja.txt)
 
-**Jeśli korzystasz z zaproszenia, przed aktualizacją poproś o nowy klucz na [Twitchu Bombel_DaCrew](https://www.twitch.tv/Bombel_DaCrew). Stare kody nie działają.**
+**Poprawka logowania.** W wersji 2.4.0 ekran startowy nie reagował na kliknięcia. Zamknij DaCrew i uruchom instalator 2.4.1 na tym samym koncie Windows. Nie odinstalowuj programu. Po aktualizacji wybierz „Zaloguj przez Twitch”.
+
+Jeśli nie masz aktywnej licencji, poproś o zaproszenie na [Twitchu Bombel_DaCrew](https://www.twitch.tv/Bombel_DaCrew). Stare kody sprzed wersji 2.4.0 nie działają.
 
 ### Aktywacja przez Twitch
 
@@ -22,7 +24,7 @@ Manifest aktualizacji jest podpisany kluczem DaCrew. Instalator nie ma podpisu A
 
 SHA-256 instalatora
 
-`49fccc6d9db264191f095031263fb9b941a0c96f44bcd0743fc95cf25ebe550c`
+`57930ec807ea3159e15a649c83970d11c9f8996a668b66d5438dc58943580243`
 
 ### Transmisja i prywatność
 
