@@ -1,22 +1,24 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.4.1 • Windows x64
+## DaCrew Help Desk 2.4.2 • Windows x64
 
-**[Pobierz jeden instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.1/DaCrew-Setup-BETA-testy-2.4.1-Windows-x64.exe)**
+**[Pobierz jeden instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.2/DaCrew-Setup-BETA-testy-2.4.2-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.1/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.1/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.2/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.2/DaCrew-AI-Instrukcja.txt)
 
-**Poprawka logowania.** W wersji 2.4.0 ekran startowy nie reagował na kliknięcia. Zamknij DaCrew i uruchom instalator 2.4.1 na tym samym koncie Windows. Nie odinstalowuj programu. Po aktualizacji wybierz „Zaloguj przez Twitch”.
+**Aktywacja dotychczasowym kodem deweloperskim.** Zaloguj się przez Twitch na właściwe konto. W oknie „Aktywuj licencję” wpisz swój czterocyfrowy kod. Po potwierdzeniu dostęp zostanie przypisany do tego konta. Przy następnym logowaniu wybierz to samo konto Twitch. Zachowaj kod dla siebie. Nie pokazuj go na transmisji.
 
-Jeśli nie masz aktywnej licencji, poproś o zaproszenie na [Twitchu Bombel_DaCrew](https://www.twitch.tv/Bombel_DaCrew). Stare kody sprzed wersji 2.4.0 nie działają.
+Aktywne licencje i zaproszenia DC-… pozostają ważne. Tymczasowe przepustki nie są przywracane. Dostęp administracyjny nadal wymaga potwierdzenia w aplikacji uwierzytelniającej.
+
+**Po aktywacji dostęp jest bezterminowy dla każdego użytkownika.** Opcje „Beta”, „Próbna” i „Godziny” dotyczą wyłącznie ważności niewykorzystanego zaproszenia. Wybierz „Stała”, aby również zaproszenie nie miało daty wygaśnięcia.
 
 ### Aktywacja przez Twitch
 
 Zamknij program również w zasobniku. Zachowaj kopię swojego profilu. Zainstaluj aktualizację na tym samym koncie Windows.
 1. Wybierz „Zaloguj przez Twitch”. Dokończ logowanie w domyślnej przeglądarce. Użyj tego samego konta w DaCrew i w Connect. Potwierdzenie uprawnień do obsługi transmisji w zakładce Konta jest osobnym krokiem.
-2. Przy pierwszej aktywacji użytkownik wkleja jednorazowy klucz DC-… otrzymany prywatnie od twórcy. Kody i przepustki z poprzednich wydań przestały działać w tej wersji. Twórcę znajdziesz na twitch.tv/Bombel_DaCrew. Nie wysyłaj kluczy w raporcie ani na czacie.
+2. Skorzystaj z dotychczasowego kodu deweloperskiego albo z jednorazowego zaproszenia od twórcy. Nie wpisuj tu PIN-u urządzenia. Jeśli masz już przypisany dostęp, aplikacja pominie ten krok.
 3. Na swoim komputerze możesz zaznaczyć „Zaufaj temu urządzeniu” i ustawić własny czterocyfrowy PIN. Pięć błędnych prób usuwa lokalną sesję. Przy problemach zaloguj się ponownie przez Twitch. „Wyloguj i zapomnij urządzenie” usuwa zapamiętane logowanie, nie zwalnia miejsca w licencji.
-4. Na zaufanym urządzeniu, gdy serwer jest niedostępny, podpisane potwierdzenie działa maksymalnie 48 godzin od ostatniej weryfikacji, do końca ważności licencji. Funkcje transmisji wymagają połączenia z Twitch. Blokada online działa przy następnej kontroli, zwykle w ciągu czterech minut. Po cofnięciu licencji program się zamknie.
+4. Na zaufanym urządzeniu, gdy serwer jest niedostępny, podpisane potwierdzenie działa maksymalnie 48 godzin od ostatniej weryfikacji. Po tym czasie połącz się z internetem, aby odnowić potwierdzenie. Funkcje transmisji wymagają połączenia z Twitch. Blokada online działa przy następnej kontroli, zwykle w ciągu czterech minut. Po cofnięciu licencji program się zamknie.
 5. Supabase weryfikuje tożsamość Twitch. Rejestr licencji obejmuje ID użytkownika, nazwę, uprawnienia, losowy identyfikator instalacji oraz czas aktywacji i kontroli. Historia zdarzeń jest czyszczona przy logowaniu po 90 dniach. Aktywacja nie wysyła nagrań ani zawartości czatu.
 6. Właściciel loguje się przez Twitch i potwierdza drugi składnik przy użyciu aplikacji uwierzytelniającej. Pierwszą konfigurację wykonaj poza transmisją. Po połączeniu Connect otwórz Panel administracyjny → Klucze i sesje. Wpisz nazwę i najlepiej liczbowe ID Twitch, wybierz typ, liczbę godzin i urządzeń. Nowy klucz jest widoczny przez 90 sekund. Przekaż go odbiorcy prywatnie. Bez wskazania ID pierwsze konto używające klucza uzyska licencję.
 
@@ -24,7 +26,7 @@ Manifest aktualizacji jest podpisany kluczem DaCrew. Instalator nie ma podpisu A
 
 SHA-256 instalatora
 
-`57930ec807ea3159e15a649c83970d11c9f8996a668b66d5438dc58943580243`
+`f033d4ce5fbb1969fdd968a4942022e50703832d2599ed37142621e1a34ca37c`
 
 ### Transmisja i prywatność
 
