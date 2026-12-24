@@ -1,36 +1,28 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.4.3 • Windows x64
+## DaCrew Help Desk 2.4.4 • Windows x64
 
-**[Pobierz jeden instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.3/DaCrew-Setup-BETA-testy-2.4.3-Windows-x64.exe)**
+**[Pobierz jeden instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.4/DaCrew-Setup-BETA-testy-2.4.4-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.3/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.3/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.4/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.4/DaCrew-AI-Instrukcja.txt)
 
-### Wypróbuj studio bez logowania
+### Wracaj do studia po restarcie
 
-Na ekranie logowania wybierz **Wypróbuj wersję demonstracyjną**. Złap moment przyciskiem SHOT, sprawdź jego ocenę i przytnij przykładowe nagranie. Możesz też uruchomić grę dla czatu i zmienić licznik na nakładce. Demo działa lokalnie na przykładowych danych, bez dostępu do Twojego kanału. Po zamknięciu okna zmiany w demie znikają.
+Zamknij DaCrew również w zasobniku. Zainstaluj aktualizację na tym samym koncie Windows. Jeżeli poprzednia wersja nie zapisała sesji, zaloguj się raz i pozostaw zaznaczone **Zaufaj temu urządzeniu**. Na wspólnym komputerze wyłącz tę opcję. Wybrany PIN nadal obowiązuje. Dostęp do panelu administracyjnego po wznowieniu wymaga potwierdzenia w aplikacji Authenticator.
 
-### Pełna wersja
+- **Ustawienia → Ogólne** pozwalają wylogować się z DaCrew i zapomnieć urządzenie.
+- **Socjalna → Mój profil → Wyloguj Connect** rozłącza zapamiętany czat. Connect po pierwszym połączeniu sam wznawia sesję właściwego konta.
+- **Socjalna → Wszyscy użytkownicy** zawiera profile uczestników Connect. Kliknij kartę lub nick w rozmowie, żeby porównać wyniki, napisać wiadomość prywatną albo dodać znajomego.
+- **Ranking miesięczny** uwzględnia średnią widownię oraz czas streamowania. Wybierz **Dołącz i udostępnij wyniki**. Klasyfikacja zaczyna się po 15 minutach pomiarów Twitcha przy aktywnym DaCrew i Connect. Możesz przeglądać 12 miesięcy. Wyłączenie udziału ukrywa wyniki i zatrzymuje pomiar.
+- **Osiągnięcia** obejmują 144 cele na sześciu poziomach trudności. Zdobądź do 48 odznak i przypnij trzy do profilu.
 
-**Aktywacja dotychczasowym kodem deweloperskim.** Zaloguj się przez Twitch na właściwe konto. W oknie „Aktywuj licencję” wpisz swój czterocyfrowy kod. Po potwierdzeniu dostęp zostanie przypisany do tego konta. Przy następnym logowaniu wybierz to samo konto Twitch. Zachowaj kod dla siebie. Nie pokazuj go na transmisji.
-
-Aktywne licencje i zaproszenia DC-… pozostają ważne. Tymczasowe przepustki nie są przywracane. Dostęp administracyjny nadal wymaga potwierdzenia w aplikacji uwierzytelniającej.
-
-### Aktywacja przez Twitch
-
-Zamknij program również w zasobniku. Zachowaj kopię swojego profilu. Zainstaluj aktualizację na tym samym koncie Windows.
-1. Wybierz „Zaloguj przez Twitch”. Dokończ logowanie w domyślnej przeglądarce. Użyj tego samego konta w DaCrew i w Connect. Potwierdzenie uprawnień do obsługi transmisji w zakładce Konta jest osobnym krokiem.
-2. Skorzystaj z dotychczasowego kodu deweloperskiego albo z jednorazowego zaproszenia od twórcy. Nie wpisuj tu PIN-u urządzenia. Jeśli masz już przypisany dostęp, aplikacja pominie ten krok.
-3. Na swoim komputerze możesz zaznaczyć „Zaufaj temu urządzeniu” i ustawić własny czterocyfrowy PIN. Pięć błędnych prób usuwa lokalną sesję. Przy problemach zaloguj się ponownie przez Twitch. „Wyloguj i zapomnij urządzenie” usuwa zapamiętane logowanie, nie zwalnia miejsca w licencji.
-4. Na zaufanym urządzeniu, gdy serwer jest niedostępny, podpisane potwierdzenie działa maksymalnie 48 godzin od ostatniej weryfikacji, do końca ważności licencji. Funkcje transmisji wymagają połączenia z Twitch. Blokada online działa przy następnej kontroli, zwykle w ciągu czterech minut. Po cofnięciu licencji program się zamknie.
-5. Supabase weryfikuje tożsamość Twitch. Rejestr licencji obejmuje ID użytkownika, nazwę, uprawnienia, losowy identyfikator instalacji oraz czas aktywacji i kontroli. Historia zdarzeń jest czyszczona przy logowaniu po 90 dniach. Aktywacja nie wysyła nagrań ani zawartości czatu.
-6. Właściciel loguje się przez Twitch i potwierdza drugi składnik przy użyciu aplikacji uwierzytelniającej. Pierwszą konfigurację wykonaj poza transmisją. Po połączeniu Connect otwórz Panel administracyjny → Klucze i sesje. Wpisz nazwę i najlepiej liczbowe ID Twitch, wybierz typ, liczbę godzin i urządzeń. Nowy klucz jest widoczny przez 90 sekund. Przekaż go odbiorcy prywatnie. Bez wskazania ID pierwsze konto używające klucza uzyska licencję.
+Do pełnego studia są potrzebne aktywna licencja i powiązane konto Twitch. Bez konta możesz wybrać **Wypróbuj wersję demonstracyjną**. Dostawca logowania może wymagać ponownej autoryzacji po wygaśnięciu lub cofnięciu uprawnień.
 
 Manifest aktualizacji jest podpisany kluczem DaCrew. Instalator nie ma podpisu Authenticode i Windows może wyświetlić ostrzeżenie.
 
 SHA-256 instalatora
 
-`e4b88e4e0cb863d1a5aa364593b1f1dca17836f826a0d9dc605a99d825657dd7`
+`1e3bd7cf66ad8e3c6771270c1b2a42f0c9e73d513cf1d05f09bac4262bcefa46`
 
 ### Transmisja i prywatność
 
