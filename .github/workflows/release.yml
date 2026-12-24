@@ -1,0 +1,218 @@
+name: Windows x64 • DaCrew 2.4.4
+on:
+  push:
+    branches: [stage-2.4.4-verified]
+permissions:
+  contents: read
+env:
+  SETUP: DaCrew-Setup-BETA-testy-2.4.4-Windows-x64.exe
+  SHA: '1e3bd7cf66ad8e3c6771270c1b2a42f0c9e73d513cf1d05f09bac4262bcefa46'
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 14
+    steps:
+      - name: Fetch and verify installer
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          git init -q .
+          git fetch -q --depth=1 "https://github.com/$env:GITHUB_REPOSITORY.git" $env:GITHUB_SHA
+          git -c core.autocrlf=false checkout FETCH_HEAD -- package.01 package.02
+          $out=[System.IO.File]::Create((Join-Path $pwd $env:SETUP))
+          foreach($part in 'package.01','package.02'){
+            $source=[System.IO.File]::OpenRead((Join-Path $pwd $part))
+            $source.CopyTo($out)
+            $source.Dispose()
+          }
+          $out.Dispose()
+          if ((Get-FileHash $env:SETUP).Hash -ne $env:SHA) {throw 'Installer SHA256 failed'}
+          $v=(Get-Item $env:SETUP).VersionInfo
+          if ($v.CompanyName -ne 'DaCrew' -or $v.ProductName -ne 'DaCrew Help Desk') {throw 'VersionInfo'}
+          Write-Host "Windows $([Environment]::OSVersion.Version), $($v.CompanyName), $($v.ProductVersion)"
+      - name: Defender availability and scan
+        shell: pwsh
+        run: |
+          $mp = Get-MpComputerStatus -ErrorAction SilentlyContinue
+          if ($mp.AntivirusEnabled -and $mp.AntivirusSignatureVersion) {
+            Write-Host "Defender signatures $($mp.AntivirusSignatureVersion)"
+            $candidate=Join-Path $env:LOCALAPPDATA $env:SETUP
+            Copy-Item $env:SETUP $candidate
+            $result=& "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -File $candidate
+            $result
+            if ($LASTEXITCODE -ne 0 -or !(Test-Path $candidate)) {throw 'Check Defender result'}
+            if ($result -match 'skipped') {Write-Warning 'Scan skipped on the runner'}
+          } else {
+            "Defender unavailable on hosted image" >> $env:GITHUB_STEP_SUMMARY
+            Write-Host 'No active Defender on this hosted runner'
+          }
+      - name: Install for current user and verify installed files
+        shell: pwsh
+        run: |
+          $d=Join-Path $env:LOCALAPPDATA 'Programs\DaCrew Help Desk'
+          $p=Start-Process ".\$env:SETUP" -ArgumentList '/S' -Wait -PassThru
+          if ($p.ExitCode -ne 0) {throw "Setup $($p.ExitCode)"}
+          $v=(Get-Item "$d\DaCrew Help Desk.exe").VersionInfo
+          if ((Get-FileHash "$d\DaCrew Help Desk.exe").Hash -ne '6c5e608d5ad6aabc47d95d1ff1769187f511c8d25a3c825ea8c06f47a2063391') {throw 'Unexpected Electron hash'}
+          if (Test-Path "$d\DaCrew.portable") {throw 'Unexpected portable install'}
+          if ((Get-FileHash "$d\resources\app.asar").Hash -ne '2b0db8d4ba884dfe53d9a043f6cd29c0a56252610e2573e353fb3bb17185f264') {throw 'ASAR mismatch'}
+          Get-ChildItem $d | Select-Object Name
+          $link=Join-Path ([Environment]::GetFolderPath('Programs')) 'DaCrew Help Desk\Tryb awaryjny.lnk'
+          if (!(Test-Path $link)) {throw 'Missing safe launch shortcut'}
+          $shortcut=(New-Object -ComObject WScript.Shell).CreateShortcut($link)
+          if ($shortcut.Arguments -ne '--safe-mode' -or $shortcut.TargetPath -ne "$d\DaCrew Help Desk.exe") {throw 'Safe launch shortcut mismatch'}
+          $key='Software\Microsoft\Windows\CurrentVersion\Uninstall\DaCrewHelpDeskOffline'
+          $found=$false
+          foreach($view in 'Registry64','Registry32'){
+            $branch=[Microsoft.Win32.RegistryKey]::OpenBaseKey('CurrentUser',$view)
+            $app=$branch.OpenSubKey($key)
+            if ($app) {
+              Write-Host "HKCU $view $($app.GetValue('DisplayName')) $($app.GetValue('Publisher'))"
+              if ($app.GetValue('Publisher') -eq 'DaCrew' -and $app.GetValue('DisplayVersion') -eq 'BETA-testy 2.4.4') { $found=$true }
+            }
+          }
+          if (!$found) {
+            Get-ChildItem 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall' -ErrorAction SilentlyContinue | Where-Object PSChildName -like '*DaCrew*' | Select-Object PSChildName
+            Write-Output 'REGISTRY_PROBLEM=yes' >> $env:GITHUB_ENV
+          }
+          if (!(Test-Path "$d\PIERWSZE-URUCHOMIENIE.txt")) {throw 'Missing guide'}
+          if (!$found) {throw 'Missing publisher'}
+          Write-Host "HKCU and runtime $($v.ProductVersion) OK"
+      - name: Verify the optional local model CPU runtime on Windows
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          curl.exe -fsSL --retry 3 'https://github.com/ggml-org/llama.cpp/releases/download/b13517/llama-b13517-bin-win-cpu-x64.zip' -o cpu.zip
+          if ((Get-FileHash cpu.zip).Hash -ne 'd8922051ffc4eff0dd0cb9a23d2fb511849cc980c830030008da40e889ddeee3') {throw 'Bad runtime hash'}
+          mkdir cpu
+          tar.exe -xf cpu.zip -C cpu
+          if ((Get-FileHash cpu/llama-server.exe).Hash -ne '4695763054e88c8e2b64a5318235fc2a00503f0c069f8328ede8f9870b0652d3') {throw 'Bad server hash'}
+          .\cpu\llama-server.exe --version
+          if ($LASTEXITCODE) {throw 'CPU server failed to start'}
+      - name: Download verified FFmpeg and exercise Windows tar
+        shell: pwsh
+        run: |
+          $a = (Invoke-RestMethod https://api.github.com/repos/FFmpeg-Builds/FFmpeg-Builds/releases/tags/latest).assets | Where-Object name -eq 'ffmpeg-master-latest-win64-lgpl.zip'
+          if ($a.digest -notmatch '^sha256:[a-f0-9]{64}$' -or $a.browser_download_url -ne 'https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-lgpl.zip') {throw 'Invalid asset'}
+          curl.exe -fsSL --retry 2 $a.browser_download_url -o ff.zip
+          if ("sha256:$((Get-FileHash ff.zip).Hash)" -ne $a.digest) {throw 'Bad FFmpeg digest'}
+          $names=@(tar.exe -tf ff.zip | Where-Object {$_ -match '^[A-Za-z0-9_-]+/bin/ff(mpeg|probe)\.exe$'})
+          if ($names.Count -ne 2) {throw 'Unexpected FFmpeg archive'}
+          mkdir media
+          tar.exe -xf ff.zip -C media @names
+          if ($LASTEXITCODE) {throw 'tar error'}
+          (Get-ChildItem media -Recurse -Filter ffmpeg.exe).Directory.FullName >> $env:GITHUB_PATH
+      - name: Synthetic OBS-style MKV to MP4 with sound on Windows
+        shell: pwsh
+        run: |
+          $src=Join-Path $env:RUNNER_TEMP 'Powtórka OBS.mkv'
+          $tmp=Join-Path $env:RUNNER_TEMP 'Zapis tymczasowy.mp4'
+          $final=Join-Path $env:RUNNER_TEMP 'Zapisany shot.mp4'
+          ffmpeg -nostdin -v error -f lavfi -i "color=s=160x90:r=15" -f lavfi -i "sine=frequency=440" -t 5 -c:v mpeg4 -c:a aac $src
+          if ($LASTEXITCODE) {throw 'Fixture creation failed'}
+          ffmpeg -nostdin -v error -i $src -map 0:v:0 -map 0:a:0 -map_metadata -1 -c copy -movflags +faststart $tmp
+          if ($LASTEXITCODE) {throw 'Remux failed'}
+          $v=ffprobe -v error -show_streams -show_format -of json $tmp | ConvertFrom-Json
+          if ($LASTEXITCODE -or 'video' -notin $v.streams.codec_type -or 'audio' -notin $v.streams.codec_type -or [math]::Abs([double]$v.format.duration-5) -gt 0.2) {throw 'Invalid MP4'}
+          Move-Item -LiteralPath $tmp -Destination $final
+          if (!(Test-Path $final) -or !(Test-Path $src)) {throw 'Missing source or result'}
+          Write-Host "MKV to MP4 OK $($v.format.duration)"
+          $picture=Join-Path $env:RUNNER_TEMP 'DaCrew-cover.jpg'
+          ffmpeg -nostdin -v error -i $final -af 'dynaudnorm=f=150:g=7:p=0.90:m=6:r=0.18:b=1' -vn -f null -
+          if ($LASTEXITCODE) {throw 'Audio filter failure'}
+          ffmpeg -nostdin -v error -ss 1 -i $final -frames:v 1 -update 1 $picture
+          if ($LASTEXITCODE -or (Get-Item $picture).Length -lt 100) {throw 'Cover failure'}
+          Write-Host "Audio and cover OK"
+          $replay=Join-Path $env:RUNNER_TEMP 'DaCrew-replay.webm'
+          ffmpeg -nostdin -v error -protocol_whitelist file -sseof -12 -i $src -map 0:v:0 -an -t 12 -map_metadata -1 -vf 'fps=25,scale=960:-2' -c:v libvpx-vp9 -deadline realtime -cpu-used 8 -threads 2 -row-mt 1 -b:v 1900k $replay
+          if ($LASTEXITCODE) {throw 'VP9 unavailable'}
+          $video=ffprobe -v error -show_streams -show_format -of json $replay | ConvertFrom-Json
+          if ($LASTEXITCODE -or 'vp9' -notin $video.streams.codec_name -or 'audio' -in $video.streams.codec_type -or [math]::Abs([double]$video.format.duration-5) -gt 0.2) {throw 'Bad replay'}
+          Write-Host 'Muted VP9 replay OK'
+      - name: Installed app, login gate and rejection of an invalid key before startup
+        shell: pwsh
+        run: |
+          $env:DACREW_SMOKE_PROFILE=Join-Path $env:RUNNER_TEMP 'profile'
+          mkdir $env:DACREW_SMOKE_PROFILE
+          $exe="$env:LOCALAPPDATA\Programs\DaCrew Help Desk\DaCrew Help Desk.exe"
+          ffmpeg -version
+          $p=Start-Process $exe -WorkingDirectory $pwd -ArgumentList '--smoke','--screenshots=report' -PassThru
+          if (!$p.WaitForExit(170000)) {throw 'App timed out'}
+          Write-Host "App exit code $($p.ExitCode)"
+          $r=Get-Content report/raport.json -Raw | ConvertFrom-Json
+          $r | ConvertTo-Json
+          if ($p.ExitCode -ne 0 -or !$r.demoIsolation -or $r.storeEdition -ne $false -or !$r.locked -or !$r.loginClick -or !$r.contactClick -or !$r.rejectedInvalid -or $r.servicesStarted -ne $false) {throw 'Locked startup failed'}
+      - name: Repeat installation and verify uninstall preserves profile
+        shell: pwsh
+        run: |
+          $d="$env:LOCALAPPDATA\Programs\DaCrew Help Desk"
+          $profileDir="$env:APPDATA\DaCrew Help Desk"
+          New-Item -ItemType Directory -Force -Path $profileDir
+          Set-Content "$profileDir\test.txt" 'fixture'
+          $p=Start-Process ".\$env:SETUP" -ArgumentList '/S' -Wait -PassThru
+          if ($p.ExitCode -or !(Test-Path "$d\DaCrew Help Desk.exe")) {throw 'Reinstall failed'}
+          $p=Start-Process "$d\Odinstaluj.exe" -ArgumentList '/S' -PassThru -Wait
+          Start-Sleep 2
+          if (Test-Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\DaCrewHelpDeskOffline') {throw 'Uninstall registry entry left behind'}
+          if ((Test-Path "$d\DaCrew Help Desk.exe") -or (Get-Content "$profileDir\test.txt") -ne 'fixture') {throw 'Uninstall failed'}
+      - name: Verify manual upgrade with the app closed and preserve profile
+        shell: pwsh
+        run: |
+          $d="$env:LOCALAPPDATA\Programs\DaCrew Help Desk"
+          $profileDir="$env:APPDATA\DaCrew Help Desk"
+          curl.exe -fsSL --retry 3 'https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.3/DaCrew-Setup-BETA-testy-2.4.3-Windows-x64.exe' -o prev.exe
+          if ((Get-FileHash prev.exe).Hash -ne 'e4b88e4e0cb863d1a5aa364593b1f1dca17836f826a0d9dc605a99d825657dd7') {throw 'Old installer mismatch'}
+          $p=Start-Process ".\prev.exe" -ArgumentList '/S' -Wait -PassThru
+          $before='0cb8373af966137041ee9738103a718422708cb72b00dd3f54d978b4071aaafb'
+          if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne $before) {throw 'Old installation failed'}
+          Set-Content "$profileDir\test.txt" 'fixture-121'
+          $p=Start-Process ".\$env:SETUP" -ArgumentList '/S' -Wait -PassThru
+          if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne '2b0db8d4ba884dfe53d9a043f6cd29c0a56252610e2573e353fb3bb17185f264') {throw 'Upgrade failed'}
+          if (!(Test-Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\DaCrewHelpDeskOffline') -or (Get-Content "$profileDir\test.txt") -ne 'fixture-121') {throw 'Profile or registration missing'}
+          Start-Sleep 5
+          $found=Get-Process -Name "DaCrew Help Desk" -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq "$d\DaCrew Help Desk.exe" }
+          if ($found) {throw 'Unexpected auto launch'}
+          Write-Host 'Upgrade OK 2.4.3 to 2.4.4, profile preserved, no auto launch'
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Local ClamAV scan of installer and extracted Windows files
+        run: |
+          set -eu
+          git init -q .
+          git fetch -q --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout FETCH_HEAD -- package.01 package.02
+          cat package.01 package.02 > "$SETUP"
+          echo "$SHA  $SETUP" | sha256sum -c
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y clamav
+          for i in {1..20}; do
+            if compgen -G "/var/lib/clamav/main.c?d" >/dev/null && compgen -G "/var/lib/clamav/daily.c?d" >/dev/null; then break; fi
+            sleep 3
+          done
+          if ! compgen -G "/var/lib/clamav/main.c?d" >/dev/null; then sudo freshclam --quiet; fi
+          clamscan --version
+          7z x -opackage "$SETUP" >/dev/null
+          clamscan --max-filesize=500M --max-scansize=1200M -ir "$SETUP" package
+  upload:
+    needs: [windows, scan]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Attach verified files to draft only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git init -q .
+          git fetch -q --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git -c core.autocrlf=false checkout FETCH_HEAD -- package.01 package.02 dacrew.json PIERWSZE-URUCHOMIENIE.txt DaCrew-AI-Instrukcja.txt
+          cat package.01 package.02 > "$SETUP"
+          echo "$SHA  $SETUP" | sha256sum -c
+          echo "e838fbf025605be0cfd122cd274aeed07481745909a90d50ebc6df761df077e9  dacrew.json" | sha256sum -c
+          echo "6af9bf07d3af673157b99319a39a98b9a7a3d9d2ec791937193301e5fb9b670d  PIERWSZE-URUCHOMIENIE.txt" | sha256sum -c
+          echo "cd6e9d11a020dfc6ead762725e9a4310f2a4e73e513310c1bc680c1330875bbe  DaCrew-AI-Instrukcja.txt" | sha256sum -c
+          test "$(gh release view v2.4.4 --repo "$GITHUB_REPOSITORY" --json isDraft -q .isDraft)" = true
+          gh release upload v2.4.4 --repo "$GITHUB_REPOSITORY" "$SETUP" dacrew.json PIERWSZE-URUCHOMIENIE.txt DaCrew-AI-Instrukcja.txt
