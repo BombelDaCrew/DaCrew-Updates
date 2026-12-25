@@ -1,18 +1,18 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.6.1 • Windows x64
+## DaCrew Help Desk 2.6.2 • Windows x64
 
-**[Pobierz instalator EXE (153,6 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.1/DaCrew-Setup-BETA-testy-2.6.1-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.2/DaCrew-Setup-BETA-testy-2.6.2-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.1/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.1/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.2/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.2/DaCrew-AI-Instrukcja.txt)
 
-### Nowości w 2.6.1
+### Nowości w 2.6.2
 
-- Dziewięć sekcji głównych zamiast 22 pozycji. Ctrl + K otwiera wyszukiwarkę. Ulubione i skróty pozostają przypisane do dotychczasowych narzędzi.
-- Nowa **Socjalna** otwiera Tablicę z wpisami, ankietami i kontaktami. Wróć z profilu do rozpoczętego wpisu bez utraty szkicu. Rozmowy prywatne i grupy są nad kanałami. Reakcje i przypinanie znajdziesz pod przyciskiem z trzema kropkami.
-- W **Twórcach** znajdziesz znajomych, ranking i osiągnięcia. W **Ekipie** zaplanujesz stream, zaprosisz uczestników i otworzysz wydarzenia.
-- Pulpit grupuje dodatkowe narzędzia w Akcjach sesji. W **Transmisji** są OBS, Overlay Studio, mikser, głos i pilot. W **Czat i gry → Więcej** znajdziesz m.in. punkty, sklep i bota.
-- Wirtualny profil Pilot_Demo nadal działa offline. Aby korzystać z prawdziwej społeczności, połącz Connect w Socjalnej.
+- **DaCrew Original** zostaje. Zachowaliśmy menu 2.6.1 i rozdzieliliśmy ikony od tekstu na pulpicie. Przycisk **Widok** pozwala zmienić gęstość, szerokość i widoczne sekcje. Dzwonek otwiera powiadomienia i ostatnie narzędzia.
+- **Pulpit → DaCrew Deck** otwiera edytor pilota na komputerze. Dodawaj strony, foldery, wskaźniki i sekwencje akcji. Połącz telefon kodem QR w zaufanej sieci Wi-Fi. Kod realizatora daje dostęp tylko do nakładki i wyników.
+- **Socjalna → Tablica → Znajdź twórcę i obserwuj** działa również bez wpisu danego twórcy. Zdjęcia z Twitcha są widoczne tam, gdzie Connect udostępnia obsługiwany adres.
+- **Control Center** dla uprawnionych osób z Authenticatorem. Właściciel przydziela rangi i wybiera osobno widoczne sekcje oraz dozwolone działania. Finanse i marketing mają rejestry do ręcznej obsługi. Płatności są wyłączone.
+- Widok kafelków i filtry klipów, wyszukiwarka ustawień, ładowanie cięższych narzędzi po otwarciu i ikona DaCrew w pliku programu.
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -26,7 +26,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`b776299a94338177243c1c317d8843c3a10d177a3f4ae055ee78a3d806706a4e`
+`0549f94e621dcb31bdcf5179b67162c5ca1721f6996e5c128e37d4493148d60b`
 
 ### Transmisja i prywatność
 
