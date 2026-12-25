@@ -1,17 +1,17 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.5.1 • Windows x64
+## DaCrew Help Desk 2.6.0 • Windows x64
 
-**[Pobierz instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.1/DaCrew-Setup-BETA-testy-2.5.1-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.0/DaCrew-Setup-BETA-testy-2.6.0-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.1/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.1/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.0/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.0/DaCrew-AI-Instrukcja.txt)
 
-### Nowości w 2.5.1
+### Nowości w 2.6.0
 
-- W menu konta na DaCrew.pl właściciel znajdzie Panel administracyjny. Zmiany e-maila wymagają potwierdzenia przez użytkownika, a poprawiony Twitch wymaga zalogowania do właściwego kanału.
-- W sekcji Moje konto → Bezpieczeństwo można dodać Authenticator. Skonfigurowane konta potwierdzają logowanie kodem z telefonu.
-- Na ekranie startowym przycisk Zobacz ofertę otwiera cennik. Sprzedaż jest wyłączona, dotychczasowe licencje i kody nadal działają.
-- Usunięto opcję powrotu do starego instalatora z dysku.
+- W Socjalnej otwórz **Tablicę**. Dodawaj wpisy, pytania, shoty i ankiety, komentuj, reaguj i zapisuj ulubione treści. Ta sama tablica działa na [DaCrew.pl](https://dacrew.pl/community/) po połączeniu Connect.
+- Szukaj ekipy na stream, zgłaszaj się, zarządzaj składem i dodawaj terminy do kalendarza.
+- Obserwuj twórców i przeglądaj aktywność. Wyróżniliśmy profil twórcy aplikacji bez zmiany punktów w rankingu.
+- Na ekranie startowym uruchom wirtualny profil offline. Przetestuj transmisję i społeczność na fikcyjnych danych, bez Twitcha i publikacji.
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -25,7 +25,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`8f2e74658b44487d76a537527af8962980fe40fc9ae1c4373fa46bd3ccee4de5`
+`98e258d148187030953e2b77425b4b4d4b25fdb2069bf7393f0006a10b050fde`
 
 ### Transmisja i prywatność
 
