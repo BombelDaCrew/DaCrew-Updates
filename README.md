@@ -1,17 +1,18 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.6.0 • Windows x64
+## DaCrew Help Desk 2.6.1 • Windows x64
 
-**[Pobierz instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.0/DaCrew-Setup-BETA-testy-2.6.0-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,6 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.1/DaCrew-Setup-BETA-testy-2.6.1-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.0/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.0/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.1/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.1/DaCrew-AI-Instrukcja.txt)
 
-### Nowości w 2.6.0
+### Nowości w 2.6.1
 
-- W Socjalnej otwórz **Tablicę**. Dodawaj wpisy, pytania, shoty i ankiety, komentuj, reaguj i zapisuj ulubione treści. Ta sama tablica działa na [DaCrew.pl](https://dacrew.pl/community/) po połączeniu Connect.
-- Szukaj ekipy na stream, zgłaszaj się, zarządzaj składem i dodawaj terminy do kalendarza.
-- Obserwuj twórców i przeglądaj aktywność. Wyróżniliśmy profil twórcy aplikacji bez zmiany punktów w rankingu.
-- Na ekranie startowym uruchom wirtualny profil offline. Przetestuj transmisję i społeczność na fikcyjnych danych, bez Twitcha i publikacji.
+- Dziewięć sekcji głównych zamiast 22 pozycji. Ctrl + K otwiera wyszukiwarkę. Ulubione i skróty pozostają przypisane do dotychczasowych narzędzi.
+- Nowa **Socjalna** otwiera Tablicę z wpisami, ankietami i kontaktami. Wróć z profilu do rozpoczętego wpisu bez utraty szkicu. Rozmowy prywatne i grupy są nad kanałami. Reakcje i przypinanie znajdziesz pod przyciskiem z trzema kropkami.
+- W **Twórcach** znajdziesz znajomych, ranking i osiągnięcia. W **Ekipie** zaplanujesz stream, zaprosisz uczestników i otworzysz wydarzenia.
+- Pulpit grupuje dodatkowe narzędzia w Akcjach sesji. W **Transmisji** są OBS, Overlay Studio, mikser, głos i pilot. W **Czat i gry → Więcej** znajdziesz m.in. punkty, sklep i bota.
+- Wirtualny profil Pilot_Demo nadal działa offline. Aby korzystać z prawdziwej społeczności, połącz Connect w Socjalnej.
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -25,7 +26,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`98e258d148187030953e2b77425b4b4d4b25fdb2069bf7393f0006a10b050fde`
+`b776299a94338177243c1c317d8843c3a10d177a3f4ae055ee78a3d806706a4e`
 
 ### Transmisja i prywatność
 
