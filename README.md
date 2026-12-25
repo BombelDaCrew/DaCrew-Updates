@@ -1,24 +1,31 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.5.0 • Windows x64
+## DaCrew Help Desk 2.5.1 • Windows x64
 
-**[Pobierz instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.0/DaCrew-Setup-BETA-testy-2.5.0-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.1/DaCrew-Setup-BETA-testy-2.5.1-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.0/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.0/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.1/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.1/DaCrew-AI-Instrukcja.txt)
+
+### Nowości w 2.5.1
+
+- W menu konta na DaCrew.pl właściciel znajdzie Panel administracyjny. Zmiany e-maila wymagają potwierdzenia przez użytkownika, a poprawiony Twitch wymaga zalogowania do właściwego kanału.
+- W sekcji Moje konto → Bezpieczeństwo można dodać Authenticator. Skonfigurowane konta potwierdzają logowanie kodem z telefonu.
+- Na ekranie startowym przycisk Zobacz ofertę otwiera cennik. Sprzedaż jest wyłączona, dotychczasowe licencje i kody nadal działają.
+- Usunięto opcję powrotu do starego instalatora z dysku.
 
 ### Konto DaCrew przed połączeniem platform
 
 - **Masz dostęp z 2.4.x?** Jeśli nie masz jeszcze hasła DaCrew, [ustaw je na stronie](https://dacrew.pl/odzyskaj/?v=kod2) na tym samym adresie e-mail co wcześniejsze logowanie przez Twitch. Wpisz jednorazowy kod z najnowszej wiadomości. Zachowaj istniejące konto.
-- **Pierwszy raz w DaCrew?** [Załóż konto](https://dacrew.pl/rejestracja/), potwierdź adres e-mail w tej samej przeglądarce i dokończ rejestrację. Do pełnego studia potrzebujesz aktywnej licencji i połączonego Twitcha. Kod dostępu do bety możesz wykorzystać w [Moje konto → Dostęp](https://dacrew.pl/konto/#dostep). Demo działa offline bez logowania. Sprzedaż online czeka na uruchomienie. [Zasady dostępu](https://dacrew.pl/oferta/).
+- **Pierwszy raz w DaCrew?** [Załóż konto](https://dacrew.pl/rejestracja/), potwierdź adres e-mail w tej samej przeglądarce i dokończ rejestrację. Do pełnego studia potrzebujesz aktywnej licencji i połączonego Twitcha. Kod dostępu do bety możesz wykorzystać w [Moje konto → Dostęp](https://dacrew.pl/konto/#dostep). Demo działa offline bez logowania.
 - Zrób kopię profilu, zamknij DaCrew również w zasobniku i zainstaluj na tym samym koncie Windows. Zaloguj się e-mailem i hasłem DaCrew. Na prywatnym komputerze możesz zapamiętać urządzenie. Jeśli masz skonfigurowany Authenticator, zachowaj do niego dostęp.
-- W zakładce **Konta** sprawdź kanał przed połączeniem. Platformy pozostają przypisane po wylogowaniu. Błędne przypisanie może zwolnić administrator. Logowanie do Connect pozostaje oddzielne. Wylogowanie ze strony kończy też sesję Connect w tej przeglądarce.
+- W zakładce **Konta** sprawdź kanał przed połączeniem. Platformy pozostają przypisane po wylogowaniu. Błędne przypisanie może zwolnić administrator. Logowanie do Connect pozostaje oddzielne.
 - Etykiety menu i nagłówki kategorii są widoczne również po odsunięciu kursora. Dostęp do urządzeń i aktywacji znajdziesz na stronie swojego konta.
 
 Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows może wyświetlić ostrzeżenie o nieznanym wydawcy. Nie wyłączaj zabezpieczeń. Aplikacja weryfikuje manifest podpisany kluczem DaCrew.
 
 SHA-256 instalatora
 
-`fbcb983dba3cec158c8ad705739c9550f63ae23aa05aacd7ffa3583f632e1053`
+`8f2e74658b44487d76a537527af8962980fe40fc9ae1c4373fa46bd3ccee4de5`
 
 ### Transmisja i prywatność
 
