@@ -1,28 +1,24 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.4.4 • Windows x64
+## DaCrew Help Desk 2.5.0 • Windows x64
 
-**[Pobierz jeden instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.4/DaCrew-Setup-BETA-testy-2.4.4-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.0/DaCrew-Setup-BETA-testy-2.5.0-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.4/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.4.4/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.0/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.0/DaCrew-AI-Instrukcja.txt)
 
-### Wracaj do studia po restarcie
+### Konto DaCrew przed połączeniem platform
 
-Zamknij DaCrew również w zasobniku. Zainstaluj aktualizację na tym samym koncie Windows. Jeżeli poprzednia wersja nie zapisała sesji, zaloguj się raz i pozostaw zaznaczone **Zaufaj temu urządzeniu**. Na wspólnym komputerze wyłącz tę opcję. Wybrany PIN nadal obowiązuje. Dostęp do panelu administracyjnego po wznowieniu wymaga potwierdzenia w aplikacji Authenticator.
+- **Masz dostęp z 2.4.x?** Jeśli nie masz jeszcze hasła DaCrew, [ustaw je na stronie](https://dacrew.pl/odzyskaj/?v=kod2) na tym samym adresie e-mail co wcześniejsze logowanie przez Twitch. Wpisz jednorazowy kod z najnowszej wiadomości. Zachowaj istniejące konto.
+- **Pierwszy raz w DaCrew?** [Załóż konto](https://dacrew.pl/rejestracja/), potwierdź adres e-mail w tej samej przeglądarce i dokończ rejestrację. Do pełnego studia potrzebujesz aktywnej licencji i połączonego Twitcha. Kod dostępu do bety możesz wykorzystać w [Moje konto → Dostęp](https://dacrew.pl/konto/#dostep). Demo działa offline bez logowania. Sprzedaż online czeka na uruchomienie. [Zasady dostępu](https://dacrew.pl/oferta/).
+- Zrób kopię profilu, zamknij DaCrew również w zasobniku i zainstaluj na tym samym koncie Windows. Zaloguj się e-mailem i hasłem DaCrew. Na prywatnym komputerze możesz zapamiętać urządzenie. Jeśli masz skonfigurowany Authenticator, zachowaj do niego dostęp.
+- W zakładce **Konta** sprawdź kanał przed połączeniem. Platformy pozostają przypisane po wylogowaniu. Błędne przypisanie może zwolnić administrator. Logowanie do Connect pozostaje oddzielne. Wylogowanie ze strony kończy też sesję Connect w tej przeglądarce.
+- Etykiety menu i nagłówki kategorii są widoczne również po odsunięciu kursora. Dostęp do urządzeń i aktywacji znajdziesz na stronie swojego konta.
 
-- **Ustawienia → Ogólne** pozwalają wylogować się z DaCrew i zapomnieć urządzenie.
-- **Socjalna → Mój profil → Wyloguj Connect** rozłącza zapamiętany czat. Connect po pierwszym połączeniu sam wznawia sesję właściwego konta.
-- **Socjalna → Wszyscy użytkownicy** zawiera profile uczestników Connect. Kliknij kartę lub nick w rozmowie, żeby porównać wyniki, napisać wiadomość prywatną albo dodać znajomego.
-- **Ranking miesięczny** uwzględnia średnią widownię oraz czas streamowania. Wybierz **Dołącz i udostępnij wyniki**. Klasyfikacja zaczyna się po 15 minutach pomiarów Twitcha przy aktywnym DaCrew i Connect. Możesz przeglądać 12 miesięcy. Wyłączenie udziału ukrywa wyniki i zatrzymuje pomiar.
-- **Osiągnięcia** obejmują 144 cele na sześciu poziomach trudności. Zdobądź do 48 odznak i przypnij trzy do profilu.
-
-Do pełnego studia są potrzebne aktywna licencja i powiązane konto Twitch. Bez konta możesz wybrać **Wypróbuj wersję demonstracyjną**. Dostawca logowania może wymagać ponownej autoryzacji po wygaśnięciu lub cofnięciu uprawnień.
-
-Manifest aktualizacji jest podpisany kluczem DaCrew. Instalator nie ma podpisu Authenticode i Windows może wyświetlić ostrzeżenie.
+Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows może wyświetlić ostrzeżenie o nieznanym wydawcy. Nie wyłączaj zabezpieczeń. Aplikacja weryfikuje manifest podpisany kluczem DaCrew.
 
 SHA-256 instalatora
 
-`1e3bd7cf66ad8e3c6771270c1b2a42f0c9e73d513cf1d05f09bac4262bcefa46`
+`fbcb983dba3cec158c8ad705739c9550f63ae23aa05aacd7ffa3583f632e1053`
 
 ### Transmisja i prywatność
 
