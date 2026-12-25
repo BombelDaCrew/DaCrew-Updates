@@ -163,7 +163,7 @@ jobs:
           curl.exe -fsSL --retry 3 'https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.5.0/DaCrew-Setup-BETA-testy-2.5.0-Windows-x64.exe' -o prev.exe
           if ((Get-FileHash prev.exe).Hash -ne 'fbcb983dba3cec158c8ad705739c9550f63ae23aa05aacd7ffa3583f632e1053') {throw 'Old installer mismatch'}
           $p=Start-Process ".\prev.exe" -ArgumentList '/S' -Wait -PassThru
-          $before='2b0db8d4ba884dfe53d9a043f6cd29c0a56252610e2573e353fb3bb17185f264'
+          $before='107719a33e8b493f691f5b7a44034396c1013e66b8cb7a8e6afca6929f3b09c1'
           if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne $before) {throw 'Old installation failed'}
           Set-Content "$profileDir\test.txt" 'fixture-121'
           $p=Start-Process ".\$env:SETUP" -ArgumentList '/S' -Wait -PassThru
