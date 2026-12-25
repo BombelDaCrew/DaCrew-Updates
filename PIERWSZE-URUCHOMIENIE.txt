@@ -1,0 +1,393 @@
+﻿DaCrew Help Desk · BETA-testy 2.5.1 · Studio LIVE
+
+DaCrew 2.5.1 · Aktywacja i bezpieczeństwo
+
+Zamknij program również w zasobniku. Zachowaj kopię swojego profilu. Zainstaluj aktualizację na tym samym koncie Windows.
+1. Masz już dostęp z 2.4.x? Otwórz https://dacrew.pl/odzyskaj/ i podaj dotychczasowy adres konta Twitch. Wpisz jednorazowy kod z najnowszej wiadomości DaCrew. Po ewentualnym potwierdzeniu w aplikacji Authenticator ustaw hasło (minimum 12 znaków) i zaloguj się na stronie. Jeśli masz już hasło DaCrew, użyj go od razu. Nie zakładaj drugiego konta.
+   Nowy użytkownik zakłada konto na https://dacrew.pl/rejestracja/, potwierdza e-mail w tej samej przeglądarce, loguje się i kończy rejestrację. Kod z wiadomości o ustawianiu hasła służy wyłącznie do zmiany hasła. Nikomu go nie udostępniaj.
+2. W Moje konto → Dostęp wpisz kod aktywacyjny, jeśli potrzebujesz licencji. W Windows użyj e-maila i hasła z DaCrew.pl. Po aktywacji kliknij „Sprawdź ponownie”. Dopiero potem w zakładce Konta połącz swoje platformy. Zanim potwierdzisz, sprawdź identyfikator. Wylogowanie nie usuwa przypisania.
+3. Na swoim komputerze możesz zaznaczyć „Zaufaj temu urządzeniu” i ustawić własny czterocyfrowy PIN. Pięć błędnych prób usuwa lokalną sesję. Przy problemach zaloguj się ponownie hasłem do DaCrew. „Wyloguj i zapomnij urządzenie” usuwa zapamiętane logowanie, nie zwalnia miejsca w licencji.
+4. Na zaufanym urządzeniu, gdy serwer jest niedostępny, podpisane potwierdzenie działa maksymalnie 48 godzin od ostatniej weryfikacji, do końca ważności licencji. Funkcje transmisji wymagają połączenia z Twitch. Blokada online działa przy następnej kontroli, zwykle w ciągu czterech minut. Po cofnięciu licencji program się zamknie.
+5. Supabase weryfikuje konto DaCrew i potwierdzenie adresu e-mail. Rejestr licencji obejmuje ID użytkownika, nazwę, uprawnienia, losowy identyfikator instalacji oraz czas aktywacji i kontroli. Historia zdarzeń jest czyszczona przy logowaniu po 90 dniach. Aktywacja nie wysyła nagrań ani zawartości czatu.
+6. Właściciel potwierdza drugi składnik w aplikacji uwierzytelniającej. Po połączeniu Connect otwórz Panel administracyjny → Klucze i sesje. Wpisz nazwę licencji, opcjonalne ID DaCrew odbiorcy, ważność kodu i liczbę urządzeń. Bez podanego ID kod aktywuje pierwsza osoba, która go wpisze. Przekaż go prywatnie. Po 90 sekundach kod znika z ekranu. Aby poprawić pomyłkę, wybierz Korekta danych i platform, wskaż błędne powiązanie i podaj powód. Właściciel konta ponownie potwierdza właściwą platformę.
+
+Bezpieczeństwo konta • 2.5.1
+Na DaCrew.pl otwórz Moje konto → Bezpieczeństwo. Zeskanuj kod QR w aplikacji Authenticator i potwierdź sześć cyfr. Nie udostępniaj kodu ani obrazu. Przy zmianie telefonu dodaj nowy przed usunięciem starego. Jeśli administrator poprosił o zmianę adresu, sprawdź propozycję i potwierdź zmianę zgodnie z wiadomościami e-mail. Kod odzyskiwania hasła wpisz na dacrew.pl/odzyskaj/#kod.
+
+DaCrew 2.5.1 · Sesja i społeczność
+
+1. Na prywatnym komputerze po zalogowaniu zostaw włączone „Zaufaj temu urządzeniu i zapamiętaj logowanie”. Sesja jest szyfrowana przez Windows. Po uruchomieniu DaCrew wznowi ją automatycznie. Jeśli ustawisz PIN, aplikacja poprosi o niego. Po aktualizacji ze starszej wersji bez zapisanej sesji zaloguj się jeden raz. Na wspólnym komputerze odznacz zapamiętywanie.
+2. Właściciel potwierdza pierwsze logowanie w Authenticatorze. Po wznowieniu sesji normalnie otworzysz studio. Wejście do Panelu administracyjnego wymaga osobnego potwierdzenia. Po ponad 48 godzinach bez sieci połącz się z internetem. Cofnięcie dostępu, odwołanie sesji przez dostawcę lub usunięcie profilu może wymagać ponownego logowania.
+3. Aby zapomnieć sesję, otwórz Ustawienia → Ogólne → Wyloguj z DaCrew i zapomnij urządzenie. To zamknie program. Logowania do Twitcha, Connect i platform publikacji są osobne. Na wspólnym komputerze rozłącz je przed wylogowaniem.
+4. Po pierwszym połączeniu Connect DaCrew automatycznie wznawia sesję społeczności na tym samym koncie po ponownym uruchomieniu. Aby ją usunąć, wybierz Socjalna → Mój profil → Wyloguj Connect. Socjalna → Wszyscy użytkownicy obejmuje konta, które dołączyły do Connect, także offline. Kliknij kartę albo nick w rozmowie. Na profilu znajdziesz porównanie, osiągnięcia, wiadomość prywatną, zaproszenie do znajomych, alerty, blokadę i link do Twitcha. Mój profil pozwala zmieniać opis i status. Zgłoszenie wiadomości jest dostępne w rozmowie.
+5. Socjalna → Ranking miesięczny → Dołącz i udostępnij wyniki. Od tego momentu miej otwarte DaCrew i połączony Connect na transmisji. Supabase dostaje identyfikator transmisji, kategorię i liczebność widowni. Nie są potrzebne nagrania ani listy widzów. Wyłącz udział, aby zatrzymać pomiar i ukryć wyniki. Zebrana historia pozostaje na koncie. Status Niewidoczny ukrywa obecność, udziałem w rankingu sterujesz osobno.
+6. Wynik to zaokrąglone 100 × (1 + średnia widownia ważona czasem) do potęgi 0,6 × godziny do potęgi 0,4. Minimum klasyfikacji to 15 minut w miesiącu. Remis daje wspólną pozycję. Pomiary korzystają z odczytów klienta Twitch. Aplikacja nie odtwarza historii sprzed włączenia. Dłuższe luki w łączności nie liczą się. Zmiana miesiąca następuje według czasu polskiego. Możesz przeglądać 12 miesięcy.
+7. Socjalna → Osiągnięcia zawiera 144 cele i 48 odznak. Widzogodzina to np. 2 widzów przez pół godziny. Postępy są sumowane przez kolejne miesiące. Wybierz Odznaki i Przypnij do profilu. Aby zmienić komplet, odepnij jedną z maksymalnie trzech odznak. Edycja dostępna jest tylko na swoim profilu.
+
+DaCrew 2.5.1 · Licznik przekleństw i wygląd nakładki
+
+1. W Overlay Studio wybierz „＋ Przekleństwa”, potem „Włącz nakładkę” lub „Zastosuj zmiany”. Dodaj źródło przeglądarkowe DaCrew do OBS tylko raz. Zapisany układ z poprzedniej wersji nie dostaje nowej warstwy bez Twojej decyzji.
+2. Podczas transmisji włącz nasłuch dźwięku z gotowym modelem Whisper. Wybierz mikrofon, aby ograniczyć zliczanie do jego wejścia. Przy nasłuchu Twitch liczy się cały miks, także rozmówcy. Licznik pomija czat. Rozpoznanie trwa kilka sekund i może się mylić. Ochrona prywatności lub wyłączenie całej nakładki wstrzymuje automat. Ukrycie pojedynczej kopii nie zatrzymuje liczenia.
+3. W panelu licznika włącz lub wyłącz słownik, dodaj własne słowa i wyjątki po przecinku. Test zdania sprawdza słownik bez zmiany wyniku. Zastosuj zmiany. Kopie i cel „Przekleństwa” używają tej samej liczby. Skoryguj ją przyciskami −1, +1 lub Reset. Nowy live domyślnie zeruje wynik. Możesz to wyłączyć.
+4. Wybierz warstwę i rozwiń „Kolory i czcionka”. Dopasuj kolory, krój, grubość, wielkość, wyrównanie i obramowanie. Rozmiar tekstu jest ograniczony dostępnym miejscem. Własne pliki fontów sprawdź w OBS. Styl można zastosować grupowo i cofnąć przed zapisaniem. Kliknij „Zastosuj zmiany”, aby wysłać projekt do OBS.
+
+DaCrew 2.5.1 · Skróty klawiszowe i gry widzów
+
+1. Połącz Twitch. Wejdź w Ustawienia → Skróty klawiszowe. Wyszukaj „Powtórka ostatniej akcji”, kliknij Przypisz i naciśnij wybrany klawisz, np. Z. Wybierz zasięg i kliknij Zapisz skróty. Z jest wyłącznie przykładem. Nowe pozycje są puste. Poprzednie skróty SHOT i decku mają osobne ustawienia.
+2. W DaCrew działa w aktywnym oknie i pomija pola do wpisywania tekstu. Globalny działa też w tle, również wtedy, gdy piszesz w innych aplikacjach. Może przejąć klawisz gry. Do takich zastosowań wybierz kombinację z Ctrl, Alt lub Shift albo klawisz funkcyjny. Esc przerywa przypisywanie. Usuń i Zapisz skróty zwalnia klawisz. Przypisania zapisują się osobno dla kanału.
+3. Wiersz opisuje działanie. Powtórka ostatniej akcji wysyła końcówkę bufora OBS na nakładkę widzów. Wymaga działającego bufora powtórek i źródła DaCrew w OBS. Osobno można przypisać zatrzymanie powtórki. SHOT tworzy publiczny klip Twitch. Makra mogą zawierać SHOT. Skróty opisane jako „Otwórz panel” prowadzą do odpowiedniego miejsca, gdzie wybierasz szczegóły. Same nie zatwierdzają publikacji ani usuwania. Aby odświeżyć sceny, połącz OBS, odśwież źródła w Reżyserce i wczytaj listę skrótów ponownie.
+4. W Overlay Studio dodaj raz źródło przeglądarkowe DaCrew do OBS i pozostaw je aktywne. Otwórz Czat i interakcje → Gry. Włącz gry, zapisz ustawienia i w czasie live z działającym czatem rozpocznij rundę. Domyślna automatyka pokazuje brakujące warstwy gry na czas rundy i wygasza je po zakończeniu. Wynik może pozostać przez 8 sekund. Koło, boss i pojedynki mają własne czasy. Ręczne warstwy zachowują ustawioną widoczność. Prywatność i główny wyłącznik źródła mają pierwszeństwo.
+5. Nowe gry i komendy widza
+• Szybkie liczenie oraz Następna liczba — !wynik 42.
+• Rozsypanka i Wspak — !haslo słowo.
+• Pamięć — zapamiętaj 5 cyfr i po zniknięciu kodu wyślij !kod 12345.
+• Sejf — !kod 123, zakres 100–999. Podpowiedź wskazuje liczbę cyfr na właściwych miejscach.
+• Najbliżej celu — !liczba 250, zakres 1–1000. Liczy się pierwszy typ. Przy równej odległości wygrywa wcześniejszy.
+• Przeciąganie liny — !lewo lub !prawo. Wybór strony obowiązuje do końca rundy. Wygrywa strona, która osiągnie cel lub prowadzi po upływie czasu.
+• Maszynista — !pisz i trzy słowa z ekranu.
+• Po stronie większości — !strona A albo !strona B. Jeden głos na widza. Remis bez nagród.
+
+W grach indywidualnych zwycięzca dostaje 10 pkt, a w nowych grach zespołowych każda osoba ze zwycięskiej strony po 5 pkt. Przy ręcznym przerwaniu rundy nagród za nią nie ma. Do samych gier wystarczy odbiór czatu i nakładka. Wysyłanie przez bota wymaga osobnego włączenia.
+
+DaCrew 2.5.1 · Czat i interakcje
+1. Otwórz Gry. Włącz obsługę gier i zapisz ustawienia. W trakcie live przy połączonym czacie wybierz rundę. Pytanie i hasło rozdziel znakiem |. Sprawdź propozycję lokalnego modelu przed zapisaniem. Słowo korzysta z pierwszej pary. W OBS umieść warstwę quizu i wynik gry.
+2. Bot i komendy. Publikowanie wiadomości przez bota jest domyślnie wyłączone. Wybierz konto, sprawdź uprawnienia i zapisz. Osobne konto potwierdź w przeglądarce. Odpowiedzi są ograniczane, część może być pominięta. Ogłoszenia ankiet mają osobny przełącznik. Nie wpisuj sekretów. Komendy gier znajdują się pod panelem rund.
+3. Ankiety pozwalają głosować numerami opcji. W trybie wielokrotnym każdy numer liczy się raz na widza. Punkty i sklep zawierają listę zamówień. Odrzucenie zwraca punkty raz. Punkty są wirtualne. Widzowie pokazują odznaki i rankingi. Zapamiętanie treści publicznego czatu wymaga osobnego włączenia. Poinformuj widzów. Wyłącz zapis i zapisz ustawienia, aby usunąć ostatnie wiadomości z bieżącego profilu gier.
+4. Współpraca → Wspólny stream. W pokoju spotkania gospodarz rozpoczyna DaCrew Party. Podaj wynik lub policz unikalnych autorów odpowiedzi w oknie 45 wpisów i potwierdź sumę. Ostatni wynik zastępuje poprzedni, historia obejmuje 500 zdarzeń. Multi-SHOT jest niezależny i wymaga zgody.
+5. Connect ma wbudowane połączenie z serwerem. Nie zakładaj konta Supabase. Przeczytaj zasady, połącz ten sam Twitch i pozwól przeglądarce wrócić do aplikacji. Jeśli połączenie nie działa, sprawdź sieć i zgodność konta, a potem ponów logowanie. Przypięcie zapamiętuje na komputerze wyłącznie numer wiadomości i działa dla wczytanej historii.
+
+DaCrew 2.5.1 · skrócony przewodnik
+
+To wydanie działa lokalnie z podłączonym kontem Twitch. Nie podawaj nikomu klucza dostępu. Po zalogowaniu do DaCrew połącz Twitch w zakładce Konta. Menu jest podzielone na sekcje. Kliknij nagłówek, aby zwinąć grupę.
+
+Na żywo
+1. Otwórz Reżyserkę OBS, sprawdź połączenie, mikrofon i bufor. Włącz kontrolę obrazu w ustawieniach strażnika. Alerty zależą od danych OBS, sygnału mikrofonu i dostępności sieci.
+2. W zakładce Głos i pilot połącz telefon z aplikacją w sieci lokalnej. Edytuj pozwala przesuwać kafelki, zmieniać ich wysokość i szerokość. Pilot przechowuje układy według gry w pamięci przeglądarki. Używaj zaufanej sieci.
+3. AI i reguły → Automatyzacje. Dodaj do 6 warunków oraz 6 akcji na regułę, kolejność wyznaczasz kliknięciami. Ustaw próg 1–9999, opóźnienie 0–120 s, a dla dźwięku pad 1–64. Wypróbuj, zaznacz aktywność i zapisz. Próba nie uruchamia OBS. W regułach tego edytora znacznik pozostaje prywatny. Przykład – po 12 wiadomościach w ciągu 15 sekund zapisz znacznik i wyświetl alert. Limit 20 reguł. Tryb prywatny i AFK zatrzymują działanie.
+
+Po transmisji
+1. Klipy i montaż → Po transmisji → AI Coach. Wybierz zakończony live. Porównaj ciszę, pytania, aktywność i momenty. Sugestie wyliczają reguły na podstawie zapisanych pomiarów.
+2. W Kompilacjach wybierz format, wygeneruj propozycję i ustaw kolejność. Zatwierdź 2–12 różnych własnych montaży pionowych z rozpoznanym outro. Wspólne filmy oznacz w tytule słowem Multi. Gotowy eksport ma jedno outro. Publikacja pozostaje osobną decyzją.
+3. W Montażu dobierz drugi plik wideo z dysku za zgodą jego twórcy. Użyj Dopasuj po dźwięku i sprawdź przesunięcie w podglądzie. Dwie ścieżki muszą mieć wspólny sygnał audio, inaczej wpisz różnicę ręcznie. Podpisy wpisuj jako dwa nicki Twitch rozdzielone przecinkiem. Zaznaczenie mocniejszej reakcji zmienia kolejność obrazów na podstawie skoków głośności. Dźwięk filmu pochodzi z pierwszego pliku.
+4. W Laboratorium AI włącz pomiary Twitch, pamięć i naukę w aktywnym profilu. Uruchom program w oknach obserwacji po 24 h i 7 dniach. Od 8 porównywalnych przykładów z jednej gry korekta uwzględnia wyniki podobnych momentów. Nie zastępuje ręcznych ocen.
+5. Odrzuć usuwa po potwierdzeniu rozpoznany plik źródłowy MP4 DaCrew. Po skasowaniu nie można cofnąć usunięcia. Współdzielone pliki i zewnętrzne oryginały pozostają na dysku. Starsze kopie wymagają sprawdzenia ścieżki. Zdjęcie z kolejki zachowuje materiał. Gotowe montaże usuwa się osobno w Gotowych kopiach lokalnych. Publikacje Twitch pozostają nienaruszone.
+
+Po połączeniu Connect
+• Socjalna → Zgłoś. Zobacz, jaka wiadomość i opis trafią do administracji. Dowód pozostanie po skasowaniu wpisu. Moje sprawy zawierają decyzje i odwołania. Panel administratora pokazuje publiczne wypowiedzi i zgłoszone fragmenty prywatne.
+• Logi i raport → Podgląd zgłoszenia przez czat. Sprawdź do 500 znaków opisu i maksymalnie 8 ostatnich ostrzeżeń lub błędów bieżącej sesji. Zatwierdź tylko po sprawdzeniu treści. Trafi do prywatnej rozmowy z Twórcą i zgłoszenia. Zapis raportu lokalnego działa osobno.
+• Współpraca → Twórcy. Widoczność, liczby shotów oraz montaży są opcjonalne. Wyszukiwanie i zaproszenia działają wśród użytkowników Connect. W bibliotece udostępniaj ustawienia po podglądzie. Import zastępuje ustawienia wybranej kategorii. Osobno są pomysły, głosy i ankiety.
+• Wspólny stream. Ustal termin ze znajomymi i dołącz do pokoju. Każdy osobno aktywuje Multi-SHOT na swoim live. Przycisk lub pilot przekazuje ekipie znacznik. Może to utworzyć PUBLICZNY klip na każdym uzbrojonym kanale. Automatyczny odbiór wymaga aktywnej transmisji, internetu i braku ochrony. Znaczniki starsze niż 6 sekund i próby w ciągu minuty od poprzedniego Multi-SHOT są pomijane. Zweryfikuj wyniki w Klipach. Współdzielenie obejmuje wybrane linki Twitch, dane sesji i zmiany liczników. Surowe MP4 do montażu przekaż za zgodą poza aplikacją. Widz może zaproponować wyzwanie przez !wyzwanie tekst. Streamer zatwierdza treść.
+• Panel administracyjny jest dostępny dla właściciela. Właściciel zatwierdza logowanie drugim składnikiem.
+
+Socjalna → DaCrew Connect
+
+1. Połącz swoje konto Twitch w zakładce Konta. Otwórz Socjalna. Przeczytaj informację o danych, zaznacz zgodę i potwierdź to samo konto Twitch w przeglądarce. Nie przekazuj klucza aplikacji nikomu na czacie. Jeśli pojawia się „Serwer Connect nie jest skonfigurowany”, nie masz jeszcze połączenia z usługą. Pozostałe narzędzia DaCrew działają niezależnie od niej.
+2. W Rozmowach wybierz kanał. Ogólny jest wspólny dla wszystkich uczestników Connect. Ogłoszenia publikuje wyłącznie Twórca. Enter wysyła wiadomość, Shift+Enter zaczyna nowy wiersz. Możesz odpowiedzieć, dodać reakcję, poprawić lub usunąć własny tekst. Wysyłka jednej wiadomości ma limit 2000 znaków.
+3. W Znajomych wyszukaj nick i wybierz Napisz, by otworzyć prywatną rozmowę. Aby utworzyć grupę, dodaj od 2 do 15 wzajemnych znajomych. Dostęp do historii prywatnej grupy w aplikacji mają jej członkowie. Opcja Wycisz nie ukrywa treści. Blokada uniemożliwia obustronną wymianę prywatnych wiadomości i ukrywa wpisy zablokowanego użytkownika.
+4. Powiadomienia → Blokuj wyskakujące wiadomości ogranicza alerty podczas live Twitch lub transmisji OBS oraz przy niepewnym statusie Twitch. To ustawienie i zasłanianie wiadomości prywatnych są domyślnie włączone. Licznik działa nadal. Opcje alertów Windows i udostępniania gry oraz widowni są domyślnie wyłączone. Profil Nie przeszkadzać wycisza alerty. Po odsłonięciu prywatnej rozmowy jej treść może być widoczna przy przechwytywaniu ekranu w OBS.
+5. Otwórz dodatkowe opcje pod polem wiadomości. Wybierz publiczny shot Twitch, zaproponuj rajd, dodaj termin lub wstaw opis ustawień AI albo układu Overlay. Sprawdź treść przed wysyłką. Opisy służą do ręcznego odtworzenia ustawień. Program nie uruchamia rajdu, nie publikuje filmu i nie przesyła plików z komputera. Wydarzenia pokazują zaproszenia z Twoich rozmów. Reakcja ✅ oznacza udział. Inna reakcja zastępuje ją.
+6. Connect przechowuje wiadomości, relacje i profil na serwerze Supabase. Usługa uwierzytelniająca może otrzymać adres e-mail z Twitcha. Inni uczestnicy widzą nick, awatar, opis, status i dane udostępnione przez Ciebie. Wiadomości prywatne mają kontrolę dostępu na serwerze, bez szyfrowania end-to-end. Administrator bazy ma dostęp do zapisanych danych. Mój profil → Wyloguj Connect odłącza tę instalację i zachowuje historię. Klucz deweloperski służy wyłącznie do lokalnego uruchomienia DaCrew.
+
+Laboratorium AI
+
+1. Otwórz AI i reguły → Laboratorium AI. Zostaw włączoną pamięć bieżącego profilu. Po live wskaż własne nagranie z dysku do 24 godzin. Próbę uruchamiaj na materiale spoza treningu. Ustawienia mowy wymagają lokalnego Whisper. Porównanie korzysta z obrazu, dźwięku i opcjonalnie polskiej mowy. Nie odtwarza historii czatu, sygnałów OBS ani limitów publikacji. Nie zapisuje shotów na Twitchu.
+2. Wybierz bazę i profil, profil i model próbny albo profil bez i z filtrem podobnych reakcji. Warianty korzystają z tych samych próbek. Filtr obniża punktację przy powtarzalnych sygnałach w ciągu 30 s i typowym tle. Osobno włącz go w pamięci streamera dla kolejnych transmisji. Próba sama nie zastępuje aktywnego modelu. Przy zgodnych wagach wyniki mogą być identyczne.
+3. Zostaw program otwarty. Obliczenia wykonuje CPU. Postęp wraca po restarcie z ostatniej zapisanej porcji tego profilu. Podczas live próba czeka. Nie przenoś pliku ani modelu. Wstrzymaną próbę wznów przyciskiem. Jeśli chcesz zmienić nagranie, zapisz raport i usuń próbę. Oryginał pozostanie na dysku.
+4. Otwórz podgląd i kliknij czas, aby obejrzeć fragment z kontekstem. Jeśli kodek nie działa w podglądzie, otwórz oryginał w swoim odtwarzaczu. Ukryj oceny A i B. W filtrze Wszystkie oceń też momenty pominięte przez oba warianty, potem sprawdź Różnice. Trafność mierzy udział dobrych w ocenionych wyborach. Wykryte z dobrych mierzy udział znalezionych wśród oznaczonych przez Ciebie jako trafione. Pomiń i brak oceny nie zaniżają wyniku. CSV zapisuje sekundy, punkty, decyzje i oceny bez treści nagrań. Użyj nowej nazwy pliku.
+5. Po analizie możesz zatwierdzić do 100 ostatnich ocenionych okien jako przykłady. Włącz naukę, pamięć i wpływ przykładów. To dostrojenie profilu. Trening próbny uruchamia się osobno. Przyczyny Za późny początek i Brak kontekstu słabiej wpływają na wybór niż odrzucenie samego zdarzenia. Cofanie w profilu przywraca poprzedni stan. W sekcji Po transmisji możesz też oceniać decyzje z dostępnymi pomiarami live.
+6. Pamięć streamera przyjmuje frazy i wskazówki montażu do 220 znaków w każdym polu. Używaj dosłownych wyrażeń i poleceń z pomocy AI. Opcjonalne pomiary wyświetleń własnych klipów Twitch działają przy otwartej aplikacji. Okna odczytu od 1 h, 24 h i 7 dni trwają dodatkowe 20% danego okresu. Brak odczytu pozostaje luką. Wyniki według długości i rodzaju momentu opisują tę próbę, bez danych z innych serwisów.
+7. Studio LIVE → Warsztat pokazuje wyróżnienia, raport wydajności oraz wyniki kontroli MP4. Do kompilacji przygotuj co najmniej dwa różne pionowe montaże z oznaczonym czasem outro. Dostępne są minuta z ostatniej transmisji z ujęciami, poziomy film YouTube z bocznymi pasami oraz poprzedni miesiąc. Wariant minutowy wymaga dwóch ujęć mieszczących się razem w 59,7 s z ostatnim outro. Pierwszeństwo mają zwycięzcy głosowań. Automatyczne kompilacje są opcjonalne i lokalne. Sprawdź wynik w bibliotece przed publikacją.
+8. Kontrola po live sprawdza zapisane w ostatniej dobie MP4. Gdy źródło jest niedostępne lub niepełne, program może odzyskać osobną kopię z dostępnego VOD przy aktywnym odzyskiwaniu. Sprawdź ostrzeżenia o ciszy i czarnym obrazie. Bezpieczne położenie napisów szacuje gęstość detali na próbkach. Obejrzyj podgląd. Creator Studio → Gra oferuje opcjonalny tryb oszczędny wybranej gry z rzadszym OCR. Ustaw źródło i przetestuj rozpoznawanie.
+9. Głos i pilot. Po wybudzeniu użyj „czy wszystko działa”, „ilu przybyło widzów”, „zostaw tylko najlepsze akcje”, „ten shot był słaby” (3/10), „takie momenty lubię” (9/10), „przygotuj trzy najlepsze klipy” (kolejka) lub „nie pokazuj tego na powtórkach” (stop i blokada powtórek przez 15 s). Oceny możesz poprawić ręcznie. Blokada powtórki nie usuwa klipu Twitch.
+10. Menu ma pięć zwijanych grup. Kliknij tytuł, by schować grupę. Aktywna pozycja pozostaje dostępna. Użyj Ctrl+K do wyszukiwania.
+
+Studio LIVE → Warsztat
+
+1. Wybierz zdarzenie, częstotliwość i kroki. Włącz makro, uruchom próbę i zapisz. Próba odtwarza przykładowe zdarzenia bez połączenia z OBS i bez publikacji. Jest jedno makro na kanał. Krok SHOT wymaga uzbrojenia na każdej transmisji, włączonego automatu i wyłączenia Obserwatora. Tworzy publiczny klip Twitch. Kolejka wymaga wcześniejszego kroku SHOT. Sprawdź Logi, jeśli któryś krok został pominięty.
+2. Wybierz 2–5 potwierdzonych klipów z bieżącej transmisji, rozpocznij głosowanie, skopiuj listę i wklej na czat. Widz wpisuje !hit 1 lub inny numer z listy. Liczy się ostatni głos. Wynik trafia do znaczników.
+3. Kompilacja tygodnia łączy 2–3 różne gotowe pionowe montaże z poprzedniego tygodnia od poniedziałku do niedzieli. Wymaga rozpoznanego czasu outro. Włącz automat i pozostaw aplikację otwartą poza transmisją albo kliknij Przygotuj teraz. Plik zostaje lokalnie.
+4. Historia ustawień zawiera 20 ostatnich kopii konfiguracji Studio LIVE. Przywrócenie wymaga ponownego uzbrojenia makra.
+5. W Montażu zaznacz warianty A, B lub C. Po przerwaniu serii w tym samym edytorze wybierz Wznów brakujące bez zmiany parametrów. Nowa seria może utworzyć kolejne pliki.
+6. W AI włącz pamięć, naukę i wpływ przykładów. W Obserwatorze oceń też momenty do 1,5 punktu poniżej progu. Po live rozwiń Trening modelu selekcji i wybierz Trenuj z ocen LIVE. Potrzeba minimum trzech transmisji, 8 przykładów treningowych i 2 kontrolnych, w obu grupach z dobrymi i słabymi momentami. Sprawdź błąd, pominięcia i fałszywe alarmy przed zastosowaniem. W Treningu wyboru sprawdzisz też czasy obliczeń z bieżącej sesji.
+
+Studio LIVE → Inteligentne studio
+
+1. Wybierz limit i kliknij „Zapisz ustawienia”. Domyślnie automat wybiera do 10 akcji w ruchomym oknie 4 godzin. Pozostałe profile dają 5, 20, 35, własny limit 1–120 albo brak ograniczenia liczby. Odstęp rośnie przy podobnych akcjach. Opcjonalny wyjątek Golden SHOT pozwala przebić limit po 90 sekundach. Ręczne SHOT i wymuszone frazy nadal działają poza limitem i na żywo zlecają publiczny klip Twitch. Sprawdź wykres ocen i historię zapisu osobno dla Twitcha, MP4 i eksportu.
+
+2. Lokalna analiza sprawdza słowa przed zdarzeniem i dalszą wypowiedź. Zwrot akcji, ironia i reakcje są podpowiedziami z reguł językowych. Testowe profile gier rozpoznają wybrane napisy na obrazie. Dostosuj obszar OCR i język gry. Porównania widowni oraz własne osiągnięcia korzystają z lokalnej historii. Mała liczba próbek ogranicza wiarygodność porównań.
+
+3. DaCrew Replay. Włącz bufor powtórek w OBS i powtórki w DaCrew. Dodaj źródło przeglądarkowe Overlay Studio. Sprawdź prywatność ostatnich 12 s. Wybierz małe okno lub cały ekran, ewentualnie zwolnienie ×0,5. Zapisz ustawienia, kliknij „Pokaż powtórkę w OBS” i potwierdź emisję. Wideo jest wyciszone. „Ukryj” kończy pokaz. Emisję głosem włączaj świadomie. Plansze początku, przerwy i końca wymagają warstwy „Plansza studia”.
+
+4. Przykłady komend po włączeniu nasłuchu i sterowania głosem
+„ile dzisiaj zrobiłem dobrych shotów”, „nie zapisuj następnych pięciu minut” (pauza automatu), „wznów automat”, „zmniejsz czułość automatu”, „pokaż powtórkę ostatniej akcji” (wymaga zgody), „zatrzymaj powtórkę”, „wycisz Discorda” (wybierz osobne źródło OBS), „przygotuj podsumowanie ostatniej godziny”, „zapisz ostatnią akcję jako najlepszą”, „zapamiętaj ten fragment jako wzór montażu” (głos za motywem), „zakończ sesję i przygotuj trzy najlepsze filmy” (kończy zegar i wybiera ujęcia do zatwierdzenia, transmisja trwa dalej).
+
+5. W Montażu sprawdź presety Meme, Cinematic, Competitive, Rage i Clean. Przed eksportem sprawdź kadr kamery i położenie napisów względem interfejsu gry. Powtórkę w montażu dodajesz oddzielnie od emisji w OBS. Po awarii uruchamiania zamknij też ikonę w zasobniku i wybierz „Tryb awaryjny” z menu Start. Temperatura wymaga dostępnych czujników LibreHardwareMonitor.
+
+Pierwszy start
+Zachowaj kopię profilu i zamknij poprzednią wersję także w zasobniku. Uruchom instalator, otwórz DaCrew i zaloguj się e-mailem i hasłem. Połącz własne konto Twitch. Wsparcie AI nie pyta ponownie o kod. Klucz nie szyfruje danych ani nie zmienia właściciela kanału. Aby uzyskać dostęp, napisz na priv na https://www.twitch.tv/Bombel_DaCrew.
+
+Co sprawdzić w 2.5.1
+
+1. Na pulpicie opcja „Dopasuj pulpit do live” zmienia podpowiedzi przed transmisją, na żywo i przez dwie godziny po zakończeniu. Możesz ją wyłączyć. Studio LIVE → Trener porównuje dostępne próbki z maksymalnie 10 poprzednimi transmisjami. Spadek o co najmniej 25% przy dostatecznej liczbie próbek daje sugestię. Porównanie nie wskazuje przyczyny.
+
+2. Studio LIVE → Auto SHOT. Włącz automat i nasłuch. Selekcja porównuje sygnały, kontekst do 45 s, reakcje głosowe, zmianę obrazu i czat. Reguły uzupełniają lokalny model, gdy jego selekcja jest aktywna. To punkty, nie prawdopodobieństwo. Domyślne przedziały po wstępnej kontroli sygnału
+0–49 pominięcie
+50–69 prywatny znacznik czasu bez MP4
+70–84 ponowna ocena po 10 s od sygnału, przy braku awansu prywatny znacznik do sprawdzenia
+85–94 automatyczny SHOT po kontroli duplikatów, uprawnień i ograniczeń Twitcha
+95–100 Golden SHOT z finałem i co najmniej trzema potwierdzeniami
+Progi można zmienić i zapisać. Wymuszone frazy i ręczne SHOT pomijają ocenę. SHOT na live zleca publiczny klip Twitch. Potwierdzenie i pobranie MP4 sprawdź w Klipach. Sam znacznik i tryb obserwatora nie publikują. Zbliżone znaczniki tej samej klasy są ograniczone do jednego na 30 s.
+
+3. Studio LIVE → Golden SHOT. Wybierz transmisję, 7 lub 30 dni. TOP 3 uwzględnia ręczną korektę oceny. Wybierz do montażu, sprawdź listę, następnie otwórz montaż. Opcjonalnie zaznacz wyróżnienia w Auto SHOT i dodaj warstwę Golden SHOT w Overlay Studio. Pojawia się przy utworzeniu wpisu, nie potwierdza jeszcze pobrania pliku.
+
+4. Wsparcie AI → Analizuj moje shoty. W profilu włącz pamięć, naukę i wpływ przykładów. Oznacz wzory oraz nietrafione ujęcia. Trening uruchom po zakończeniu transmisji. Używaj tylko nagrań, do których masz prawa. Podziel je według kanału lub źródła, by przykłady kontrolne były niezależne. Wbudowany trening ocenionych analiz traktuje każdy plik jako osobną grupę. Do wielu fragmentów jednej transmisji użyj wspólnego group w JSON. Przycisk eksportu zapisuje tylko identyfikatory porządkowe, 32 wartości liczbowe i oceny zatwierdzonych przykładów. Łącząc zestawy, zadbaj o odrębne identyfikatory grup. Surowe nagrania służą wyborowi momentu, a montaże osobno do stylu. Trening lokalny dopasowuje regresję logistyczną na 32 sygnałach. Nie zmienia modelu mowy ani rozmowy. Wariant można przyjąć tylko przy spadku błędu na zbiorze kontrolnym, a potem cofnąć. Mała próba nie dowodzi skuteczności na nowych kanałach. Nie dołączono obcych nagrań.
+
+5. Creator Studio → Gra → Game Intelligence. Funkcja eksperymentalna, domyślnie wyłączona. Wskaż nazwę przechwytywania gry OBS, pobierz klatkę i zaznacz obszar komunikatu. Wybierz profil, zdarzenia i zapisz. Przed włączeniem użyj „Test OCR bez akcji”. Próbkowanie na żywo odbywa się co ok. 4 s lub co 8 s w trybie tryhard. OCR Windows rozpoznaje wybrane napisy widoczne na obrazie. Krótkie komunikaty mogą zniknąć między próbkami. Wyłącz profil i zapisz, aby wrócić do własnych reguł. Własny odczyt ma osobny przełącznik.
+
+6. Montaż → Wyrenderuj film → Dodaj drugą perspektywę. Wybierz drugie nagranie do 5 min, ustaw przesunięcie w sekundach, sprawdź podgląd. Oba ujęcia muszą obejmować wszystkie cięcia. Słychać pierwsze źródło. Widok podwójny zastępuje zwykły układ z kamerą. Trzeci wariant paczki pokazuje samą akcję. Po restarcie wskaż drugie nagranie ponownie. Kontrola MP4 sprawdza m.in. proporcje, czas, ścieżkę audio i znacznik dołączanego outro.
+
+7. Włącz głos, tryb rozmowy i użyj słowa wybudzającego przed każdą komendą. Odpowiedzi głosowe wymagają skonfigurowanego wyjścia.
+„Jak idzie dzisiejsza transmisja?” · podsumowanie ostatnich pomiarów.
+„Co przeoczyłem na czacie?” · otwarte pytania i skrót ostatnich dwóch minut.
+„Przypomnij mi ostatnią śmieszną sytuację” · tytuł ostatniej sklasyfikowanej puenty.
+„Dlaczego zrobiłeś tego shota?” · uzasadnienie ostatniego wpisu.
+„Nie rób więcej takich shotów” lub „Zapamiętaj, że takie akcje są dla mnie ważne” · głos zmniejsza lub zwiększa preferencję motywu przy aktywnej nauce z głosów. Nie stanowi bezwarunkowej blokady. Głos zmienisz w wyborze ujęć.
+„Przygotuj najlepsze momenty do montażu” · zapisz do trzech ocenionych ujęć do zaznaczenia w Studio LIVE → Wybór ujęć. Tam możesz też wyczyścić wybór. Komenda nic nie publikuje.
+„Zaproponuj temat do rozmowy z widzami” · propozycja związana z kategorią.
+
+1. Przed transmisją
+Na pasku bocznym znajdziesz 14 kategorii. Wyszukiwarkę wywołasz skrótem Ctrl+K. Otwórz Studio LIVE → Scenariusz. Wybierz szablon i uzupełnij tytuły, czas od 1 do 480 minut, prywatny tekst telepromptera oraz własną listę kontrolną. Plan ma od 1 do 36 części. Wybierz kolor akcentu i opcjonalne przechodzenie po czasie. Naciśnij Zapisz plan. Przed zmianą wstrzymaj zegar. Zmiana planu resetuje zegar i kontrolę. W historii znajdziesz osiem poprzednich wersji. Wczytanie szkicu wymaga zapisania go przed użyciem. Eksport JSON zawiera również tekst telepromptera. Udostępniaj rozważnie.
+Przejdź do widoku Na antenie. Odhaczenie listy jest Twoim potwierdzeniem. Wykonaj osobno test gotowości. Sprawdź scenę prywatności, odsłuch, nagranie, wolne miejsce, skrót oraz źródło nakładek na próbie. Na komputerze do streamingu przechwytuj grę zamiast całego pulpitu, aby nie pokazać prywatnych notatek.
+
+2. Na antenie
+Rozpocznij plan uruchamia zegar bez uruchamiania Twitcha i OBS. Kliknięcie części rozpoczyna ją od początku. Zegar można zatrzymać i wznowić. Każdy start oznacza rozdział. Próba offline nie tworzy klipu. Teleprompter przewija tekst bieżącej części. Skupienie powiększa panel, Esc przywraca widok. Wstrzymanie zegara jest niezależne od przerwy streamera. W trybie prywatności sprawdź ręcznie OBS.
+Przycisk Prywatny hit zapisuje znacznik bez publikacji. SHOT na live zleca publiczny klip Twitch. Pilot właściciela ma dodatkowe akcje zegara i znacznik. Moderator ma ograniczone sterowanie wynikami.
+Głos i pilot → Komendy głosowe. Włącz obsługę i nasłuch mikrofonu. Po imieniu asystenta powiedz „kolejna część”, „ile czasu zostało”, „co dalej”, „zatrzymaj zegar”, „wznów zegar” albo „zaznacz hit”. Ostatnie polecenie oznacza prywatny moment. Komenda „SHOT” zleca klip Twitch zgodnie z regułami.
+
+3. Nakładki i czat
+W Overlay Studio zachowaj kopię dotychczasowego układu przed zastąpieniem go szablonem. Dodaj warstwy Teraz na antenie, Za chwilę, Do końca części, Numer części, Belka informacyjna, Pojedynek czatu, Energia czatu oraz Pytanie pojedynku według potrzeb. Tytuły części mogą być publiczne. Tekst telepromptera nie trafia do nakładki. Margines TV pomaga ustawić elementy. Włącz źródło i sprawdź je w OBS.
+Studio LIVE → Arena czatu. Podaj pytanie i dwie różne odpowiedzi. Przy aktywnej transmisji i czacie rozpocznij pojedynek na 15–3600 s. Poinformuj widzów samodzielnie. !a i !b przyjmują jeden głos na konto. !energia dodaje punkt maksymalnie raz na 10 s na osobę. Cel od 1 do 10 000 ustawisz w Scenariuszu. Po zakończeniu głosowania wynik pozostaje przez 15 s na nakładce. Tekst belki pokazujesz osobnym przyciskiem na 2–600 s. Wyczyszczenie areny zamyka pojedynek i belkę.
+
+4. Auto SHOT
+Shoty → Reguły i skrót określa, czy automat jest włączony. Studio LIVE → Auto SHOT zmienia drugi etap wyboru. W oknie 5,5 s automat porównuje dostępne sygnały, sprawdza tempo reakcji różnych widzów na tle poprzednich okien i próbuje wybrać finał zamiast samego krzyku. Rozróżnia akcję, wpadkę, puentę rozmowy, zaskoczenie i wspólną reakcję. Może ponownie ocenić graniczny moment po spóźnionej reakcji widzów. Wykluczenia profilu AI nadal obowiązują.
+Domyślnie działa tryb Wybiórczo z progiem 7,8. Więcej okazji zaczyna od 6,7. Tylko finały zaczyna od 9,3 i wymaga domknięcia akcji albo trzech potwierdzeń. Próg adaptacyjny może wzrosnąć do 9,5. Wymuszone frazy, ręczny SHOT i komendy omijają tę selekcję. Nie ma gwarantowanej liczby klipów ani znajomości przyszłych akcji. Obserwator zatrzymuje automatyczną publikację reakcji. Dziennik prezentuje do 60 ostatnich okien tej sesji, które dotarły do selektora. Wybrany oznacza przekazanie do następnych kontroli. Sprawdź plik i Twitch w Klipach.
+Dopasowanie długości wymaga inteligentnej długości poza profilem eco. Orientacyjnie akcja 25 s, zaskoczenie 20 s, puenta 35 s, dłuższy kontekst 45–60 s. Rzeczywista długość zależy też od Twitcha i bufora OBS. Podstawą doboru czasu były publiczne metadane 102 klipów z 75 kanałów w sześciu zestawieniach Streams Charts. Mediana 30 s, dla 19 pozycji e-sportu 25 s. To próbka popularnych klipów. Nie określa najlepszej długości dla każdego kanału. Nie trenowano modelu na cudzych nagraniach.
+
+5. Przegląd po transmisji
+Wybór ujęć pokazuje shoty powiązane z kanałem. Szukaj po grze, nazwie, dacie i tagu. TOP 5 pomija sąsiadujące ujęcia do 45 s z tej samej transmisji oraz Unikaj. Wybierz motyw i kliknij Wzór lub Unikaj. Powtórne kliknięcie cofa głos. Po włączeniu nauki w Auto SHOT wskazówki zmieniają punktację następnych akcji tego typu. Zapomnij głosy zachowuje tagi i gwiazdki. Ocena klipu pozostaje osobną decyzją. Dodanie do kolejki może pobrać pliki. Zatrzymanie działa po aktualnym pliku. Zmiana zakładki w trakcie operacji kończy serię po bieżącym ujęciu.
+Po transmisji wybierz sesję, porównaj wykres widowni i części. Puste pomiary pozostają bez wyniku. Pobierz rozdziały TXT, prywatne znaczniki lub tabelę CSV. Sprawdź początek VOD i znaczniki ręcznie przed udostępnieniem. W Creator Studio znajdziesz raporty PDF.
+
+6. Odzyskiwanie
+Po ponownym uruchomieniu sprawdź plan i wznowienie zegara. Program zapisuje stan zegara mniej więcej co 30 s podczas pracy i zatrzymuje go przy zamykaniu. Po awarii może brakować ostatnich sekund. Jeśli aktualny zapis projektu jest uszkodzony, DaCrew sprawdzi poprzednią kopię. Jeżeli obie są uszkodzone, nie nadpisuje ich. Zabezpiecz folder profilu, sprawdź Logi i raport i skontaktuj się z autorem. Eksport scenariusza nie jest kopią filmów, ustawień ani kluczy.
+
+Creator Studio i Overlay Studio
+W Creator Studio wybierz moduł, skonfiguruj go i zapisz. Zacznij od jednej reguły, wybierz sygnał, próg, scenę, akcję, opóźnienie i czas do kolejnego użycia. Przetestuj poza transmisją. Automaty mogą sterować OBS. Sprawdź scenę prywatności ręcznie. Ostrzeżenia nie zastępują kontroli obrazu i dźwięku.
+Dla gry wybierz źródło i obszar. Dopasowanie przykładu obrazu oraz OCR zależą od wyglądu gry i języka. Zmiana skali lub grafiki może wymagać nowego przykładu. Filtr głosu porównuje brzmienie i może się pomylić. Nie służy do uwierzytelniania.
+W Overlay Studio dodaj warstwy i włącz nakładkę. Użyj w OBS źródła przeglądarkowego 1920 × 1080 na tym samym komputerze. Dodaj warstwę kampanii, by pokazywać banery partnerów. W raporcie czas emisji oznacza szacunek wysyłania do otwartego źródła. Nie potwierdza oglądalności. Sprawdź gotowy PDF przed udostępnieniem.
+W społeczności punkty mają tylko znaczenie w grze na kanale. Linki do pilota i kody QR udostępniaj wyłącznie zaufanym osobom w swojej sieci.
+
+DaCrew 2.5.1 • Overlay Studio
+
+Overlay Studio · źródło przeglądarkowe OBS
+
+1. Uruchom DaCrew na tym samym komputerze co OBS. Zaloguj Twitch, otwórz Overlay Studio w bocznym menu. Dodaj warstwy z listy albo zacznij od szablonu. Przeciągnij je na podglądzie, wybierz kolory, podpis, animację i rozmiar. Przełącz podgląd warunków emisji, by przetestować sceny, rotację i elementy trwających zdarzeń. Szachownicy i ramek edytora widzowie nie zobaczą.
+2. Wybierz Włącz nakładkę lub Zastosuj zmiany. Projekt jest lokalny dla konta Twitch. Niezastosowane zmiany przepadają po opuszczeniu edytora. Żeby zachować kilka układów, użyj Eksport i Import. Plik JSON zawiera również teksty, nazwy źródeł i grafiki. Import wyłącza OCR do ponownego włączenia. Nie zamieniaj układu w trakcie transmisji bez sprawdzenia.
+3. Połącz OBS WebSocket w ustawieniach DaCrew. Wybierz scenę i Dodaj do OBS. Źródło będzie od razu widoczne na wybranej scenie. Powtórz dla pozostałych scen. Nakładka korzysta z jednego wspólnego źródła i nie przełącza scen. Alternatywnie wybierz Kopiuj adres, w OBS kliknij Źródła → + → Przeglądarka, odznacz Plik lokalny i wklej adres. Ustaw 1920 × 1080. Na kolejnych scenach użyj Dodaj istniejące. Najlepiej pracuje na obrazie 16:9. Adres jest tylko do odczytu na tym komputerze. Nie pokazuj go publicznie.
+4. Najpierw uruchom DaCrew, potem OBS. Jeśli OBS wystartował wcześniej i nie ma obrazu, po zalogowaniu odśwież źródło w OBS. Sprawdź widoczność źródła, wybraną scenę, opcje Ukryj, Tylko live, odczyt danych i ochronę prywatności. Po zmianie konta dodaj źródło właściwego profilu. Stan połączeń wskazuje otwarte przeglądarki, nie potwierdza emisji. Zrób testowe nagranie przed live.
+5. Steruj licznikami w edytorze, w sekcji Wspólna gra lub w pilocie → Więcej. Przy włączonym nasłuchu i komendach powiedz imię asystenta oraz „dodaj śmierć”, „dodaj wygraną” albo „dodaj punkt”. Każde kliknięcie działa od razu. Cofnij i Ponów dotyczą projektu. Korektę wyniku zrób przyciskiem −1. Własny licznik, stoper i odliczanie mogą reagować na wybrane zdarzenie. Sprawdź, czy nie naliczasz tej samej akcji ręcznie i automatycznie.
+6. Zdarzenia zależą od dostępnych danych Twitch i OBS. Zdarzenia sub to komunikaty, a nie liczba unikalnych subskrybentów. Wzrost obserwujących jest wykrywany po zmianie bilansu między pomiarami (wymaga zgody Twitch). Widownia, średnia i rekord wykorzystują próbki z transmisji. Kreska oznacza brak pomiaru. Ankieta pokazuje odpowiedzi i głosy bez nazw głosujących. Tytuł, nazwa wylosowanego widza i nazwy własne będą widoczne, jeśli dodasz takie warstwy.
+7. OCR jest opcjonalny. Wybierz w OBS samo przechwytywanie gry, bez czatu, innych okien i nakładek. Podaj frazy z ekranu gry oddzielone przecinkiem. Puste pole wyłącza daną regułę. Odczyt działa lokalnie podczas live, gdy nakładka jest włączona i nie trwa przerwa ani ochrona prywatności. Potrzebny jest pakiet OCR języka gry w Windows. Obraz jest sprawdzany nie częściej niż co 4 sekundy. Po rozpoznaniu jednej frazy trzeba poczekać na jej zniknięcie i co najmniej 12 s do kolejnego zliczenia tego rodzaju. Krótkie lub stylizowane napisy mogą zostać pominięte, inne podobne komunikaty mogą dodać punkt przez pomyłkę.
+8. W banerze partnera wpisz hasła w osobnych wierszach i wybierz czas rotacji. Dla różnych sponsorów skopiuj warstwę, ustaw tę samą pozycję, czas i liczbę pozycji w cyklu, a następnie inny numer dla każdego banera. Wybierz własne logo PNG, JPG lub WebP. Grafiki są zmniejszane lokalnie. Układ mieści do 32 warstw i około 1 MB skompresowanych grafik łącznie. Używaj materiałów, które możesz pokazywać podczas transmisji.
+
+Zaloguj Twitch. W Konta → Narzędzia kliknij Pobierz i napraw. W Ustawienia → Komenda SHOT wybierz mikrofon i wypróbuj go przed live. W Reżyserka OBS → Komendy głosowe zaznacz komendy, wybierz imię i zapisz. Nasłuch mikrofonu musi być aktywny podczas potwierdzonej transmisji. Pulpit → Komendy głosowe zawiera wyszukiwarkę. Zachowaj około trzech sekund między poleceniami. Transkrypcja jest przetwarzana fragmentami i może się mylić. Samodzielny SHOT jest ustawiany osobno.
+
+Po imieniu powiedz „jak stream”, „ilu widzów”, „co piszą”, „przeczytaj pytania”, „kto przyszedł”, „ostatni shot”, „ile streamuję”, „sprawdź mikrofon” lub „mam laga”. Tylko pytania informacyjne można włączyć bez imienia. Skrót czatu z ostatnich dwóch minut pokazuje najczęstsze słowa i ostatnie wpisy. Pierwsze wiadomości oznaczają oznaczenie first-msg na Twitchu. „Zapamiętaj jutro gramy” zapisuje notatkę. „Przypomnij mi za 10 minut o wodzie” działa od 1 do 1440 minut. „Przypomnij po streamie o klipach” wymaga wykrycia końca live.
+
+„Oznacz moment” dodaje prywatny znacznik do raportu. „Shot minuta” zleca PUBLICZNY klip na Twitchu do 60 sekund. Włącz głosowy SHOT. Długość lokalnej powtórki zależy od bufora OBS. Polecenia nie uruchamiają transmisji. Przyciski, skróty i dozwolone polecenia nadal mogą tworzyć klipy publiczne. W przerwie AFK lub trybie prywatnym automatyczne reakcje i komendy nasłuchu są blokowane, przycisk ręczny pozostaje publiczny.
+
+„Tryb standard”, „tryb tryhard”, „tryb Just Chatting”, „tryb horror”, „tryb ranked”, „tryb IRL”, „tryb streamer AFK” lub „tryb prywatny” wybierają profil sesji. Tryhard ogranicza komunikaty i zmniejsza obciążenie rozpoznawania przy kolejnej konfiguracji nasłuchu. Prywatność wymaga sceny bezpiecznej i mikrofonu OBS. Sprawdź potwierdzenie. „Wracam” po ochronie nie odblokowuje mikrofonu. W trybie AFK działają liczniki przerwy. Zwykła „przerwa” nie zmienia scen.
+
+Odpowiedzi głosowe są domyślnie wyłączone. Wymagają lokalnego polskiego głosu SAPI Windows. Wykryj wyjścia, wybierz osobne słuchawki, ustaw głośność 1–100%, odstęp alertów 1–600 sekund i zapisz. Wykonaj test słuchawek i sprawdź próbne nagranie OBS. Wyklucz dźwięk aplikacji z miksu OBS. DaCrew nie kontroluje przechwytywania po stronie OBS. Nie kieruj głosu do urządzenia słyszalnego w mikrofonie. Tryb krótki skraca tekst, humor dodaje zwrot „Szefie”. Ostrzeżenia o echu i głośności są przybliżone. Test wydajności mierzy wstępną analizę dźwięku syntetycznego poza live. Nie przewiduje czasu rozpoznawania przez Whisper.
+
+Po zalogowaniu włącz Rozmowę i preferencje AI. Powiedz po imieniu „wybierz trzy najlepsze akcje”, „dzisiaj rób shoty głównie z zabawnych sytuacji”, „od teraz zwracaj większą uwagę na reakcje czatu”, „nie rób klipów kiedy jestem w lobby” lub „resetuj preferencje”. Rozpoznanie lobby opiera się na nazwach scen OBS Lobby, Poczekalnia i Menu. Preferencje dotyczą sesji, kończą się z transmisją. Inne pytania trafiają do zainstalowanego w AI Studio lokalnego Qwen. Odpowiedź modelu nie uruchamia czynności. Model działa na CPU i zwalnia pamięć po odpowiedzi. Przy aktywnej grze może odpowiadać wolniej.
+
+Shoty → Reguły i skrót. W automacie liczy się jakość. Aplikacja czeka 5,5 sekundy na puentę i reakcje widzów. Wybiera jeden moment z grupy, porównuje z ostatnimi reakcjami i odrzuca podobne zdarzenia. Nie ma liczbowego limitu shotów. Dotychczasowe odstępy komend i łączenie serii pozostają. Własne reguły słów mają pierwszeństwo. Ocena nowych shotów korzysta z lokalnych reguł i dostępnych wyników AI. W Klipach wybierz Zmień ocenę. Twoja ocena ma pierwszeństwo. Ocena automatyczna sama nie dodaje filmu do kolejki publikacji.
+
+Pulpit → Więcej opcji otwiera Autopilota, ustawienia pilota, układ, cele i kopie. Statystyki → Transmisje live pokazują podsumowanie zapisów, znaczniki i wskazówki. Telefon wymaga zaufanej sieci lokalnej. Po sparowaniu kliknij Edytuj, przeciągnij kafelek lub dotknij go, aby zmienić kolor i dodać ikonę do 3 MB. Ustawienia dotyczą bieżącego adresu strony na telefonie. Więcej pokazuje ostatnie klipy z odnośnikiem do odtwarzania na Twitchu, Czat pokazuje pytania, Audio ma suwaki. Wibracja wymaga obsługi przez przeglądarkę, może być niedostępna na iPhonie i w lokalnej sieci HTTP.
+
+Narzędzia · pobieranie i naprawa
+
+Na ekranie konta, na pulpicie w Centrum nasłuchu lub w Ustawienia → Foldery wybierz „Pobierz i napraw”. DaCrew sprawdzi FFmpeg z FFprobe, yt-dlp, Whisper i model small. Wymagany jest Windows x64 i dostęp do GitHub oraz Hugging Face. Przygotuj 4 GB wolnego miejsca. Pobranie całości to około 700 MB. Anulowanie zachowuje gotowe pakiety. Ponowna próba pobiera ponownie niedokończone składniki. Poprzednie działające wersje nie wymagają aktualizacji. CUDA pozostaje opcjonalna.
+
+Automatyczna naprawa działa przy starcie i po błędzie kontroli gotowości. Sprawdza też raz na minutę obecność wymaganych plików. Przy wyłączonym przełączniku nadal możesz naprawić pakiety ręcznie. Naprawa czeka na zakończenie live, testu lub pracy z filmem. Po niej wybierz „Sprawdź gotowość”. Usunięcie własnej ścieżki w Ustawienia → Foldery i zapis ustawień przywraca narzędzie DaCrew. Program nie nadpisuje własnych plików, nie instaluje sterowników i nie zmienia uprawnień systemu.
+
+DaCrew Help Desk · BETA-testy 2.5.1 · DaCrew Pilot
+
+DaCrew 2.5.1 · Pulpit, funkcje i porównania AI
+
+Pulpit. Wybierz Więcej opcji, aby otworzyć Autopilota, Dźwięki, Kolejkę, Doradcę, Funkcje i wyszukiwanie. W rozwiniętym menu przyciski pozostają obok tytułu. Tryb Skupienie ukrywa dodatkowe narzędzia. Pełny widok je przywraca.
+
+Funkcje. Przeglądaj funkcje w 10 kategoriach. Wpisz np. „skrot shota”, „dzwieki” albo „doradca”. Wybierz kategorię, by zawęzić wyniki. Kliknięcie gwiazdki przypina do pięciu odnośników na pulpicie tego kanału i komputera. Ponowny wybór gwiazdki usuwa skrót. Przyciski wykonujące czynność bezpośrednio nie mają gwiazdki.
+
+Ctrl+K otwiera wyszukiwarkę z dowolnej zakładki. Wybierz wynik, aby otworzyć odpowiednie miejsce w programie. Wyszukiwanie nie wysyła klipu. W katalogu przycisk „Zrób shota” podczas live zleca publiczny klip Twitch. Skróty do zablokowanego AI wymagają odblokowania.
+
+Pulpit → Więcej opcji → Doradca lub Statystyki → Doradca streamera. Sprawdź okresy 7 i 30 dni oraz zmiany widowni. Najpierw zbierz historię swoich transmisji. Raport nie wymaga odblokowania AI.
+
+Wsparcie AI → Trening. W aktywnym profilu włącz selekcję, pamięć, naukę z decyzji i wpływ przykładów większy od zera. Przeanalizuj własne nagrania z tymi ustawieniami. Kliknij Porównaj A/B, następnie Zaproponuj parę lub ręcznie zaznacz dwie analizy. Przycisk jest dostępny, gdy istnieje nieoceniona para tego samego typu. Podpowiedź uwzględnia bliskość progu i różnice ocen profili.
+
+Wskaż lepsze ujęcie pod listą. Oceny przykładów zapisują się w aktywnym profilu. Dodatkowe dopasowanie selekcji wynika z różnicy sygnałów w parach. Wspólne cechy nie otrzymują dodatkowej premii z porównania. Dane surowe i gotowe montaże są porównywane oddzielnie. Strzałki opisują tendencje w ocenionych surowych nagraniach. Pary bez różnych sygnałów zachowują oceny, lecz nie zmieniają wag przez porównanie.
+
+Profil pamięta do 60 ostatnich zgodnych porównań. Nowszy przeciwny wybór zastępuje sprzeczne decyzje. Cofnij przywraca ostatni stan, usunięcie analizy usuwa jej porównania. Wyłącz naukę, aby pominąć wpływ par, lub wyczyść pamięć profilu. Zmiany dotyczą lokalnego wyboru momentów i nie modyfikują modelu rozmowy.
+
+Autopilot i Soundboard
+Pulpit → Dźwięki. Wybierz + Efekt DaCrew (osiem brzmień) lub dodaj WAV, MP3 albo OGG do 5 MB i 30 sekund. Zmieścisz 12 przycisków. Aby podmienić dźwięk, kliknij Edytuj pod kaflem, a następnie Zmień plik. Zmiany plików działają od razu. Ustaw nazwę, głośność 0–100% (domyślnie 65%), ikonę, kolor i skrót. Kliknij Zapisz Soundboard, sprawdź efekt i STOP audio przed transmisją.
+Komendy widzów i automaty są opcjonalne. Wpisz np. !brawo (bez polskich znaków i spacji), pełną nazwę nagrody za punkty lub przypisz zdarzenie, np. raid lub przerwę. Zdarzenie musi dotrzeć do aplikacji. Nagrody wymagają odczytu punktów kanału w Twitchu. Ustaw wspólny odstęp od 2 do 600 s (domyślnie 8 s). Nie używaj komendy shota do odtwarzania dźwięku.
+Wyjścia audio i zabezpieczenie przed spamem → Wykryj wyjścia. System może poprosić o dostęp do mikrofonu przy odczycie nazw urządzeń. Wybierz wyjście główne i opcjonalnie drugi, inny odsłuch. W OBS przechwyć wyjście tylko raz i sprawdź nagranie próbne. Nie słyszysz efektów po zmianie słuchawek? Wykryj wyjścia ponownie i zapisz ustawienia.
+Skróty globalne i Stream Deck. Ustaw Ctrl, Alt lub Shift oraz literę, cyfrę albo F1–F24, np. Alt+F6. Na Stream Deck ustaw akcję Hotkey z tym samym skrótem. Skrót działa też poza oknem DaCrew. Unikaj kolizji z OBS i grą. Skrót SHOT ustawiasz osobno. Ctrl+K wyszukuje narzędzia. Skupienie na pulpicie ukrywa dodatkowe kafle do chwili wyboru Pełny widok.
+Pulpit → Autopilot. Domyślnie wyłączony. Połącz Twitch, skonfiguruj OBS i reguły SHOT, sprawdź mikrofon. Przejdź przez cztery kroki i kliknij Start Autopilota. Sprawdź wynik kontroli. Transmisję uruchom samodzielnie w OBS. Wyłączenie Autopilota nie wyłącza nasłuchu. Ręczne SHOT, skróty i aktywne komendy na live tworzą publiczne klipy Twitch. Zwykłe automaty także mogą tworzyć publiczne klipy. Włącz Obserwatora przed testem prywatnych propozycji automatu.
+Zapamiętaj tę kategorię zapisuje wybrane progi, ustawienia montażu i Pilota dla bieżącej gry. Do przełączania profili AI włącz osobno Profil AI według kategorii i ustaw grę w profilu. Przed transmisją sprawdź, który profil jest aktywny. Funkcje AI wymagają odblokowania w bieżącej sesji.
+Ruch obrazu i kamerki z OBS porównuje lokalnie kolejne próbki. Ruch kamerki jest tylko przybliżeniem reakcji. Eksperymentalny OCR Windows wyszukuje wybrane słowa, np. victory, wygrana i headshot. Wymaga odpowiedniego pakietu językowego. Może przeoczyć krótki napis lub pomylić wynik. Przed użyciem sprawdź propozycje w Obserwatorze.
+Wsparcie AI → Trening. Przeanalizuj własne shoty, wybierz drugi profil i kliknij Porównaj A/B. Zobacz, jak oba profile oceniają do 50 gotowych analiz. Włącz pamięć i naukę w aktywnym profilu. Wybierz dwa różne nagrania i wskaż lepsze. Zwycięzca otrzyma Wzór i 9/10, drugi Unikaj i 4/10. Cofnij przywraca ostatni wybór. Trafność dotyczy ocenionych przykładów. Ręczny SHOT bez bliskiego wskazania automatu to możliwe przeoczenie. Wynik nie mierzy wszystkich zdarzeń ze streama.
+W rozmowie wpisz „zapamiętaj śmieszne sytuacje”, „zapamiętaj clutch” albo „zapamiętaj pomijaj krzyk na kolegów”. Sprawdź zmianę listy fraz w Profilach. Humor ustawia też wagę głosu 85, clutch przypisuje CS2. Wykluczenia działają po frazach. Model nie wie, do kogo mówisz. Polecenie „cofnij” wycofuje ostatnią zmianę. Dopasowanie działa lokalnie i nie trenuje wag modelu rozmowy.
+Włącz opcję „Po live · lokalny TOP 3” przed zakończeniem streama. Autopilot po wykryciu końca transmisji szuka własnych, dostępnych lokalnie źródeł z tego streama. Przy analizie VOD poczekaj na jej wynik. Styl Viral, Funny, Gaming lub Storytelling modyfikuje plan. Własny używa parametrów profilu. Wymagane są odblokowane AI, wolne miejsce, ścieżka audio i narzędzia montażowe. Po restarcie odblokuj AI, sprawdź stan w Autopilocie i ponów błędne zadanie po poprawieniu źródła. Nie zmieniaj źródeł podczas pracy.
+Powstają maksymalnie trzy różne lokalne filmy spełniające próg. Best of stream wymaga przynajmniej dwóch, zostawia jedno outro. Jeśli brakuje MP4, sprawdź w Pilocie obie kopie. Kontrola odczytu obejmuje początek filmu. Sam znacznik lub prywatna propozycja bez pliku nie wystarcza do montażu. Przejrzyj kadr, napisy, trzy propozycje JPG i dźwięk. Czasy słów są przybliżone, jeśli brakuje znaczników lub tekst zmieniono. TOP 3 nie wysyła montaży do serwisów społecznościowych.
+Doradca streamera porównuje ostatnie 7 i 30 dni z poprzednimi okresami. Godziny dotyczą początku streama. Mała liczba transmisji może zniekształcać wyniki. Sprawdź zmiany widowni i aktywności czatu przed zmianą planu kolejnej transmisji.
+
+Obserwator i własny Pilot
+1. Wybierz Wsparcie AI → Obserwator. Wybierz CS2, League of Legends, GTA RP lub Just Chatting, albo użyj własnego profilu. Gotowe profile różnią się czasem przed i po akcji, długością, łączeniem reakcji, tempem i wagami głosu i czatu. Bez włączonego dopasowania w Autopilocie profil wybierasz ręcznie. W Profilach zapisz Selekcję momentów AI. Włącz automat i nasłuch, sprawdź czas pomijania początku transmisji.
+2. Kliknij Włącz obserwatora przed transmisją. Automatyczne reakcje tworzą teraz prywatne propozycje zamiast klipów Twitch. Przycisk SHOT, skrót oraz aktywne komendy głosowe i czatu nadal zlecają publiczny klip Twitch. To samo dotyczy przycisku SHOT w telefonie. Wcześniejsze zlecenia pozostają w kolejce. Blokada AI po ponownym uruchomieniu utrzymuje ochronę. Odblokuj AI, aby wznowić ocenianie. Wyłącz obserwatora i potwierdź, aby przywrócić publiczne shoty automatyczne zgodnie z regułami.
+3. Po live przejrzyj maksymalnie 200 propozycji w profilu. Bliskie reakcje łączą się z zachowaniem mocniejszej. Potencjał 0–100 łączy ocenę z sygnałami puenty i czatu. Nie prognozuje liczby wyświetleń. Zapis z VOD wymaga dostępnego własnego archiwum Twitch. Sam wpis nie jest kopią wideo. Analiza VOD korzysta z transkrypcji i przy aktywnej selekcji także z oceny AI. Może przeoczyć sam obraz.
+4. W profilu włącz Używaj pamięci oraz Ucz się z decyzji. Oceniaj propozycje przyciskami Trafione i Nietrafione. Pomiń cofa głos. Po zakończeniu live program uzupełnia dostępne decyzje dla własnych shotów aktywnego profilu. Wyczyść historię usuwa propozycje, zachowując oceny. Aby usunąć także wpływ ocen z profilu, wyczyść pamięć.
+5. Ucz z wyświetleń Twitch pobiera liczby wyświetleń własnych klipów na żądanie. Potrzeba przynajmniej sześciu powiązanych przykładów AI z różnymi wynikami i co najmniej pięciu wyświetleń w górnej grupie. Wyświetlenia mają mniejszą wagę od oceny twórcy. Starsze klipy miały więcej czasu na dotarcie do widzów. To lokalne dopasowanie selekcji, bez trenowania modelu rozmowy.
+6. Pulpit → Pilot. Ustaw maksymalnie 12 akcji i kliknij Zapisz pilota. Połącz telefon w zaufanej sieci lokalnej. Do 12 plików WAV, MP3 lub OGG, maksymalnie 5 MB i 30 s każdy. Jeśli mają być słyszalne w transmisji, w OBS przechwytuj dźwięk aplikacji. Głośność alertów 0% wyłącza sygnał. Ochrona gry dostosowuje nasłuch do obciążenia. Stan ostatniego shota pokazuje zapisany status. Kliknij go, aby ponownie sprawdzić klip Twitch i lokalny MP4. Przy utracie połączenia użyj Napraw automatycznie i powtórz kontrolę gotowości.
+7. Cele pozwalają ustawić jeden cel transmisji, do ośmiu przypomnień co 1–720 minut oraz licznik sponsora. Licznik zlicza czas nadawania wybranej sceny w OBS poza trybem prywatności. Widoczność logo sprawdź osobno. Po live przejrzyj raport, problemy techniczne i sugestie. Układ pozwala przeciągać kafle wewnątrz kolumny, ukrywać i skalować je osobno dla kanału i kategorii.
+8. Kopia eksportuje wybrane progi nasłuchu, ustawienia liczbowe montażu, skrót, parametry pilota i po odblokowaniu profile AI. Import dodaje profile, zastępuje objęte kopią ustawienia. Plik JSON może zawierać własne teksty i nazwy scen. Przechowuj go prywatnie. Osobno zabezpiecz pełny profil i nagrania. Kopia nie przenosi kont, tokenów logowania, filmów, historii, próbek audio ani układu kafli.
+9. Montaż → wybierz materiał i plan. Sprawdź propozycje tytułu, kadr, głośność, miniaturę JPG i napisy. Śledzenie twarzy dotyczy automatycznie wykrytej kamerki. Przy złym wykryciu zaznacz kadr ręcznie. Wyróżnianie słów szacuje czas z długości wypowiedzi. Sprawdź synchronizację i treść. Zapisz 3 wersje tworzy kolejno wariant dynamiczny, spokojny i widok akcji. Przed zapisem sprawdź wolne miejsce. Eksport sam nie publikuje filmów.
+
+Pomoc po kontroli gotowości
+Na pulpicie kliknij Gotowość → Sprawdź gotowość. Poza live test może użyć mikrofonu i zapisać lokalną próbę OBS. Na live pomija próbę głosową. Sama kontrola nie publikuje klipu.
+Rozwiń „Co zrobić?” przy błędzie lub uwadze. Pierwszy problem ma już rozwiniętą instrukcję. Pierwszy przycisk prowadzi do odpowiedniego miejsca w DaCrew. Odnośniki ze strzałką ↗ otwierają oficjalną pomoc w przeglądarce.
+Po zmianach zapisz ustawienia. Kliknij „Wróć do kontroli” i „Sprawdź ponownie”. Widoczny czas oznacza ostatni test dla tej sesji konta. Jeśli błąd wróci, otwórz Logi i raport, opisz objawy bez danych logowania i zapisz raport.
+
+Selekcja AI obniża ocenę pytań o możliwy wynik i reakcji wywołanych prośbą o wpisy na czacie. Po realnym wyniku kolejna reakcja może nadal wywołać SHOT. Wymaga rozpoznanej mowy. Szybkie zmiany tematu i błędy transkrypcji mogą zmylić model. Wcześniejsze oceny pozostają dostępne. Zasady ręcznych shotów nie zmieniły się.
+
+Pulpit DaCrew Pilot · wariant A
+Po podłączeniu Twitcha kliknij Włącz nasłuch. Panel pokazuje odebrane poziomy audio bez pobierania obrazu z OBS. Wybierz scenę i źródło dla Ciszej oraz Głośniej. Przyciski zmieniają głośność o 3 dB. Ustaw mikrofon i kamerę w Reżyserce OBS. Przerwa działa także bez OBS. Prywatność działa osobno.
+Zrób shota tworzy publiczny klip na Twitchu. Ustawienia automatu i skrótu są w Shoty → Reguły i skrót. Stan lokalnego MP4 i profilu znajdziesz pod wykresami. Wsparcie AI jest opcjonalne.
+Windows 10 (1803 lub późniejszy) / 11 x64 · Wydanie testowe
+
+UWAGA · Podczas live każdy nowy SHOT, także automatyczny, zleca publiczny klip Twitch.
+Przed transmisją sprawdź Shoty → Reguły i skrót. Wybierz Tylko ręczne i Zapisz reguły,
+jeśli mają działać wyłącznie przyciski i skrót. Nie pokazuj danych prywatnych.
+
+1. Instalacja
+Pobierz tylko DaCrew-Setup-BETA-testy-2.5.1-Windows-x64.exe.
+Nie potrzebujesz archiwów, części .001 ani dodatkowych instalatorów DaCrew.
+Zamknij poprzednią wersję również w zasobniku. Zachowaj kopię folderu
+%APPDATA%\DaCrew Help Desk i własnych filmów. Nie usuwaj starego instalatora.
+Użyj standardowej instalacji dla obecnego użytkownika. Opcja przenośna
+przechowuje odrębny profil. Zostaw około 4 GB wolnego miejsca.
+Instalator nie ma podpisu Windows Authenticode. Porównaj SHA-256 z wiadomością o wersji.
+Nie wyłączaj ochrony systemu. Jeżeli program poprosi o biblioteki Visual C++
+x64, użyj oficjalnej wersji Microsoft https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+2. Pierwszy start wymaga internetu
+Po wybraniu „Pobierz i sprawdź” aplikacja pobiera brakujące narzędzia do nasłuchu i montażu (Whisper small,
+FFmpeg, FFprobe i yt-dlp). Zaczekaj na potwierdzenie gotowości. Po przerwaniu sieci użyj przycisku „Pobierz i napraw”. Nie potrzebujesz Node.js ani Pythona.
+Przy starcie program sprawdza sumy kontrolne pakietu. Narzędzia pochodzą
+z GitHub i Hugging Face. Po wybraniu „Później” pobieranie możesz uruchomić przyciskiem „Pobierz i napraw”.
+Przy ostrzeżeniu sprawdź nazwę i SHA-256 pliku w raporcie.
+W PowerShell użyj Get-FileHash -Algorithm SHA256 -LiteralPath "ścieżka do EXE".
+W razie rozbieżności lub wykrycia zagrożenia przerwij instalację. Zachowaj
+nazwę wykrycia z Historii ochrony. Nie dodawaj wyjątków antywirusowych.
+
+3. Konfiguracja transmisji
+W zakładce Konta połącz Twitch. Jest wymagany również do montażu lokalnego. Ustaw własny login Twitch i Client ID
+publicznej aplikacji z https://dev.twitch.tv/console/apps, zaloguj się i sprawdź
+uprawnienia. Do tworzenia klipów wymagane jest clips:edit i zgoda kanału na klipy.
+W OBS włącz serwer WebSocket (Narzędzia), ustaw hasło i zapisz ten sam port
+(domyślnie 4455) i hasło w DaCrew → Ustawienia → Nasłuch i OBS.
+Włącz bufor powtórek w Wyjściu OBS i uruchom go. Włącz kopie także w DaCrew.
+Na pulpicie, w małym widoku lub w Reżyserce OBS wybierz źródło
+przy Głośność OBS. Ciszej i Głośniej zmieniają je o 3 dB. Wyciszenie sprawdź w OBS.
+604 oznacza, że źródło może nie obsługiwać audio. Wybierz wejście z sygnałem.
+
+4. Próba bez publicznego klipu
+Przed transmisją wybierz mikrofon, włącz nasłuch i komendę głosową.
+Kliknij Sprawdź gotowość. Po sygnale powiedz SHOT. Po potwierdzeniu zapisu
+w OBS kliknij Odtwórz próbę i sprawdź obie ścieżki w miksie.
+Próba zostawia lokalną powtórkę w folderze OBS. Na live sprawdź aktywny bufor OBS.
+Przy braku powtórki pozostaje znacznik i próba odzyskania z własnego VOD. Nie pokazuj na ekranie haseł ani kodów.
+
+5. Shoty i montaż
+Włącz nasłuch podczas live. W Shoty → Reguły i skrót ustaw skrót globalny,
+komendę czatu (domyślnie !shot), uprawnienia widzów i komendę głosową.
+Możesz zmienić progi reakcji widzów, frazy i reakcje głosowe. Zapisz reguły.
+Wyłączenie samego automatu pozostawia włączone komendy. Sprawdź czas
+pomijania początku transmisji oraz odstęp między shotami. W profilu oszczędnym
+reakcje automatyczne są wyłączone. Przycisk SHOT omija pomijanie początku live.
+W Shoty → Klipy sprawdź osobno potwierdzenie Twitch i lokalny MP4. Odmowa lub
+brak potwierdzenia nie zatrzymują lokalnej kopii. W razie wątpliwości sprawdź
+klipy na Twitchu. Odrzucenie lokalnej kopii nie usuwa klipu z Twitcha.
+Dawne prywatne znaczniki nie są automatycznie publikowane.
+W Shotach są też Montaż, Publikacje i Twitch i VOD.
+W Funkcjach wyszukaj potrzebną czynność. W Klipach wybierz Kolejka lub
+Montuj. Jeśli brakuje MP4, sprawdź bufor OBS i dostępność własnego VOD.
+Montaż, napisy, nasłuch, czat i SHOT działają bez odblokowania AI.
+Aktualizacje pozostają ręczne.
+
+6. Dziesięć narzędzi twórcy
+• Steruj OBS. Przypisz sceny, mikrofon, źródła i bezpieczną scenę bez pulpitu.
+  Zapisz zmiany. Sprawdź Prywatność przed live. Wracam nie odblokowuje mikrofonu.
+  Automatyka rozpoznaje wpisane nazwy procesów i źródeł. Nie czyta treści
+  ekranu. Nie pokazuj danych prywatnych nawet przy aktywnej ochronie.
+• Steruj głosem. Włącz nasłuch lokalnego mikrofonu i komendy. Powiedz
+  „DaCrew przerwa” lub „DaCrew wracam”. Makra przetestuj przed transmisją.
+• Odpowiedz widzom. Oznaczaj odpowiedzi i sprawdzaj sugestie spamu.
+  Tłumaczenie opcjonalnie wymaga własnego LibreTranslate na 127.0.0.1:5000.
+• Strażnik. Ustaw próg bitrate i włącz kontrolę obrazu. Ostrzeżenia są
+  przybliżone. Do wykrycia mowy przy wyciszeniu potrzebny jest osobny sygnał.
+• Porównaj transmisje. Raport powstaje po wykryciu końca live przez Twitch.
+  Zawiera pomiary z czasu działania programu. Dostępnych jest 30 raportów.
+  W Statystyki → Transmisje live wybierz dwie transmisje do porównania.
+  Wyniki i czas oglądania są przybliżone, zależą od czasu nasłuchu i uprawnień.
+• Przygotuj stream. Wybierz wyłącznie zaufane lokalne programy EXE.
+  Uruchomienie przygotowań włącza obsługę OBS, powtórki i nasłuch.
+  Sprawdź ostrzeżenia. Start transmisji i zmiana danych kanału wymagają zgody.
+• Zaangażuj widzów. Wpisz pytanie i od 2 do 5 odpowiedzi w osobnych polach.
+  Głosy na czacie to numery 1–5. Zapisy do gry przez !gram, wyjście
+  przez !wychodze. Propozycja widza to !wyzwanie i tekst. Wiadomości na
+  czacie, punkty kanału i statystyki obserwujących wymagają dodatkowych zgód.
+• Połącz telefon. Tylko w zaufanej prywatnej sieci Wi-Fi. HTTP nie szyfruje
+  ruchu. Nie pokazuj QR na streamie. Zeskanuj w ciągu 2 minut, po pracy
+  wyłącz pilota. Nie otwieraj portu w internecie. Sesja trwa do 8 godzin.
+• Zaplanuj posty i współprace. Wpisy skopiuj ze schowka. Publikuj samodzielnie.
+• Rozlicz finanse kanału. Własny rejestr PLN, terminy, saldo i cel miesięczny.
+  CSV trafia do schowka. Zapis lokalny w profilu kanału nie jest szyfrowany.
+  Nie podawaj numerów kart, danych kont ani haseł. Kopię profilu chroń
+  przed dostępem innych osób.
+
+7. Wsparcie AI
+Dostęp po zalogowaniu i połączeniu konta Twitch.
+Nie trzeba wpisywać klucza ponownie w zakładce AI.
+W Rozmowie wybierz Qwen3 i zapisz ustawienia. Kliknij Pobierz i sprawdź model.
+Model 4B potrzebuje 2,50 GB na dysku, domyślny 8B około 5,03 GB.
+Qwen3-VL do obrazu pobierzesz osobno. Komendy i pamięć działają bez Qwen.
+Historia rozmów na dysku jest domyślnie wyłączona. Przed transmisją sprawdź
+mikrofon, dźwięk i to, które okna są widoczne na antenie.
+Otwórz Pomoc i komendy w DaCrew AI Studio. Wybierz Analizuj moje shoty,
+zaznacz źródła i przejrzyj ocenę. Testuj w Montażu otwiera lokalny plan.
+Studio wykonuje obliczenia na CPU. Nie ma połączenia z zewnętrznym asystentem.
+Własne zewnętrzne automatyzacje sprawdź osobno. Nie zatrzymuje ich instalacja.
+Na pulpicie pod nasłuchem porównasz obciążenie aplikacji i komputera.
+Przerwa zbiera pytania, nowe osoby i zdarzenia także bez OBS. Wracam kończy
+podsumowanie. Obie czynności pozostawiają bieżącą scenę bez zmian.
+PIN chroni zapisane logowanie na tym urządzeniu.
+
+8. Zgłaszanie problemu
+Otwórz Logi i raport. W polu „Co nie działa?” opisz czynność, godzinę, oczekiwany
+i rzeczywisty wynik. Nie podawaj haseł, tokenów ani prywatnych danych.
+Zapisz raport JSON do diagnostyki lub eksportuj logi TXT, jeśli chcesz także informacje.
+Dziennik przechowuje 2000 ostatnich zdarzeń. Powtórzenia w ciągu 5 s są łączone.
+Raport zawiera opis, parametry techniczne, błędy i ostrzeżenia. Sprawdź plik przed
+jego udostępnieniem. Program nie wysyła raportu automatycznie.
