@@ -1,17 +1,19 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.6.4 • Windows x64
+## DaCrew Help Desk 2.6.5 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.4/DaCrew-Setup-BETA-testy-2.6.4-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.5/DaCrew-Setup-BETA-testy-2.6.5-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.4/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.4/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.5/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.5/DaCrew-AI-Instrukcja.txt)
 
-### Nowości w 2.6.4
+### Nowości w 2.6.5
 
-- **DaCrew Original** z lekkim przejściem między kartami, błyskiem CP w menu i powiadomieniem o awansie. Ruch można ograniczyć w ustawieniach widoku lub w Windows.
-- **Crew Point** z poziomem twórcy, misjami, sezonem, ekipą, poleceniami i głosowaniem na pomysły. Wydawanie CP nie obniża poziomu. Wnioski za czas transmisji nadal zatwierdza właściciel.
-- **Connect → Mój profil** z tablicą autora, komentarzami, reakcjami, galerią osiągnięć i gablotą na 5 odznak. Osobne sekcje administracyjne, lista powiadomień i skrót do nieprzeczytanej rozmowy.
-- **Studio LIVE** z podglądem powtórki przed emisją, dodatkowym filtrem powtarzanych reakcji w trybie Quality First i lokalnym eksportem DaCrew Wrapped do PNG po transmisji.
+- **Connect** · obserwowanie także starszych widocznych profili z potwierdzonym Twitchem, odczyt stanu po zapisie, odpowiedzi, wzmianki @nick, serca przy komentarzach i przypinanie wpisu na własnej tablicy.
+- **DaCrew Passport** · własne tło, opis, gry, link, odznaki i eksport PNG. Historia powiadomień na tym urządzeniu z opcjonalnymi dźwiękami dla poszczególnych kategorii.
+- **Control Center** · lista rang zespołowych w Connect pobierana z panelu. Nadanie uprawnień wymaga powiązanego konta, potwierdzenia właściciela i MFA. Statystyki infrastruktury bez danych logowania.
+- **Crew Point** · serie dni, zmienny cel tygodnia, wspólny cel społeczności, odznaka za 5 godzin sezonu i planowanie weekendów z premią za zatwierdzone kwadranse.
+- **Studio LIVE** · osobne pomiary strat OBS, kalkulator pasma dla kilku wyjść i dobór momentów z uwzględnieniem ocen własnych shotów po włączeniu dopasowania. Menu z kolejnością sekcji i ulubionymi.
+- **YouTube** · sprawdzanie zapisanej sesji i obsługa polskich znaków w nazwie kanału. Pierwsze logowanie wykonujesz w oddzielnym oknie Chrome lub Edge.
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -25,7 +27,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`5c5afa89d30c14f6ae6534a96426f4bdfea5d53f7041bcc28fec8806556254dd`
+`40efef88556340d3f40ff4f193a256cc1bda6ddc1582883be298f6facc7b15d2`
 
 ### Transmisja i prywatność
 
