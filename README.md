@@ -1,19 +1,19 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.6.5 • Windows x64
+## DaCrew Help Desk 2.6.6 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.5/DaCrew-Setup-BETA-testy-2.6.5-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.6/DaCrew-Setup-BETA-testy-2.6.6-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.5/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.5/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.6/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.6/DaCrew-AI-Instrukcja.txt)
 
-### Nowości w 2.6.5
+### Nowości w 2.6.6
 
-- **Connect** · obserwowanie także starszych widocznych profili z potwierdzonym Twitchem, odczyt stanu po zapisie, odpowiedzi, wzmianki @nick, serca przy komentarzach i przypinanie wpisu na własnej tablicy.
-- **DaCrew Passport** · własne tło, opis, gry, link, odznaki i eksport PNG. Historia powiadomień na tym urządzeniu z opcjonalnymi dźwiękami dla poszczególnych kategorii.
-- **Control Center** · lista rang zespołowych w Connect pobierana z panelu. Nadanie uprawnień wymaga powiązanego konta, potwierdzenia właściciela i MFA. Statystyki infrastruktury bez danych logowania.
-- **Crew Point** · serie dni, zmienny cel tygodnia, wspólny cel społeczności, odznaka za 5 godzin sezonu i planowanie weekendów z premią za zatwierdzone kwadranse.
-- **Studio LIVE** · osobne pomiary strat OBS, kalkulator pasma dla kilku wyjść i dobór momentów z uwzględnieniem ocen własnych shotów po włączeniu dopasowania. Menu z kolejnością sekcji i ulubionymi.
-- **YouTube** · sprawdzanie zapisanej sesji i obsługa polskich znaków w nazwie kanału. Pierwsze logowanie wykonujesz w oddzielnym oknie Chrome lub Edge.
+- **Stream Assistant** · lokalne wskazówki na pulpicie. Osobno włączysz reakcje na wzrost aktywności czatu, wyciszone mikrofony OBS, spadek bitrate, otwarte pytania i najlepszy shot dnia.
+- **Auto SHOT** · reguły uwzględniają przebieg rozmowy, puentę i reakcje widzów. Włączone uczenie z ocen korzysta z przykładów danego kanału i gry. Studio LIVE pamięta ostatnią kartę.
+- **Connect** · edycja własnych postów i komentarzy, historia rozmowy, ustawienia widoczności Passport, aktywność obserwujących i wybieranie linku Twitch do shota z biblioteki.
+- **Crew Point** · kalendarz, nowe cele miesięczne, ochrona jednego dnia przerwy w serii tygodniowej, prestiż i powiadomienia o dostępności nagród.
+- **Narzędzia** · skalowanie warstw z Shift, kopiowanie stylu pojedynczego licznika, wznowienie Decka po wybudzeniu i przywracanie preferencji po poprawnej kontroli.
+- **Control Center** · sesje, filtry, czasowe ograniczenia i obsługa zgłoszeń. Serwerowy odbiór poczty i wysyłka odpowiedzi wymagają osobnego uruchomienia. Adres pomocy to support@dacrew.pl.
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -27,7 +27,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`40efef88556340d3f40ff4f193a256cc1bda6ddc1582883be298f6facc7b15d2`
+`c6d835d07238d1547ee7ac3a537a0ac07e8d573ab22441b0ea64232accfe10ce`
 
 ### Transmisja i prywatność
 
