@@ -1,18 +1,17 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.6.2 • Windows x64
+## DaCrew Help Desk 2.6.3 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.2/DaCrew-Setup-BETA-testy-2.6.2-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.3/DaCrew-Setup-BETA-testy-2.6.3-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.2/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.2/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.3/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.3/DaCrew-AI-Instrukcja.txt)
 
-### Nowości w 2.6.2
+### Nowości w 2.6.3
 
-- **DaCrew Original** zostaje. Zachowaliśmy menu 2.6.1 i rozdzieliliśmy ikony od tekstu na pulpicie. Przycisk **Widok** pozwala zmienić gęstość, szerokość i widoczne sekcje. Dzwonek otwiera powiadomienia i ostatnie narzędzia.
-- **Pulpit → DaCrew Deck** otwiera edytor pilota na komputerze. Dodawaj strony, foldery, wskaźniki i sekwencje akcji. Połącz telefon kodem QR w zaufanej sieci Wi-Fi. Kod realizatora daje dostęp tylko do nakładki i wyników.
-- **Socjalna → Tablica → Znajdź twórcę i obserwuj** działa również bez wpisu danego twórcy. Zdjęcia z Twitcha są widoczne tam, gdzie Connect udostępnia obsługiwany adres.
-- **Control Center** dla uprawnionych osób z Authenticatorem. Właściciel przydziela rangi i wybiera osobno widoczne sekcje oraz dozwolone działania. Finanse i marketing mają rejestry do ręcznej obsługi. Płatności są wyłączone.
-- Widok kafelków i filtry klipów, wyszukiwarka ustawień, ładowanie cięższych narzędzi po otwarciu i ikona DaCrew w pliku programu.
+- **Crew Point** w menu aplikacji i na stronie konta. Włącz pomiar w Portfelu. Za każde 15 minut live z DaCrew powstaje wniosek o 5 CP, do 120 CP dziennie. Dodatkowe premie za regularność, misje i 144 progi osiągnięć. Liczymy od uruchomienia pomiaru. Rozliczenie wymaga akceptacji właściciela.
+- **Nagrody i kolekcja** z celem, historią, przypinaniem ozdoby na tablicy i zwrotem za anulowanie oczekującej rezerwacji. CP są punktami programu beta bez wartości pieniężnej. Odznaki specjalne przyznaje wyłącznie właściciel.
+- **Mały pulpit** z miernikiem, dużym przyciskiem SHOT, wspólnym przyciskiem przerwy i powrotu oraz ustawieniem pozycji nad innymi oknami.
+- **Deck** z trybem Symulator. Sprawdź kroki makra przed użyciem. Próba dotyczy kafelków w Decku. Przycisk Prywatność w nagłówku telefonu nadal działa.
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -26,7 +25,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`0549f94e621dcb31bdcf5179b67162c5ca1721f6996e5c128e37d4493148d60b`
+`1c8bed206ae3eb6e3fbc5e2fed65aedcceccea06ba784aa67f34149fb7dbe9cf`
 
 ### Transmisja i prywatność
 
