@@ -1,17 +1,17 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.6.3 • Windows x64
+## DaCrew Help Desk 2.6.4 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.3/DaCrew-Setup-BETA-testy-2.6.3-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.4/DaCrew-Setup-BETA-testy-2.6.4-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.3/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.3/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.4/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.4/DaCrew-AI-Instrukcja.txt)
 
-### Nowości w 2.6.3
+### Nowości w 2.6.4
 
-- **Crew Point** w menu aplikacji i na stronie konta. Włącz pomiar w Portfelu. Za każde 15 minut live z DaCrew powstaje wniosek o 5 CP, do 120 CP dziennie. Dodatkowe premie za regularność, misje i 144 progi osiągnięć. Liczymy od uruchomienia pomiaru. Rozliczenie wymaga akceptacji właściciela.
-- **Nagrody i kolekcja** z celem, historią, przypinaniem ozdoby na tablicy i zwrotem za anulowanie oczekującej rezerwacji. CP są punktami programu beta bez wartości pieniężnej. Odznaki specjalne przyznaje wyłącznie właściciel.
-- **Mały pulpit** z miernikiem, dużym przyciskiem SHOT, wspólnym przyciskiem przerwy i powrotu oraz ustawieniem pozycji nad innymi oknami.
-- **Deck** z trybem Symulator. Sprawdź kroki makra przed użyciem. Próba dotyczy kafelków w Decku. Przycisk Prywatność w nagłówku telefonu nadal działa.
+- **DaCrew Original** z lekkim przejściem między kartami, błyskiem CP w menu i powiadomieniem o awansie. Ruch można ograniczyć w ustawieniach widoku lub w Windows.
+- **Crew Point** z poziomem twórcy, misjami, sezonem, ekipą, poleceniami i głosowaniem na pomysły. Wydawanie CP nie obniża poziomu. Wnioski za czas transmisji nadal zatwierdza właściciel.
+- **Connect → Mój profil** z tablicą autora, komentarzami, reakcjami, galerią osiągnięć i gablotą na 5 odznak. Osobne sekcje administracyjne, lista powiadomień i skrót do nieprzeczytanej rozmowy.
+- **Studio LIVE** z podglądem powtórki przed emisją, dodatkowym filtrem powtarzanych reakcji w trybie Quality First i lokalnym eksportem DaCrew Wrapped do PNG po transmisji.
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -25,7 +25,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`1c8bed206ae3eb6e3fbc5e2fed65aedcceccea06ba784aa67f34149fb7dbe9cf`
+`5c5afa89d30c14f6ae6534a96426f4bdfea5d53f7041bcc28fec8806556254dd`
 
 ### Transmisja i prywatność
 
