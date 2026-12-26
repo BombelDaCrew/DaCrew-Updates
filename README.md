@@ -1,19 +1,18 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.7.0 • Windows x64
+## DaCrew Help Desk 2.7.1 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.0/DaCrew-Setup-BETA-testy-2.7.0-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.1/DaCrew-Setup-BETA-testy-2.7.1-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.0/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.0/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.1/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.1/DaCrew-AI-Instrukcja.txt)
 
-### Centrum współprac i reklam
+### DaCrew Business
+- Osobne logowanie i rejestracja dla firmy i twórcy na DaCrew.pl. Na ekranie startowym Windows wybierz Panel firmy. Korzysta z tej samej strony w osobnym oknie bez dostępu do studia twórcy.
+- Moje kampanie, zgłoszenia, wyniki, budżet i profil firmy. Zestawienia obejmują zgłoszenia i wykonanie zleceń. Płatności są wyłączone.
+- Materiały reklamowe. Firma wysyła PNG, JPG, WebP lub MP4 do sprawdzenia. Po zatwierdzeniu przez DaCrew i przydziale miejsca znajdziesz je w Socjalna → Współprace → Materiały reklamowe.
+- Dotychczasowe konta twórców zachowują uprawnienia. Rejestracja marki wymaga osobnego adresu i weryfikacji.
 
-- W aplikacji wybierz **Socjalna → Współprace**. Filtruj oferty, zgłaszaj swój kanał, sprawdzaj decyzje i przesyłaj publiczne linki do realizacji na Twitchu.
-- Strefa firmy obsługuje weryfikację polskich firm i oferty czterech typów. DaCrew zatwierdza marki, kampanie i przydział miejsc. Lista ofert na starcie może być pusta.
-- Zatwierdzoną kampanię typu Overlay uruchomisz w trakcie transmisji jednorazowo lub cyklicznie. Wymaga warstwy „Kampania partnera” w Overlay Studio i podłączonego źródła OBS. Pamiętaj o oznaczeniu treści sponsorowanych na Twitchu.
-- Rejestr rozliczeń służy do odnotowania decyzji. Ta wersja nie przetwarza płatności i nie zleca wypłat. Kontakt z zespołem przez support@dacrew.pl.
-
-[Strefa firmy na DaCrew.pl](https://dacrew.pl/konto/#firmy)
+[Strefa firmy na DaCrew.pl](https://dacrew.pl/logowanie/?typ=firma)
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -27,7 +26,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`0e467d8e3ad98f6a78590251b28c6e8b3d1f27417ff0ba436d2be87ff3fcaa52`
+`12bc8c47cc230d8bb346a9653b2c0a09159851cd820f431dcec4afee4f3df2f5`
 
 ### Transmisja i prywatność
 
