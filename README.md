@@ -1,19 +1,19 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.6.6 • Windows x64
+## DaCrew Help Desk 2.7.0 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.6/DaCrew-Setup-BETA-testy-2.6.6-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.0/DaCrew-Setup-BETA-testy-2.7.0-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.6/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.6.6/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.0/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.0/DaCrew-AI-Instrukcja.txt)
 
-### Nowości w 2.6.6
+### Centrum współprac i reklam
 
-- **Stream Assistant** · lokalne wskazówki na pulpicie. Osobno włączysz reakcje na wzrost aktywności czatu, wyciszone mikrofony OBS, spadek bitrate, otwarte pytania i najlepszy shot dnia.
-- **Auto SHOT** · reguły uwzględniają przebieg rozmowy, puentę i reakcje widzów. Włączone uczenie z ocen korzysta z przykładów danego kanału i gry. Studio LIVE pamięta ostatnią kartę.
-- **Connect** · edycja własnych postów i komentarzy, historia rozmowy, ustawienia widoczności Passport, aktywność obserwujących i wybieranie linku Twitch do shota z biblioteki.
-- **Crew Point** · kalendarz, nowe cele miesięczne, ochrona jednego dnia przerwy w serii tygodniowej, prestiż i powiadomienia o dostępności nagród.
-- **Narzędzia** · skalowanie warstw z Shift, kopiowanie stylu pojedynczego licznika, wznowienie Decka po wybudzeniu i przywracanie preferencji po poprawnej kontroli.
-- **Control Center** · sesje, filtry, czasowe ograniczenia i obsługa zgłoszeń. Serwerowy odbiór poczty i wysyłka odpowiedzi wymagają osobnego uruchomienia. Adres pomocy to support@dacrew.pl.
+- W aplikacji wybierz **Socjalna → Współprace**. Filtruj oferty, zgłaszaj swój kanał, sprawdzaj decyzje i przesyłaj publiczne linki do realizacji na Twitchu.
+- Strefa firmy obsługuje weryfikację polskich firm i oferty czterech typów. DaCrew zatwierdza marki, kampanie i przydział miejsc. Lista ofert na starcie może być pusta.
+- Zatwierdzoną kampanię typu Overlay uruchomisz w trakcie transmisji jednorazowo lub cyklicznie. Wymaga warstwy „Kampania partnera” w Overlay Studio i podłączonego źródła OBS. Pamiętaj o oznaczeniu treści sponsorowanych na Twitchu.
+- Rejestr rozliczeń służy do odnotowania decyzji. Ta wersja nie przetwarza płatności i nie zleca wypłat. Kontakt z zespołem przez support@dacrew.pl.
+
+[Strefa firmy na DaCrew.pl](https://dacrew.pl/konto/#firmy)
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -27,7 +27,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`c6d835d07238d1547ee7ac3a537a0ac07e8d573ab22441b0ea64232accfe10ce`
+`0e467d8e3ad98f6a78590251b28c6e8b3d1f27417ff0ba436d2be87ff3fcaa52`
 
 ### Transmisja i prywatność
 
