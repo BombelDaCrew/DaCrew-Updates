@@ -1,21 +1,17 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.7.2 • Windows x64
+## DaCrew Help Desk 2.7.3 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.2/DaCrew-Setup-BETA-testy-2.7.2-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.3/DaCrew-Setup-BETA-testy-2.7.3-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.2/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.2/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.3/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.3/DaCrew-AI-Instrukcja.txt)
 
-### Auto SHOT i Studio LIVE
-- Auto SHOT lepiej rozpoznaje finał akcji bez głośnego czatu i ponownie ocenia spóźnione reakcje. Licznik tempa uwzględnia zapisane zdarzenia. Własne limity zostają. Aby zwiększyć czułość, w Studio LIVE otwórz Auto SHOT, wybierz „Więcej akcji” i zapisz progi.
-- Po transmisji porównasz aktywność czatu, spadki widowni i cel na kolejny live. Deck obsługuje przyciemnianie, zmianę strony według programu i kontrolowane ponowienie ręcznej emisji reklamy.
+### Connect na wspólnym komputerze
+- Connect używa profilu Twitch powiązanego z aktywnym kontem DaCrew. Logowanie w przeglądarce do innego kanału nie zmienia użytkownika Connect.
+- Zaktualizuj aplikację. W Socjalnej zaznacz zgodę i wybierz **Otwórz Connect**. Jeśli brakuje powiązania, najpierw połącz własny Twitch w zakładce Konta. Starsze wersje korzystające z osobnego logowania Twitch wymagają aktualizacji, aby otworzyć Connect.
+- Na współdzielonym komputerze po zakończeniu pracy wyloguj się z DaCrew w aplikacji i na stronie. Rozłączenie samego Connect pozostawia zalogowane konto DaCrew.
 
-### Connect i współprace
-- Wybierz widoczność wpisu, obserwuj tematy lub zgłoś gotowość do wspólnej gry na dwie godziny.
-- Media Kit ma osobne zgody na publiczny link i widoczność dla zweryfikowanych firm. Doszły zaproszenia, terminy, kalkulator i raporty. Liczymy wysłanie reklamy do nakładki, bez pomiaru widzów. Płatności są wyłączone.
-- Na stronie konta sprawdzisz sesje i zakończysz dostęp z innego urządzenia.
-
-[Strefa firmy na DaCrew.pl](https://dacrew.pl/logowanie/?typ=firma)
+[Connect na DaCrew.pl](https://dacrew.pl/connect/)
 
 ### Konto DaCrew przed połączeniem platform
 
@@ -29,7 +25,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`ec88883e31232a4b6ca432fd065d9cd5eae856a03242f026232e75a4b7d83ed1`
+`014cb0ae6434d2ca5e9422f828878c77948ddf687b8cfdaf3b05a21c8a1a01a4`
 
 ### Transmisja i prywatność
 
