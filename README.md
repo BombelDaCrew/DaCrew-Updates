@@ -1,14 +1,18 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.7.4 • Windows x64
+## DaCrew Help Desk 2.7.5 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.4/DaCrew-Setup-BETA-testy-2.7.4-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.5/DaCrew-Setup-BETA-testy-2.7.5-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.4/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.4/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.5/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.5/DaCrew-AI-Instrukcja.txt)
 
-### Kontrola magazynu DaCrew
-- Właściciel po dodatkowej weryfikacji może sprawdzić w Control Center dostępne miejsce, czas raportu i wynik kontroli zapisu. Stare pomiary są oznaczane jako utrata kontaktu.
-- Aktualizacja zachowuje lokalne nagrania, konfigurację i powiązania Connect. Nie wymaga konfiguracji serwera przez użytkownika.
+### Studio, misje i pilotaż magazynu
+- W Studio LIVE porównaj pominięte momenty z ręcznymi shotami po transmisji. Sam wybierasz, czy zastosować proponowany próg.
+- W kalkulatorze multistreamingu sprawdź enkodery H.264 i opcjonalnie zmierz upload. Test wysyła do Cloudflare do 3 MiB losowych danych. Nie uruchamia transmisji.
+- W Connect otwórz DaCrew Cloud → Misje CP. Postępy są obliczane z zarejestrowanych transmisji. Wspólny dzień w ekipie nie wymaga jednoczesnego nadawania.
+- W Overlay Studio zapiszesz konfigurację w profilu i sprawdzisz koszt generowania SVG. Pliki graficzne, lokalne multimedia i fonty wymagają ponownego podłączenia na drugim komputerze.
+- W historii współpracy możesz złożyć propozycję zmiany warunków. Nie zmienia ona automatycznie budżetu.
+- Magazyn plików jest w zamkniętym pilotażu i wymaga połączenia z serwerem. Transfery użytkowników i publiczne linki nie zostały uruchomione. Aplikacja nie wysyła automatycznie Twoich nagrań.
 
 [Connect na DaCrew.pl](https://dacrew.pl/connect/)
 
@@ -24,7 +28,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`7809456065b658b79efcc5c7acf62df371acf7e2fe2325cc769a3f6268ad36cf`
+`725eb8112947cdaab5c15843ea714e104a5cc140a11df671a3f5b0571a0f63ff`
 
 ### Transmisja i prywatność
 
