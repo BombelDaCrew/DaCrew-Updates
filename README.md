@@ -1,16 +1,19 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.7.1 • Windows x64
+## DaCrew Help Desk 2.7.2 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.1/DaCrew-Setup-BETA-testy-2.7.1-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.2/DaCrew-Setup-BETA-testy-2.7.2-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.1/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.1/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.2/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.2/DaCrew-AI-Instrukcja.txt)
 
-### DaCrew Business
-- Osobne logowanie i rejestracja dla firmy i twórcy na DaCrew.pl. Na ekranie startowym Windows wybierz Panel firmy. Korzysta z tej samej strony w osobnym oknie bez dostępu do studia twórcy.
-- Moje kampanie, zgłoszenia, wyniki, budżet i profil firmy. Zestawienia obejmują zgłoszenia i wykonanie zleceń. Płatności są wyłączone.
-- Materiały reklamowe. Firma wysyła PNG, JPG, WebP lub MP4 do sprawdzenia. Po zatwierdzeniu przez DaCrew i przydziale miejsca znajdziesz je w Socjalna → Współprace → Materiały reklamowe.
-- Dotychczasowe konta twórców zachowują uprawnienia. Rejestracja marki wymaga osobnego adresu i weryfikacji.
+### Auto SHOT i Studio LIVE
+- Auto SHOT lepiej rozpoznaje finał akcji bez głośnego czatu i ponownie ocenia spóźnione reakcje. Licznik tempa uwzględnia zapisane zdarzenia. Własne limity zostają. Aby zwiększyć czułość, w Studio LIVE otwórz Auto SHOT, wybierz „Więcej akcji” i zapisz progi.
+- Po transmisji porównasz aktywność czatu, spadki widowni i cel na kolejny live. Deck obsługuje przyciemnianie, zmianę strony według programu i kontrolowane ponowienie ręcznej emisji reklamy.
+
+### Connect i współprace
+- Wybierz widoczność wpisu, obserwuj tematy lub zgłoś gotowość do wspólnej gry na dwie godziny.
+- Media Kit ma osobne zgody na publiczny link i widoczność dla zweryfikowanych firm. Doszły zaproszenia, terminy, kalkulator i raporty. Liczymy wysłanie reklamy do nakładki, bez pomiaru widzów. Płatności są wyłączone.
+- Na stronie konta sprawdzisz sesje i zakończysz dostęp z innego urządzenia.
 
 [Strefa firmy na DaCrew.pl](https://dacrew.pl/logowanie/?typ=firma)
 
@@ -26,7 +29,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`12bc8c47cc230d8bb346a9653b2c0a09159851cd820f431dcec4afee4f3df2f5`
+`ec88883e31232a4b6ca432fd065d9cd5eae856a03242f026232e75a4b7d83ed1`
 
 ### Transmisja i prywatność
 
