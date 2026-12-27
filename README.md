@@ -1,15 +1,14 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.7.3 • Windows x64
+## DaCrew Help Desk 2.7.4 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.3/DaCrew-Setup-BETA-testy-2.7.3-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.4/DaCrew-Setup-BETA-testy-2.7.4-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.3/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.3/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.4/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.4/DaCrew-AI-Instrukcja.txt)
 
-### Connect na wspólnym komputerze
-- Connect używa profilu Twitch powiązanego z aktywnym kontem DaCrew. Logowanie w przeglądarce do innego kanału nie zmienia użytkownika Connect.
-- Zaktualizuj aplikację. W Socjalnej zaznacz zgodę i wybierz **Otwórz Connect**. Jeśli brakuje powiązania, najpierw połącz własny Twitch w zakładce Konta. Starsze wersje korzystające z osobnego logowania Twitch wymagają aktualizacji, aby otworzyć Connect.
-- Na współdzielonym komputerze po zakończeniu pracy wyloguj się z DaCrew w aplikacji i na stronie. Rozłączenie samego Connect pozostawia zalogowane konto DaCrew.
+### Kontrola magazynu DaCrew
+- Właściciel po dodatkowej weryfikacji może sprawdzić w Control Center dostępne miejsce, czas raportu i wynik kontroli zapisu. Stare pomiary są oznaczane jako utrata kontaktu.
+- Aktualizacja zachowuje lokalne nagrania, konfigurację i powiązania Connect. Nie wymaga konfiguracji serwera przez użytkownika.
 
 [Connect na DaCrew.pl](https://dacrew.pl/connect/)
 
@@ -25,7 +24,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`014cb0ae6434d2ca5e9422f828878c77948ddf687b8cfdaf3b05a21c8a1a01a4`
+`7809456065b658b79efcc5c7acf62df371acf7e2fe2325cc769a3f6268ad36cf`
 
 ### Transmisja i prywatność
 
