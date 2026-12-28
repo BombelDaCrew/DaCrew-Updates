@@ -1,18 +1,22 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.7.5 • Windows x64
+## DaCrew Help Desk 2.7.6 • Windows x64
 
-**[Pobierz instalator EXE (153,7 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.5/DaCrew-Setup-BETA-testy-2.7.5-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,8 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.6/DaCrew-Setup-BETA-testy-2.7.6-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.5/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.5/DaCrew-AI-Instrukcja.txt)
+[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.6/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.6/DaCrew-AI-Instrukcja.txt)
 
-### Studio, misje i pilotaż magazynu
-- W Studio LIVE porównaj pominięte momenty z ręcznymi shotami po transmisji. Sam wybierasz, czy zastosować proponowany próg.
-- W kalkulatorze multistreamingu sprawdź enkodery H.264 i opcjonalnie zmierz upload. Test wysyła do Cloudflare do 3 MiB losowych danych. Nie uruchamia transmisji.
-- W Connect otwórz DaCrew Cloud → Misje CP. Postępy są obliczane z zarejestrowanych transmisji. Wspólny dzień w ekipie nie wymaga jednoczesnego nadawania.
-- W Overlay Studio zapiszesz konfigurację w profilu i sprawdzisz koszt generowania SVG. Pliki graficzne, lokalne multimedia i fonty wymagają ponownego podłączenia na drugim komputerze.
-- W historii współpracy możesz złożyć propozycję zmiany warunków. Nie zmienia ona automatycznie budżetu.
-- Magazyn plików jest w zamkniętym pilotażu i wymaga połączenia z serwerem. Transfery użytkowników i publiczne linki nie zostały uruchomione. Aplikacja nie wysyła automatycznie Twoich nagrań.
+### Connect, wizytówki i łatwiejszy start
+- Na tablicy Connect otwórz Odkrywaj, uzupełnij dodatkowy profil i sprawdź, co łączy Cię z innymi twórcami.
+- Twórz grupy z rozmową dla członków, planuj wydarzenia, dodawaj poradniki i oznaczaj rozwiązania pytań.
+- W swoim profilu przygotuj Media Kit po polsku lub z angielskimi nagłówkami. Pobierz skrót PNG albo pięciostronicowy PDF.
+- W Connect możesz schować wpis i zachować szkic podczas pracy na tablicy. Zdjęcia są dostępne w pilotażu Cloud.
+- Otwórz lokalny klip z miniatury w Shotach. Sprawdź MP4 bez szukania pliku w folderze.
+- DaCrew dłużej sprawdza potwierdzenie utworzenia klipu na Twitchu. Nadal możesz odzyskać film z dostępnego VOD.
+- Przypnij albo zarchiwizuj rozmowę. Wycisz powiadomienia z niej na godzinę. W Cloud ustaw lokalne nazwy i foldery.
+- Wyczyść wybrane powiadomienia i ustaw czas przechowywania. Zwykłe pominięcie reakcji przez Auto SHOT nie jest alarmem Twitcha.
+- Licznik przekleństw filtruje powtórzone fragmenty rozpoznanej mowy.
+- W ustawieniach YouTube wybierz Chrome lub Edge. Z menu wersji uruchom przewodnik po studiu.
 
 [Connect na DaCrew.pl](https://dacrew.pl/connect/)
 
@@ -28,7 +32,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`725eb8112947cdaab5c15843ea714e104a5cc140a11df671a3f5b0571a0f63ff`
+`03c15d41ed82edad5d0f250661a3a509b4476b6ba3802fa58dad30f04c85193b`
 
 ### Transmisja i prywatność
 
