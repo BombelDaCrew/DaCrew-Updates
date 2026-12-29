@@ -1,5 +1,30 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.3 • Studio Creative • Windows x64
+
+**[Pobierz instalator EXE (154,0 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.3/DaCrew-Setup-BETA-testy-2.8.3-Windows-x64.exe)**
+
+### Co się zmieniło
+
+- **Własny Stream → Źródła i sceny**. Przeciągnij krawędź lub narożnik, aby zmienić rozmiar nawet do 500% kadru. Alt przycina, Shift zachowuje proporcje przy przeciąganiu za narożnik. Ustawisz też pozycję i przycięcie w pikselach, krycie i zaokrąglenie.
+- **Nakładki DaCrew**. Dodaj planszę startową, przerwę, zakończenie, wizytówkę, ramkę kamery lub belkę partnera. Dopasuj treść i kolor.
+- **Przejścia**. W trybie studyjnym wypróbuj Neonowy skos, Orbitę, Żaluzje, Kurtynę, Zbliżenie i Falę. Zmień czas animacji i sprawdź efekt bez zmiany obrazu programu.
+- **Mikser**. Domyślne wyjście Windows możesz przechwycić bez obrazu pulpitu. Obejmuje także rozmowy i powiadomienia. Dodasz do 12 dodatkowych kanałów, w tym muzykę i efekty z plików. Studio zapamiętuje ustawienia profilu. Po ponownym otwarciu podłącz źródła i pliki ręcznie.
+- **Kamera**. W Asystencie reżyserki włącz kadrowanie twarzy. Zoom ustawisz od 1× do 4×, a wygładzanie od 80 do 900 ms.
+- **Overlay Studio → Napisy na żywo**. Zastosuj układ i włącz napisy z lokalnego nasłuchu Whisper. Cenzura maskuje rozpoznane przekleństwa w tekście. Dźwięk pozostaje bez zmian. Filtr i transkrypcja mogą się mylić.
+
+### Przed instalacją
+
+Zapisz pracę i zamknij DaCrew. Uruchom pobrany instalator bez odinstalowywania poprzedniej wersji. To beta. Własny Stream pozostaje studiem testowym z lokalnym nagrywaniem. Do nadawania używaj nadal OBS. Dźwięk Windows, kamerę i opóźnienie napisów sprawdź na swoim sprzęcie przed transmisją.
+
+Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows może wyświetlić ostrzeżenie o nieznanym wydawcy. Nie wyłączaj zabezpieczeń.
+
+SHA-256 instalatora
+
+`60bc841be30942850d1b776d753e3206d934df44d9d4d07d38f5b207f0bda25e`
+
+---
+
 ## DaCrew Help Desk 2.8.2 • Studio Pro • Windows x64
 
 **[Pobierz instalator EXE (154,0 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.2/DaCrew-Setup-BETA-testy-2.8.2-Windows-x64.exe)**
