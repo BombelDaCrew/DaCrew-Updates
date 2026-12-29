@@ -1,5 +1,27 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.4 • Broadcast Engine • Windows x64
+
+**[Pobierz instalator EXE](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.4/DaCrew-Setup-BETA-testy-2.8.4-Windows-x64.exe)**
+
+### Własny Stream w publicznej becie
+
+- **Multistream → wyjścia**. Przygotuj niezależne wyjścia RTMP lub RTMPS dla Twitcha, Kicka, YouTube w poziomie i pionie lub własnego serwera. Każdy cel wymaga osobnego klucza. Dla każdej platformy możesz dobrać miks i parametry. Przy zerwaniu połączenia silnik podejmuje ograniczoną liczbę ponowień.
+- **Sceny i kamera**. Wypróbuj 10 przejść, 10 zestawów graficznych, maski i filtry. Rozmycie i wycięcie tła głównej kamery działa lokalnie na CPU. Jeśli model nie załaduje się, kamera pozostaje ukryta do wyłączenia efektu lub ponownej próby.
+- **Czat i widownia**. Wyszukuj i przypinaj wiadomości, filtruj pytania, zapisuj pomiary w PDF, XLSX i CSV. Odpowiedzi na własnym czacie YouTube, moderacja i edycja opisu wymagają dodatkowej zgody Google. Kick obsługuje odbiór podpisanych zdarzeń przez własny przekaźnik HTTPS.
+- **Napisy i Deck**. Włącz lokalne napisy z mikrofonu, ustaw wygląd dla pionu i poziomu oraz opcjonalny zapis do SRT lub TXT. Cenzura dotyczy tekstu. Na sparowanym telefonie możesz włączyć miniaturę programu i zatrzymać wyjścia.
+- **Diagnostyka**. Przed wysyłaniem aplikacja sprawdza kodowanie H.264 i AAC. Obserwuj czas klatki, stan połączeń i ponowienia.
+
+### Przed pierwszym użyciem
+
+Zamknij DaCrew także w zasobniku i uruchom instalator bez odinstalowywania poprzedniej wersji. Aktualizacja jest ręczna. Instalator nie ma podpisu Authenticode. Windows może pokazać ostrzeżenie o nieznanym wydawcy. Nie wyłączaj zabezpieczeń.
+
+**Do próby wybierz symulator.** Potwierdzenie nadawania na skonfigurowanym wyjściu może wysłać prawdziwy obraz i dźwięk. Sprawdź najpierw oba kadry i dźwięk Windows. Do ważnych transmisji zachowaj sprawdzoną konfigurację OBS.
+
+Sprawdziliśmy lokalne odbiorniki RTMP i RTMPS. Nie przeprowadziliśmy transmisji na kontach platform. Miks Twitch VOD pozostaje eksperymentalny. Statystyki obejmują dostępne pomiary, a czas widoczności belki sponsora to szacunek. Nie stanowi potwierdzenia emisji u widzów.
+
+---
+
 ## DaCrew Help Desk 2.8.3 • Studio Creative • Windows x64
 
 **[Pobierz instalator EXE (154,0 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.3/DaCrew-Setup-BETA-testy-2.8.3-Windows-x64.exe)**
