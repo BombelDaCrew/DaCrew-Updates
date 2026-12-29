@@ -1,22 +1,20 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.7.6 • Windows x64
+## DaCrew Help Desk 2.7.8 • Windows x64
 
-**[Pobierz instalator EXE (153,8 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.6/DaCrew-Setup-BETA-testy-2.7.6-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,8 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.8/DaCrew-Setup-BETA-testy-2.7.8-Windows-x64.exe)**
 
-[Instrukcja uruchomienia](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.6/PIERWSZE-URUCHOMIENIE.txt) · [Podręcznik AI](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.6/DaCrew-AI-Instrukcja.txt)
+### Studio LIVE i centrum współprac
 
-### Connect, wizytówki i łatwiejszy start
-- Na tablicy Connect otwórz Odkrywaj, uzupełnij dodatkowy profil i sprawdź, co łączy Cię z innymi twórcami.
-- Twórz grupy z rozmową dla członków, planuj wydarzenia, dodawaj poradniki i oznaczaj rozwiązania pytań.
-- W swoim profilu przygotuj Media Kit po polsku lub z angielskimi nagłówkami. Pobierz skrót PNG albo pięciostronicowy PDF.
-- W Connect możesz schować wpis i zachować szkic podczas pracy na tablicy. Zdjęcia są dostępne w pilotażu Cloud.
-- Otwórz lokalny klip z miniatury w Shotach. Sprawdź MP4 bez szukania pliku w folderze.
-- DaCrew dłużej sprawdza potwierdzenie utworzenia klipu na Twitchu. Nadal możesz odzyskać film z dostępnego VOD.
-- Przypnij albo zarchiwizuj rozmowę. Wycisz powiadomienia z niej na godzinę. W Cloud ustaw lokalne nazwy i foldery.
-- Wyczyść wybrane powiadomienia i ustaw czas przechowywania. Zwykłe pominięcie reakcji przez Auto SHOT nie jest alarmem Twitcha.
-- Licznik przekleństw filtruje powtórzone fragmenty rozpoznanej mowy.
-- W ustawieniach YouTube wybierz Chrome lub Edge. Z menu wersji uruchom przewodnik po studiu.
+- Sześć sekcji menu i szybkie wyszukiwanie Ctrl+K. Na pulpicie powtórka obok SHOT. Widok scen, źródeł, miksera i wyjścia korzysta z OBS.
+- Zgłoszenia kampanii z potwierdzeniem decyzji, kolejnym krokiem i oddzielnymi rozmowami firmy oraz twórcy z DaCrew.
+- Dobór twórców w kampaniach. Ustaw zakresy statystyk, zaznacz profile i wyślij zaproszenia. Decyzję o zgłoszeniu podejmuje twórca.
+- Poprawione wejście do Control Center, licznik powiadomień, awatary w oknach rozmów i dotyk na mobilnym Decku.
+- Wybór mikrofonu i próba komendy. Ulepszone wykrywanie hasła w sąsiednich fragmentach mowy.
+- Logowanie Twitch i YouTube w przeglądarce systemowej. Google może wymagać ponownej zgody na przesyłanie filmów.
+- Zawiera też zmiany od 2.7.6, w tym okna rozmów, porównywanie wykrywania zgonów, historię sesji i diagnostykę.
+
+Testy automatyczne korzystały z danych syntetycznych. Przed transmisją sprawdź mikrofon, uprawnienia i połączenia z własnymi kontami.
 
 [Connect na DaCrew.pl](https://dacrew.pl/connect/)
 
@@ -32,7 +30,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`03c15d41ed82edad5d0f250661a3a509b4476b6ba3802fa58dad30f04c85193b`
+`97e22144eb9b24a60d196a21fde7c2a0076c5b4cfc27ff4affeb7b770c206c1e`
 
 ### Transmisja i prywatność
 
