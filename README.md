@@ -1,18 +1,17 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.8.0 • Windows x64
+## DaCrew Help Desk 2.8.1 • Windows x64
 
-**[Pobierz instalator EXE (154,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.0/DaCrew-Setup-BETA-testy-2.8.0-Windows-x64.exe)**
+**[Pobierz instalator EXE (153,8 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.1/DaCrew-Setup-BETA-testy-2.8.1-Windows-x64.exe)**
 
-### Własny Stream i nowy interfejs
+### Własny Stream, Connect i administracja
 
-- Siedem sekcji z edycją menu. Pulpit łączy SHOT, Powtórkę, Overlay Studio, współprace i Deck.
-- Własny Stream pozwala wybrać okno lub ekran, kamerę i mikrofon. Przy całym ekranie można dołączyć dźwięk wszystkich aplikacji.
-- Utwórz sceny, ustaw rozmiar i pozycję warstw, dodaj podpis i przełączaj sceny w podglądzie. Układ zostaje w profilu na komputerze.
-- Sprawdź poziomy w mikserze i zapisz próbkę WebM do 60 sekund. Wyciszenie źródeł działa niezależnie od zmiany sceny. Zapisz próbkę przed wyjściem ze studia.
-- Studio LIVE zachowuje obsługę OBS. Własny Stream działa lokalnie. Próba multistreamingu używa materiału syntetycznego. Ta wersja silnika nie nadaje na platformy.
+- **Własny Stream** jest teraz wersją testową dostępną po wpisaniu PIN-u testera. Po zamknięciu programu lub zmianie konta studio ponownie się blokuje. Dotychczasowa obsługa OBS w Studio LIVE pozostaje dostępna.
+- **Próba sceny z miksem** pozwala lokalnie sprawdzić obraz i dźwięk dla Twitcha, Kicka oraz YouTube w poziomie i pionie. Test niczego nie nadaje na żywo.
+- **Connect** ma wyszukiwanie na górnym pasku, skróty do rozmów, kontakty i zakładki profilu wzorowane na DaCrew.pl.
+- **Administracja** ma osobne sekcje kont, magazynu i odrzuconych zgłoszeń. Widoczne narzędzia zależą od uprawnień.
 
-Przed transmisją sprawdź własne urządzenia i uprawnienia Windows. Nie udostępniaj ekranu z prywatnymi informacjami.
+Przy przejściu z 2.8.0 pobierz instalator z powyższego linku. Zapisz pracę, zamknij DaCrew i uruchom instalator bez odinstalowywania poprzedniej wersji.
 
 [Connect na DaCrew.pl](https://dacrew.pl/connect/)
 
@@ -28,7 +27,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`e431587e8c6cfdeb4c688956cb18978e44aa3672683be059e2dc6458f6876aaf`
+`a20edc044b1ab3b8ee1cfd7e9b507ed921e12506131497a875e34f5de32776f1`
 
 ### Transmisja i prywatność
 
