@@ -1,5 +1,29 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.5 • Studio • Windows x64
+
+**[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.5/DaCrew-Setup-BETA-testy-2.8.5-Windows-x64.exe)**
+
+### Własny Stream
+
+- Podgląd, sceny, źródła, mikser, nagrywanie i sterowanie są na jednym pulpicie. Kliknij warstwę, aby otworzyć jej właściwości. Zmienianie warstwy nie powiela już filtrów, masek ani układu.
+- Kliknij **Zapisz studio**. Po ponownym uruchomieniu wybierz **Przywróć źródła**. Pliki multimedialne są kopiowane do lokalnego profilu i zajmują dodatkowe miejsce. Kamera i mikrofon wymagają potwierdzenia. Po zmianie nazwy okna lub urządzenia wybierz je ponownie.
+- W **Galerii DaCrew** znajdziesz po 20 nowych wariantów startu, przerwy, zakończenia, wizytówki, ramki kamery i partnera. Dopasuj tekst i kolor, skorzystaj z 20 pasujących przejść. Napisy przesuniesz bezpośrednio na podglądzie.
+
+### Konta i wyjścia
+
+- **Twitch**. Przy starszej sesji wybierz **Wyjścia i kategorie → Rozszerz zgodę Twitch**. Po zatwierdzeniu uprawnień studio może pobrać klucz z konta przy starcie. Zapisany ręcznie klucz ma pierwszeństwo. Wybierz kategorię z listy lub wyszukaj ją po nazwie.
+- **YouTube**. Połącz kanał, udziel zgody i wybierz istniejący strumień RTMP. Pion i poziom wymagają różnych strumieni. Przygotuj wydarzenie w YouTube Studio.
+- **Kick**. Dodaliśmy obsługę logowania i wyboru kategorii. Do czasu rejestracji klienta przez wydawcę korzystaj z ręcznego adresu i klucza.
+
+### Przed instalacją
+
+Zamknij DaCrew, zrób kopię profilu i uruchom instalator. Wydanie beta bez podpisu Authenticode. Windows może wyświetlić ostrzeżenie. Manifest aktualizacji i pakiet aplikacji mają własne podpisy DaCrew.
+
+Silnik jest testowy. Najpierw sprawdź obraz i dźwięk lokalnie. Potwierdzenie startu może rozpocząć prawdziwą transmisję. Testy obejmowały lokalne odbiorniki i symulowane odpowiedzi platform. Nie sprawdzaliśmy emisji na kontach Twitch, Kick ani YouTube.
+
+---
+
 ## DaCrew Help Desk 2.8.4 • Broadcast Engine • Windows x64
 
 **[Pobierz instalator EXE](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.4/DaCrew-Setup-BETA-testy-2.8.4-Windows-x64.exe)**
