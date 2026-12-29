@@ -1,20 +1,18 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.7.8 • Windows x64
+## DaCrew Help Desk 2.8.0 • Windows x64
 
-**[Pobierz instalator EXE (153,8 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.7.8/DaCrew-Setup-BETA-testy-2.7.8-Windows-x64.exe)**
+**[Pobierz instalator EXE (154,5 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.0/DaCrew-Setup-BETA-testy-2.8.0-Windows-x64.exe)**
 
-### Studio LIVE i centrum współprac
+### Własny Stream i nowy interfejs
 
-- Sześć sekcji menu i szybkie wyszukiwanie Ctrl+K. Na pulpicie powtórka obok SHOT. Widok scen, źródeł, miksera i wyjścia korzysta z OBS.
-- Zgłoszenia kampanii z potwierdzeniem decyzji, kolejnym krokiem i oddzielnymi rozmowami firmy oraz twórcy z DaCrew.
-- Dobór twórców w kampaniach. Ustaw zakresy statystyk, zaznacz profile i wyślij zaproszenia. Decyzję o zgłoszeniu podejmuje twórca.
-- Poprawione wejście do Control Center, licznik powiadomień, awatary w oknach rozmów i dotyk na mobilnym Decku.
-- Wybór mikrofonu i próba komendy. Ulepszone wykrywanie hasła w sąsiednich fragmentach mowy.
-- Logowanie Twitch i YouTube w przeglądarce systemowej. Google może wymagać ponownej zgody na przesyłanie filmów.
-- Zawiera też zmiany od 2.7.6, w tym okna rozmów, porównywanie wykrywania zgonów, historię sesji i diagnostykę.
+- Siedem sekcji z edycją menu. Pulpit łączy SHOT, Powtórkę, Overlay Studio, współprace i Deck.
+- Własny Stream pozwala wybrać okno lub ekran, kamerę i mikrofon. Przy całym ekranie można dołączyć dźwięk wszystkich aplikacji.
+- Utwórz sceny, ustaw rozmiar i pozycję warstw, dodaj podpis i przełączaj sceny w podglądzie. Układ zostaje w profilu na komputerze.
+- Sprawdź poziomy w mikserze i zapisz próbkę WebM do 60 sekund. Wyciszenie źródeł działa niezależnie od zmiany sceny. Zapisz próbkę przed wyjściem ze studia.
+- Studio LIVE zachowuje obsługę OBS. Własny Stream działa lokalnie. Próba multistreamingu używa materiału syntetycznego. Ta wersja silnika nie nadaje na platformy.
 
-Testy automatyczne korzystały z danych syntetycznych. Przed transmisją sprawdź mikrofon, uprawnienia i połączenia z własnymi kontami.
+Przed transmisją sprawdź własne urządzenia i uprawnienia Windows. Nie udostępniaj ekranu z prywatnymi informacjami.
 
 [Connect na DaCrew.pl](https://dacrew.pl/connect/)
 
@@ -30,7 +28,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`97e22144eb9b24a60d196a21fde7c2a0076c5b4cfc27ff4affeb7b770c206c1e`
+`e431587e8c6cfdeb4c688956cb18978e44aa3672683be059e2dc6458f6876aaf`
 
 ### Transmisja i prywatność
 
