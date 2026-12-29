@@ -1,17 +1,22 @@
 # DaCrew Help Desk
 
-## DaCrew Help Desk 2.8.1 • Windows x64
+## DaCrew Help Desk 2.8.2 • Studio Pro • Windows x64
 
-**[Pobierz instalator EXE (153,8 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.1/DaCrew-Setup-BETA-testy-2.8.1-Windows-x64.exe)**
+**[Pobierz instalator EXE (154,0 MB)](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.2/DaCrew-Setup-BETA-testy-2.8.2-Windows-x64.exe)**
 
-### Własny Stream, Connect i administracja
+### Co się zmieniło
 
-- **Własny Stream** jest teraz wersją testową dostępną po wpisaniu PIN-u testera. Po zamknięciu programu lub zmianie konta studio ponownie się blokuje. Dotychczasowa obsługa OBS w Studio LIVE pozostaje dostępna.
-- **Próba sceny z miksem** pozwala lokalnie sprawdzić obraz i dźwięk dla Twitcha, Kicka oraz YouTube w poziomie i pionie. Test niczego nie nadaje na żywo.
-- **Connect** ma wyszukiwanie na górnym pasku, skróty do rozmów, kontakty i zakładki profilu wzorowane na DaCrew.pl.
-- **Administracja** ma osobne sekcje kont, magazynu i odrzuconych zgłoszeń. Widoczne narzędzia zależą od uprawnień.
+- **Własny Stream** ma podgląd, program, edytor warstw, przejścia i niezależne kadrowanie pionowe. Dostęp do testowego studia wymaga PIN-u. Studio LIVE z OBS pozostaje dostępne.
+- **Mikser** ma profile mikrofonu, filtry, opóźnienie i ściszanie przy mowie. Na Windows 11 możesz wybrać dźwięk aplikacji. Nagrywane mogą być również inne karty tego samego procesu.
+- **Nagrania i powtórki**. Zapisuj MKV lub MP4 bez limitu krótkiej próbki, także w dwóch kadrach. Dostępne są pauza, odzyskiwanie fragmentów i bufor od 15 do 300 sekund. Osobne ścieżki zapisują się w oddzielnych plikach.
+- **Deck i diagnostyka**. Z telefonu obsłużysz sceny, mikser, nagrywanie i osłonę prywatności. W studiu znajdziesz samouczek i lokalne ostrzeżenia.
+- **Dobór twórców**. Karty i filtry pokazują dane transmisji z ostatnich 30 dni. Pomiary Twitch działają na serwerze niezależnie od Connect. Wyświetlenia i obserwujących deklaruje twórca.
 
-Przy przejściu z 2.8.0 pobierz instalator z powyższego linku. Zapisz pracę, zamknij DaCrew i uruchom instalator bez odinstalowywania poprzedniej wersji.
+### Ważne przed nagrywaniem
+
+Multistream pozostaje próbą lokalną bez transmisji na platformy. Import scen OBS jest częściowy. Wydajność, dostępne kodery i funkcje kamer zależą od sprzętu. Przetestuj krótki zapis i oba kadry przed sesją. Przed ukryciem aplikacji lub wyjściem ze studia zakończ nagranie.
+
+Zapisz pracę i zamknij DaCrew. Uruchom pobrany instalator bez odinstalowywania poprzedniej wersji.
 
 [Connect na DaCrew.pl](https://dacrew.pl/connect/)
 
@@ -27,7 +32,7 @@ Aktualizacja jest ręczna. Instalator **nie ma podpisu Authenticode**. Windows m
 
 SHA-256 instalatora
 
-`a20edc044b1ab3b8ee1cfd7e9b507ed921e12506131497a875e34f5de32776f1`
+`9715781272cabbcbde2cafcd1aa5bd5e750c8bec01de7a097269d273967edb1c`
 
 ### Transmisja i prywatność
 
