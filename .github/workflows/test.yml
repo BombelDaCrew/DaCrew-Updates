@@ -6,7 +6,7 @@ permissions:
   contents: read
 env:
   SETUP: DaCrew-Setup-BETA-testy-2.8.5-Windows-x64.exe
-  SHA: '062bd8d57dfd183e302c5682b47464573e39b3e013ca4b4cfd7a5ff3e6eeb93d'
+  SHA: '4aeec81d2eed090931f1fcd539a6f4a63b6188c1fe7123ebe170ae81cdca6617'
 jobs:
   windows:
     runs-on: windows-latest
@@ -55,7 +55,7 @@ jobs:
           $v=(Get-Item "$d\DaCrew Help Desk.exe").VersionInfo
           if ((Get-FileHash "$d\DaCrew Help Desk.exe").Hash -ne 'b1e63050951f1c31ee911cce39f360c23b4e1b5ede4942406c057feaae4962ac') {throw 'Unexpected Electron hash'}
           if (Test-Path "$d\DaCrew.portable") {throw 'Unexpected portable install'}
-          if ((Get-FileHash "$d\resources\app.asar").Hash -ne '7330ac3c6900c8e70608bc2ea5181ea6e7f07b4b556c071b1c3e43958e391a90') {throw 'ASAR mismatch'}
+          if ((Get-FileHash "$d\resources\app.asar").Hash -ne '300004e830d1b43d7735bda304b375bed3489f8f001a29c63244a6beb779b34a') {throw 'ASAR mismatch'}
           Get-ChildItem $d | Select-Object Name
           $link=Join-Path ([Environment]::GetFolderPath('Programs')) 'DaCrew Help Desk\Tryb awaryjny.lnk'
           if (!(Test-Path $link)) {throw 'Missing safe launch shortcut'}
@@ -189,7 +189,7 @@ jobs:
           if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne $before) {throw 'Old installation failed'}
           Set-Content "$profileDir\test.txt" 'fixture-121'
           $p=Start-Process ".\$env:SETUP" -ArgumentList '/S' -Wait -PassThru
-          if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne '7330ac3c6900c8e70608bc2ea5181ea6e7f07b4b556c071b1c3e43958e391a90') {throw 'Upgrade failed'}
+          if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne '300004e830d1b43d7735bda304b375bed3489f8f001a29c63244a6beb779b34a') {throw 'Upgrade failed'}
           if (!(Test-Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\DaCrewHelpDeskOffline') -or (Get-Content "$profileDir\test.txt") -ne 'fixture-121') {throw 'Profile or registration missing'}
           Start-Sleep 5
           $found=Get-Process -Name "DaCrew Help Desk" -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq "$d\DaCrew Help Desk.exe" }
@@ -233,7 +233,7 @@ jobs:
           git -c core.autocrlf=false checkout FETCH_HEAD -- package.01 package.02 dacrew.json PIERWSZE-URUCHOMIENIE.txt DaCrew-AI-Instrukcja.txt
           cat package.01 package.02 > "$SETUP"
           echo "$SHA  $SETUP" | sha256sum -c
-          echo "cd66670d22d1d6a039859c0b1573c13f0ebc87680ad41711604efb96550bc71b  dacrew.json" | sha256sum -c
+          echo "593aa4bdb1740ef7bd577d13c7c903f7470f031727e7f4a19460bad377b93c78  dacrew.json" | sha256sum -c
           echo "cd0c5b7371e4bed0b9d8874dfda6d12eddd4a3e48134e5eb9780464ae2100f68  PIERWSZE-URUCHOMIENIE.txt" | sha256sum -c
           echo "d54b7c07690fcc9dd1f7bcdc16c561b2e118e6c0e59368577aefaf7b38cdd4bc  DaCrew-AI-Instrukcja.txt" | sha256sum -c
           test "$(gh release view v2.8.5 --repo "$GITHUB_REPOSITORY" --json isDraft -q .isDraft)" = true
