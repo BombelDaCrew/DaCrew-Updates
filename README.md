@@ -1,5 +1,20 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.12 • Stream Activity & Control
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.12/DaCrew-Setup-BETA-testy-2.8.12-Windows-x64.exe)
+
+- Na pulpicie otwórz Overlay. U góry znajdziesz listę elementów projektu i filtr „Na scenie”. Niżej jest biblioteka wbudowanych nakładek. Wyszukaj nazwę bez polskich znaków, wybierz element, zapisz projekt w Overlay Studio i odśwież listę. Przyciskiem ＋ dodasz nakładkę do obrazu.
+- Kick pokazuje odebrane obserwacje, subskrypcje, odnowienia i prezenty. W Kontach połącz Kick i przyznaj dostęp do zdarzeń. Wcześniejsze zdarzenia sprzed połączenia nie są pobierane.
+- W Historii wybierzesz platformę, rodzaj zdarzenia, datę i sesję. Możesz zatrzymać listę i wyeksportować widoczne zdarzenia do CSV. Lokalny zapis do 350 wpisów z 30 dni wymaga włączenia w sekcji Zapis i prywatność. Zwykłe wiadomości czatu nie trafiają do archiwum.
+- W Alertach ustaw wygląd i dźwięk dla wybranej platformy i typu zdarzenia. Wybierz położenie dla sceny i obu kadrów. Przetestuj poza nagrywaniem i transmisją. Deck obsługuje pauzę, powtarzanie i głośność alertów.
+- W sekcji Cele i widgety włącz wybrane liczniki na scenie. Kondycja pokazuje stan wyjść i kolejki. Po transmisji zobaczysz podsumowanie dostępnych pomiarów, odebrane zdarzenia i zmianę salda CP.
+- W MultiChat filtruj otwarte pytania i wpisy autora. W komendach głosowych zmierz tło, wypróbuj tryb krótkich komend i sprawdź historię prób. Akceleracja zależy od lokalnej wersji Whisper.
+
+Wybierz **Pulpit → Historia aktywności** także przy ukrytym kafelku. Twitch wymaga zgody na odczyt obserwacji. Statystyki obejmują dostępne pomiary. Wydanie beta przetestowano lokalnie z symulowanymi zdarzeniami, bez publicznej transmisji.
+
+---
+
 ## DaCrew Help Desk 2.8.11 • Studio Precision
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.11/DaCrew-Setup-BETA-testy-2.8.11-Windows-x64.exe)
