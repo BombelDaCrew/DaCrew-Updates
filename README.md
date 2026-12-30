@@ -1,5 +1,25 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.7 • Twój pulpit transmisji
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.7/DaCrew-Setup-BETA-testy-2.8.7-Windows-x64.exe)
+
+- **Pulpit** otwiera studio bez dodatkowego PIN-u. Podgląd, MultiChat, sceny, źródła, mikser i sterowanie są razem. Dotychczasowy widok znajdziesz przez **Więcej → Moje studio**.
+- **Edytuj pulpit** pozwala przesuwać i rozciągać panele oraz dodawać własne skróty, w tym SHOT i powtórkę. Możesz zachować dwa układy.
+- **Źródła** pozwalają wybrać kamerę przed dodaniem. W mikserze wybierzesz wejście mikrofonu, zmienisz nazwy i kolejność kanałów oraz orientację suwaków.
+- **Rozpocznij** otwiera okno ustawień platform. Rozwiń kartę, ustaw tytuł i zastosuj zmiany na kanale przed startem. Twitch i Kick mają wybór kategorii. Dla YouTube podaj identyfikator istniejącego wydarzenia. Zmiana danych kanału jest niezależna od emisji.
+- **Kick** rozpoznaje więcej formatów adresu serwera. Opcja „Sprawdź dostęp Kick bez emisji” pozwala sprawdzić dane połączenia bez wysyłania obrazu.
+
+### Przed transmisją
+
+Silnik jest w wersji testowej. Wybierz platformy i sprawdź ich nazwy przed potwierdzeniem. Bez zaznaczenia domyślną platformą jest Twitch. Potwierdzenie uruchamia prawdziwe nadawanie. Testy lokalne nie potwierdzają działania na rzeczywistych kontach.
+
+### Instalacja
+
+Zrób kopię profilu, zamknij DaCrew i uruchom instalator. Pakiet aplikacji i manifest mają podpisy DaCrew. Instalator nie ma podpisu Authenticode, więc Windows może wyświetlić ostrzeżenie.
+
+---
+
 ## DaCrew Help Desk 2.8.6 • MultiChat i Brand Studio
 
 **[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.6/DaCrew-Setup-BETA-testy-2.8.6-Windows-x64.exe)**
