@@ -1,5 +1,18 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.14 • Nakładki na pulpicie i kampanie
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.14/DaCrew-Setup-BETA-testy-2.8.14-Windows-x64.exe)
+
+- W panelu Overlay dodasz m.in. zegar, licznik, cel i napisy bezpośrednio do sceny. Wybierz Pełny edytor, aby skonfigurować wygląd, media, reguły i liczniki. Zapisz układ i kliknij Dodaj wybraną warstwę do sceny. Overlay Studio · OBS służy do obsługi zewnętrznego źródła.
+- DaCrew pamięta efekt i czas przejścia po użyciu skrótów Fade i Cut. Plik Stinger jest przechowywany lokalnie w profilu. Scena lub para scen może mieć własne przejście.
+- W moderacji kampanii przy oczekującym zgłoszeniu wybierz Odrzuć twórcę. Wpisz powód i potwierdź decyzję.
+- W Kampaniach wybierz Overlay reklamowy i włącz plansze w DaCrew lub wygeneruj prywatny adres dla OBS. Wymagane są aktywna licencja, zaakceptowana kampania, widoczność w bazie twórców i potwierdzenie transmisji na Twitchu. Włącz oznaczenia sponsorskie i przestrzegaj zasad platform. Opcja Wyłącz unieważnia adres.
+
+Beta. Testy obejmują syntetyczne konta i lokalny podgląd bez transmisji na żywo. Reklamy to statyczne plansze. Aktywacja wymaga zgody twórcy. Adres źródła OBS działa bez uruchomionej aplikacji.
+
+---
+
 ## DaCrew Help Desk 2.8.13 • Przejścia scen, aktywność i bot DaCrew
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.13/DaCrew-Setup-BETA-testy-2.8.13-Windows-x64.exe)
