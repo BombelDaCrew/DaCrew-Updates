@@ -1,5 +1,18 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.13 • Przejścia scen, aktywność i bot DaCrew
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.13/DaCrew-Setup-BETA-testy-2.8.13-Windows-x64.exe)
+
+- **Przejścia** działają też w trybie zwykłym po kliknięciu sceny lub użyciu skrótu. Ustaw efekt w Narzędzia → Przejście. W „Zarządzaj scenami” można wybrać inne wejście do sceny. Wyjątek dla konkretnej pary scen ma najwyższy priorytet. W trybie studyjnym najpierw przygotuj podgląd, potem przenieś go do programu.
+- **Aktywność** otwiera się w ruchomym oknie. Przeciągnij nagłówek lub prawy dolny róg. Dostosuj widok listy, przypnij panel albo edytuj kafelek.
+- **Kampanie** pozwalają sprawdzić oferty twórcy bez uprzedniego otwierania Control Center. Jeśli wymaga tego sesja właściciela, dostęp potwierdzisz kodem w Kampaniach.
+- **Bot DaCrew na Twitchu** obsługuje podziękowania za obserwacje, subskrypcje, prezenty, rajdy i Bits. Wejdź w Czat i bot → Bot i komendy, połącz osobne konto Twitch, sprawdź nadawcę i ustaw teksty. Puste pole pomija zdarzenie. Publiczna wysyłka jest domyślnie wyłączona i wymaga potwierdzenia. Twitch wyświetla nazwę połączonego konta.
+
+Wersja beta. Próby bota przeprowadzono na symulowanych zdarzeniach i odpowiedziach Twitch. Rzeczywista wysyłka wymaga połączenia konta, uprawnień i aktywnej transmisji.
+
+---
+
 ## DaCrew Help Desk 2.8.12 • Stream Activity & Control
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.12/DaCrew-Setup-BETA-testy-2.8.12-Windows-x64.exe)
