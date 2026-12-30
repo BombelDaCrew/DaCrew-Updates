@@ -1,5 +1,27 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.9 • Studio po Twojemu
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.9/DaCrew-Setup-BETA-testy-2.8.9-Windows-x64.exe)
+
+**Po otwarciu studia zapisane źródła wznawiają się automatycznie.** Sprawdź podgląd i mikser. Aby trwale odłączyć źródło, wybierz „Odłącz” lub „Wyłącz”. Brakującego ekranu aplikacja nie zastąpi innym. Nagrywanie i transmisja wymagają osobnego uruchomienia.
+
+- **Źródła i sceny** — wybierz monitor lub okno we właściwościach, przeciągnij nazwę, żeby zmienić kolejność, lub użyj strzałek. Źródło wyżej na liście zasłania niższe warstwy.
+- **Overlay** — kliknij „Przypnij Overlay” na pulpicie. Dodaj do sceny pojedynczy element albo cały projekt. Ustaw położenie i widoczność osobno w pionie i poziomie.
+- **Pion 9:16** — lżejszy podgląd z wyborem jakości, zamiana widoków i edycja obu kadrów. Śledzenie ruchu jest eksperymentalne.
+- **Mikser** — na kanale zostają wskaźnik poziomu i suwak. Kliknij nazwę, by ustawić m.in. balans, odsłuch SOLO i grupowanie.
+- **Wyjścia transmisji** — wspólny tytuł, odliczanie i kontrola gotowości. Dla YouTube wybierz osobne strumienie dla poziomu i pionu. Możesz wskazać wydarzenie lub utworzyć je po potwierdzeniu.
+- **Pulpit** — pasek stanu, blokada układu, skalowanie paneli i historia sesji. Reżyserka podpowiada, co sprawdzić w dźwięku, kadrze i wydajności.
+- **MultiChat** — pytania, przypinanie i pokazywanie wiadomości na scenie oraz łączenie powtórzonych wpisów we wspólnym widoku.
+
+### Przed instalacją i emisją
+
+Zrób kopię profilu i zamknij DaCrew. Pakiet aplikacji i manifest aktualizacji mają podpisy DaCrew. Instalator nie ma podpisu Authenticode i Windows może wyświetlić ostrzeżenie.
+
+Silnik jest w wersji testowej. Sprawdź wybrane urządzenia i oba kadry na lokalnym nagraniu. Próby z symulowanym YouTube i lokalnymi odbiornikami nie potwierdzają działania na prawdziwym kanale. Potwierdzenie startu może uruchomić rzeczywistą transmisję.
+
+---
+
 ## DaCrew Help Desk 2.8.8 • Live Control
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.8/DaCrew-Setup-BETA-testy-2.8.8-Windows-x64.exe)
