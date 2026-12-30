@@ -1,5 +1,29 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.8 • Live Control
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.8/DaCrew-Setup-BETA-testy-2.8.8-Windows-x64.exe)
+
+- **Źródła → Ekran / okno** pokazuje monitory i okna w osobnych grupach. Możesz wyszukać źródło, odświeżyć listę i zmienić ekran przed nagrywaniem lub nadawaniem.
+- **Okna dialogowe** przeciągniesz za nagłówek bez przyciągania do siatki. Układ kafelków nadal zmienia się w trybie Edytuj pulpit.
+- **Skróty → ＋ Skrót** pozwala przypiąć akcje studia, funkcje Decka i przejścia do innych zakładek. Możesz ustawić skrót klawiszowy w studiu, połączyć do ośmiu kroków, nadać kolor i ułożyć przyciski na stronach i w folderach.
+- **Sterowanie → Rozpocznij bufor** uruchamia zapis ostatnich sekund. „Zapisz powtórkę” tworzy plik. „Pokaż powtórkę LIVE” zapisuje i odtwarza materiał w programie. Powtórki mają kolejkę, etykietę, przejście i głośność.
+- **Układy** zapisują ustawienie paneli do ponownego użycia, także według kategorii Twitch. Wybrane panele otworzysz w osobnym oknie. W edycji możesz zablokować położenie kafelka.
+- **Mikser** pozwala zapisywać profile i osobno ustawiać poziomy LIVE oraz nagrania z buforem. Wyciszenie źródła dotyczy obu torów.
+- **Nagrywanie ISO** zachowuje wybór osobnych ścieżek ekranu i kamery podczas uruchamiania koderów. Przy wolniejszym komputerze zacznij od profilu Wydajność.
+- **Aktywność** łączy dostępne zdarzenia i wiadomości z MultiChatu. Filtruj je według platformy i rodzaju. Ponowienie alertu wymaga potwierdzenia. Zakres zdarzeń zależy od integracji i zgód. Kick dostarcza wiadomości czatu.
+- **Wyjścia transmisji** pokazują wykres przepływności i utraconych klatek dla wyjścia. Sparowany **Deck** pokazuje skróty, czas i stan bufora.
+
+### Przed transmisją
+
+Silnik jest w wersji testowej. Sprawdź źródła, dźwięk i powtórki na lokalnym nagraniu. Potwierdzenie startu na platformie uruchamia prawdziwe nadawanie. Testy lokalne nie potwierdzają działania na rzeczywistych kontach.
+
+### Instalacja
+
+Zrób kopię profilu, zamknij DaCrew i uruchom instalator. Pakiet aplikacji i manifest mają podpisy DaCrew. Instalator nie ma podpisu Authenticode, więc Windows może wyświetlić ostrzeżenie.
+
+---
+
 ## DaCrew Help Desk 2.8.7 • Twój pulpit transmisji
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.7/DaCrew-Setup-BETA-testy-2.8.7-Windows-x64.exe)
