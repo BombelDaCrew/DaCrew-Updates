@@ -1,5 +1,31 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.6 • MultiChat i Brand Studio
+
+**[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.6/DaCrew-Setup-BETA-testy-2.8.6-Windows-x64.exe)**
+
+### Czat i konta
+
+- W zakładce **Konta** znajdziesz połączenia z Twitchem, YouTube i Kickiem. Dostęp do czatu zależy od uprawnień kanału.
+- W **Własny Stream → MultiChat** możesz czytać, filtrować i wyróżniać wiadomości, odpowiadać na wybranym kanale i dostosować wygląd. Samo otwarcie panelu nie pokazuje rozmowy widzom.
+- Dodaj czat jako warstwę sceny. Wybraną wiadomość możesz pokazać na 12 sekund. Przy nadawaniu na Twitchu wspólny obraz dopuszcza tylko wiadomości z Twitcha.
+- **Kick** wymaga jeszcze aktywacji logowania i odbiornika zdarzeń przez wydawcę. Ręczne wyjście RTMP nie podłącza czatu. YouTube wymaga odpowiedniej zgody i aktywnego wydarzenia z czatem.
+
+### Studio
+
+- W galerii znajdziesz 20 nowych zestawów, łącznie 120 elementów i 20 przejść. **Brand Studio** tworzy cztery sceny z własnymi kolorami i oznaczeniami, zachowując istniejące projekty.
+- Użyj prawego przycisku na podglądzie lub liście źródeł. Dodaliśmy przyciski usuwania scen i źródeł, prowadnice kadru i obraz zapasowy.
+- **Clean Feed i ISO** pozwalają zapisywać czysty obraz oraz osobne pliki z ekranu i kamery. ISO zapisuje również obszary poza kadrem programu. Sprawdź zawartość przed udostępnieniem. Dodatkowe pliki zwiększają obciążenie i zajmują miejsce na dysku.
+- Przed nadawaniem sprawdź narzędzia i kodowanie H.264 oraz AAC. Test lokalny nie wymaga emisji.
+
+### Instalacja i ograniczenia bety
+
+Zrób kopię profilu, zamknij DaCrew i uruchom instalator. Pakiet aplikacji i manifest mają podpisy DaCrew. Instalator nie ma podpisu Authenticode, więc Windows może wyświetlić ostrzeżenie.
+
+Próby nadawania wykonano na lokalnych odbiornikach. Nie potwierdzają one logowania ani emisji na rzeczywistych kontach. Przed transmisją sprawdź prywatność obrazu, dźwięk i synchronizację plików na swoim komputerze.
+
+---
+
 ## DaCrew Help Desk 2.8.5 • Studio • Windows x64
 
 **[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.5/DaCrew-Setup-BETA-testy-2.8.5-Windows-x64.exe)**
