@@ -1,5 +1,15 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.15 • Moje reklamy i kampanie sponsorów
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.15/DaCrew-Setup-BETA-testy-2.8.15-Windows-x64.exe)
+
+- Właściciel z potwierdzonym dostępem może przyjąć lub odrzucić własne zgłoszenie, przywrócić odrzucone oraz sprawdzić wykonanie. Uzasadnienie jest widoczne dla obu stron. Obowiązują warunki kampanii i limit miejsc.
+- W zarządzaniu kampaniami otwórz Moje reklamy. Ustaw hasło i grafikę DaCrew, czas planszy oraz odstęp. Osobno włączysz rotację autopromocji i kampanii sponsorów. Podgląd nie uruchamia reklamy.
+- Zapisz ustawienia, wybierz źródło DaCrew lub OBS i sprawdź status transmisji Twitch. Pokaż raz zleca pełnoekranową emisję. Zatrzymaj reklamy wyłącza obie automatyzacje i anuluje oczekującą planszę. Historia pokazuje przekazanie do źródła, bez pomiaru widowni i bez automatycznych wypłat.
+
+---
+
 ## DaCrew Help Desk 2.8.14 • Nakładki na pulpicie i kampanie
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.14/DaCrew-Setup-BETA-testy-2.8.14-Windows-x64.exe)
