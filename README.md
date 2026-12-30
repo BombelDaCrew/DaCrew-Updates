@@ -1,5 +1,20 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.11 • Studio Precision
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.11/DaCrew-Setup-BETA-testy-2.8.11-Windows-x64.exe)
+
+- **Mikser scen.** Kliknij kanał i wybierz, czy ma własne ustawienia dla sceny, jest wyłączony czy wspólny. Kopiuj ustawienia, dobierz czas przejścia i poziomy LIVE oraz REC. W trybie studyjnym dźwięk podąża za Programem.
+- **Alerty i historia.** W Aktywności nadaj Twitchowi dostęp do obserwacji. Historia obejmuje do 100 ostatnich obserwacji z pierwszego odczytu. Do kolejki alertów trafiają dopiero nowe zdarzenia. Wybierz typy, dźwięk, animację i pozycję. Przetestuj przed startem. Bits wymagają czatu Twitch, a Super Chat aktywnego czatu YouTube. Kick obsługuje czat.
+- **Głos i Deck.** Nasłuch wykorzystuje pauzy i wyrównuje poziom próbek. Możesz dodać warianty wymowy imienia i sprawdzić komendy po załadowaniu modelu. Rozpoznawanie nadal może mylić słowa.
+- **Narzędzia studia.** Poprawione wiersze z gwiazdkami. Wybór sceny startowej, miniatury, kolory, przejścia między parami scen i wyrównywanie odstępów.
+- **Powtórki LIVE i napisy.** Tempo 0,25×–2×, ramka i regulacja przyciszenia miksu. Wybór źródła i liczby wierszy transkrypcji.
+- **MultiChat i Auto SHOT.** Opcjonalne emotikony Twitch i globalne 7TV z serwisów zewnętrznych. Oś ocen i decyzji przy wyborze momentów.
+
+Silnik transmisji jest w fazie testów. Wykonaj próbę lokalną przed wyjściem na żywo.
+
+---
+
 ## DaCrew Help Desk 2.8.10 • Studio Live Pro
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.10/DaCrew-Setup-BETA-testy-2.8.10-Windows-x64.exe)
