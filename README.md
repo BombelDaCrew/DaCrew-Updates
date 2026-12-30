@@ -1,5 +1,30 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.10 • Studio Live Pro
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.10/DaCrew-Setup-BETA-testy-2.8.10-Windows-x64.exe)
+
+**Jeden czas wiadomości na obrazie.** W MultiChacie lub we właściwościach czatu wpisz liczbę sekund. Dotyczy wszystkich scen, pionu i poziomu w profilu. Ostatni wpis znika również podczas ciszy. 0 oznacza bez limitu. Historia panelu pozostaje dostępna.
+
+- W menu znajdziesz osobno Overlay Studio, Czat i bot, Gry i ankiety, Connect oraz Kampanie. Wróciło logo DaCrew. Dodaliśmy ikony paneli, oznaczenia platform i delikatne animacje. Panel Cloud pozostaje w Connect.
+- W Źródłach wybierz oba kadry, tylko pion lub tylko poziom. We właściwościach źródła możesz dopasować, wypełnić lub rozciągnąć obraz na pełny ekran osobno w każdym kadrze.
+- YouTube sprawdza klucze pionu i poziomu, również gdy mają różne nazwy. Zajęte klucze są oznaczone na liście.
+- Narzędzia otworzysz skrótem Ctrl + Shift + K. Przypnij trzy ulubione polecenia. Profile studia mają własne sceny i mikser. Wróciła wizytówka twórcy.
+- Usuń źródło lub scenę także przy włączonym buforze. Usunięcie ostatniej sceny pozostawia pustą. W ustawieniach sceny znajdziesz historię do 10 kopii.
+- Ustaw czas wpisów w MultiChacie raz dla wszystkich scen i obu kadrów. 0 oznacza bez limitu. Aktywność pokazuje również subskrypcje, prezenty i raidy przekazane przez Twitch.
+- Pozycja powtórki pozwala przesunąć i zmniejszyć obraz LIVE. Samo pokazanie powtórki nie dodaje filmu do nagrań. Zapis wybierasz ręcznie lub przy SHOT.
+- Po wyłączeniu osłony wracają wcześniej aktywne tory dźwięku. Nowe urządzenia wymagają sprawdzenia. W mikserze dodaliśmy korektor 10-pasmowy i profile dla scen.
+- Szybszy tryb napisów dzieli wypowiedzi przy pauzach. Możesz przeciągnąć widżet Overlay, ustawić położenie warstw w pikselach i wybrać własne zdjęcie tła kamery.
+- Nowe reguły reżyserki, sterowanie scenami z Decka i opcjonalna analiza ruchu dla Auto SHOT działają w studiu.
+
+Po aktualizacji obowiązuje najkrótszy dodatni czas ze starych warstw czatu. Bez wcześniejszych ustawień obowiązuje 60 s. Bufor i odtwarzanie LIVE korzystają z plików tymczasowych.
+
+Zrób kopię profilu i zamknij DaCrew. Pakiet aplikacji i manifest aktualizacji mają podpisy DaCrew. Instalator nie ma podpisu Authenticode i Windows może wyświetlić ostrzeżenie.
+
+Silnik jest w wersji testowej. Sprawdź wejścia i oba kadry na lokalnym nagraniu. Próby offline nie potwierdzają działania na prawdziwym kanale. Potwierdzenie startu może uruchomić rzeczywistą transmisję.
+
+---
+
 ## DaCrew Help Desk 2.8.9 • Studio po Twojemu
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.9/DaCrew-Setup-BETA-testy-2.8.9-Windows-x64.exe)
