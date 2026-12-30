@@ -55,7 +55,7 @@ jobs:
           $v=(Get-Item "$d\DaCrew Help Desk.exe").VersionInfo
           if ((Get-FileHash "$d\DaCrew Help Desk.exe").Hash -ne 'b1e63050951f1c31ee911cce39f360c23b4e1b5ede4942406c057feaae4962ac') {throw 'Unexpected Electron hash'}
           if (Test-Path "$d\DaCrew.portable") {throw 'Unexpected portable install'}
-          if ((Get-FileHash "$d\resources\app.asar").Hash -ne '6b9f4951dfa3c771426359e9343a19b12fa0c178cdca0293836a40c6db1f3467') {throw 'ASAR mismatch'}
+          if ((Get-FileHash "$d\resources\app.asar").Hash -ne '0aa91511d3cb53ad05c47ca617c446d8b850e3ac983bf54ed174c486e1688c35') {throw 'ASAR mismatch'}
           Get-ChildItem $d | Select-Object Name
           $link=Join-Path ([Environment]::GetFolderPath('Programs')) 'DaCrew Help Desk\Tryb awaryjny.lnk'
           if (!(Test-Path $link)) {throw 'Missing safe launch shortcut'}
@@ -189,7 +189,7 @@ jobs:
           if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne $before) {throw 'Old installation failed'}
           Set-Content "$profileDir\test.txt" 'fixture-121'
           $p=Start-Process ".\$env:SETUP" -ArgumentList '/S' -Wait -PassThru
-          if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne '6b9f4951dfa3c771426359e9343a19b12fa0c178cdca0293836a40c6db1f3467') {throw 'Upgrade failed'}
+          if ($p.ExitCode -or (Get-FileHash "$d\resources\app.asar").Hash -ne '0aa91511d3cb53ad05c47ca617c446d8b850e3ac983bf54ed174c486e1688c35') {throw 'Upgrade failed'}
           if (!(Test-Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\DaCrewHelpDeskOffline') -or (Get-Content "$profileDir\test.txt") -ne 'fixture-121') {throw 'Profile or registration missing'}
           Start-Sleep 5
           $found=Get-Process -Name "DaCrew Help Desk" -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq "$d\DaCrew Help Desk.exe" }
