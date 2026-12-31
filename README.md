@@ -1,5 +1,23 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.17 • Studio Performance
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.17/DaCrew-Setup-BETA-testy-2.8.17-Windows-x64.exe)
+
+- Układy pulpitu mają zestawy dla jednego, dwóch i trzech ekranów. W Układach znajdziesz projektor programu i import oraz eksport siatki bez danych kont. W edycji zaznacz nagłówek panelu i użyj strzałek. Shift ze strzałką zmienia rozmiar.
+- Odpięte okna zapamiętują położenie. F9 przełącza tryb zawsze na wierzchu, F11 pełny ekran. Po odłączeniu monitora aplikacja przywraca niedostępne okna. Można odpiąć także Overlay i Źródła.
+- Podgląd drugiego kadru można wyłączyć bez wyłączania wyjścia. Przy dużym obciążeniu aplikacja ogranicza odświeżanie miniatury.
+- Sceny można wyszukiwać po nazwie, grze i folderze. W Zarządzaj scenami przypisz skrót Ctrl + Alt + cyfra lub skopiuj układ ze scenami zagnieżdżonymi do innego profilu. Sprawdź przypisania urządzeń i plików po przeniesieniu.
+- We właściwościach warstwy ustawisz pozycję, rozmiar i przycięcie w pikselach oraz kąt obrotu. Ctrl i kliknięcie zaznaczają wiele źródeł. Możesz wyrównać je względem warstwy lub wkleić wybrane właściwości.
+- Właściwości kamery pokazują obraz i parametry dostępne dla sterownika. Aplikacja zapamiętuje ustawienia osobno dla urządzeń. Po zmianie tytułu nierozpoznanego okna gry trzeba ponownie potwierdzić źródło.
+- W mikserze dodaliśmy cztery grupy suwaków, kopiowanie filtrów, wybór miejsca kompresora i historię przesterowań. Kalibracja mikrofonu porównuje 2 sekundy tła i 5 sekund mowy. Odsłuch próbki wykonaj na słuchawkach poza transmisją i nagrywaniem.
+- Przed startem możesz wczytać zapisany tytuł, wyszukać tę samą kategorię na Twitchu i Kicku oraz sprawdzić wejścia i zasoby. Zatrzymanie wszystkich wyjść z panelu wymaga potwierdzenia.
+- Przypnij Stream Health do pulpitu, aby obserwować wydajność i stan wyjść. Możesz włączyć osłonę po 12 sekundach czerni lub nieruchomej kamery. Powrót do transmisji pozostaje ręczny. Po zakończeniu pobierzesz raport JSON ze statystykami i historią stanów wyjść.
+
+Wersja beta. Testy wykonano na materiałach syntetycznych i lokalnych wyjściach. Przed transmisją sprawdź oba kadry, dźwięk i ustawienia sterownika kamery.
+
+---
+
 ## DaCrew Help Desk 2.8.16 • Stabilność i optymalizacja
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.16/DaCrew-Setup-BETA-testy-2.8.16-Windows-x64.exe)
