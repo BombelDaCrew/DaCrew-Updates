@@ -1,5 +1,33 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.19 • Stabilność studia i alertów
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.19/DaCrew-Setup-BETA-testy-2.8.19-Windows-x64.exe)
+
+W tej wersji skupiliśmy się na poprawkach istniejących funkcji.
+
+### Alerty i prywatność
+
+- Włączenie osłony zatrzymuje lokalny dźwięk alertów i czyści kolejkę. Po jej zdjęciu panel zachowuje pauzę oraz historię. Zaległe alerty z czasu osłony nie pojawiają się w programie.
+- Pominięcie alertu z Decka lub przez regułę korzysta z tej samej obsługi co przycisk w Aktywności.
+- YouTube chroni ostatnie zdarzenia wsparcia przy dużym ruchu, usuwa wpisy skasowane w tej samej odpowiedzi i ogranicza zapytania do nieaktywnego czatu.
+- Kick ponawia odczyt po utracie połączenia i odrzuca spóźnione odpowiedzi z poprzedniego połączenia.
+- Poprawiliśmy rozpoznawanie anonimowych prezentów Twitch.
+
+### Studio i dźwięk
+
+- Spóźniona odpowiedź kamery lub mikrofonu nie zastępuje nowszego wyboru. Po ponownym podłączeniu urządzenia aplikacja wcześniej podejmuje próbę przywrócenia źródła.
+- Studio zapisuje bieżący układ scen przed opcjonalną kopią zapasową. To ogranicza ryzyko utraty zmian przy małej ilości miejsca.
+- W szybkim trybie napisów krótka wypowiedź może wcześniej trafić do rozpoznania. Kolejka rozdziela zaległe próbki przy pauzie w mowie.
+- Przy rozpoznawaniu poleceń SHOT aplikacja uwzględnia blokady także wtedy, gdy w transkrypcji brakuje polskich znaków.
+
+**Ograniczenia bety** — alerty sprawdziliśmy na zdarzeniach symulowanych. Dostarczenie rzeczywistych zdarzeń zależy od połączenia i uprawnień platform. Prezenty KICKs nadal oczekują na aktualizację odbiornika. Podczas emisji na Twitchu na wspólny obraz trafiają tylko alerty Twitcha.
+
+SHA-256 instalatora Windows x64
+`aaa809590a85027b54e37c269d712c0bcdedc83c10a3356e6e16a93a9129b182`
+
+---
+
 ## DaCrew Help Desk 2.8.18 • Studio i alerty
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.18/DaCrew-Setup-BETA-testy-2.8.18-Windows-x64.exe)
