@@ -1,5 +1,30 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.18 • Studio i alerty
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.18/DaCrew-Setup-BETA-testy-2.8.18-Windows-x64.exe)
+
+### Alerty i aktywność
+
+- Aktywność odbiera zdarzenia niezależnie od filtrów MultiChatu. W historii sprawdzisz wynik wyświetlenia. Starsze zdarzenia nie uruchamiają automatycznie kolejki.
+- Dla poszczególnych rodzajów alertów ustawisz głośność i głos Windows. W pełnej nakładce OBS możesz włączyć kartę tekstową.
+- YouTube rozróżnia Super Chat i Super Sticker. Publiczne subskrypcje są sprawdzane okresowo, więc mogą pojawić się z opóźnieniem. Prywatnych subskrypcji YouTube nie udostępnia.
+- W MultiChacie możesz wyświetlić same wzmianki. Bot Twitch po potwierdzeniu obsługuje odpowiedź na komendę i komunikaty cykliczne przy aktywnym czacie.
+
+### Studio
+
+- Osobne ustawienia H.264 dla wyjść i priorytety obniżania bitrate przy ponownym połączeniu. Trzy tryby płynności podglądu.
+- Nowe profile układu studia, ustawienia oświetlenia, przyciąganie warstw i odległości od krawędzi. W menu warstwy możesz dopasować, wyśrodkować, obrócić lub odbić obraz.
+- Przejścia mają ulubione, kolor, dźwięk i osobny efekt opuszczania sceny. Miniatury nakładek pokazują ich położenie.
+- Mikser zyskał rozbudowany miernik, filtr kanałów, import i eksport profili oraz redukcję echa na zgodnym sprzęcie. Próby głosu pomagają dobrać próg mikrofonu.
+
+**Ograniczenia bety** — prezenty KICKs czekają na aktualizację odbiornika. Podczas emisji na Twitchu na wspólny obraz trafiają tylko alerty Twitcha. Sprawdziliśmy instalację, aktualizację z 2.8.17 oraz wyświetlanie 14 rodzajów symulowanych zdarzeń. Odbiór rzeczywistych zdarzeń z trzech platform wymaga jeszcze potwierdzenia.
+
+SHA-256 instalatora Windows x64
+`b684b278cabb9c60498840d509488e5143fd283047e9d9d64f46a9302840b07a`
+
+---
+
 ## DaCrew Help Desk 2.8.17 • Studio Performance
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.17/DaCrew-Setup-BETA-testy-2.8.17-Windows-x64.exe)
