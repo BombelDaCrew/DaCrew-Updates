@@ -1,5 +1,21 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.16 • Stabilność i optymalizacja
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.16/DaCrew-Setup-BETA-testy-2.8.16-Windows-x64.exe)
+
+- Ustawienia i logi są odczytywane ponownie po zmianie pliku. Zdarzenia z Twitcha i Connect wywołują mniej odświeżeń pulpitu.
+- Na mniejszych ekranach pasek sekcji przewija się do aktywnej karty. Formularze, okna narzędzi i wyróżnienie fokusu lepiej mieszczą się w oknie.
+- Studio ogranicza odświeżanie niewidocznych podglądów. Ponawianie połączenia respektuje zatrzymanie wyjścia, a pisanie nie przyspiesza kolejnych prób otwarcia niedostępnego urządzenia.
+- YouTube współdzieli równoczesne żądania odnowienia dostępu do publikacji. Spóźnione odpowiedzi po zmianie sesji nie nadpisują połączeń YouTube i Kick.
+- SHOT rozpoznaje także „zapisz shota” i „złap szota” w trybie polecenia z aktywnym hasłem. Krótki tryb szybciej kończy próbkę. Cisza odfiltrowana przez detektor mowy nie zaniża tła reakcji.
+- Connect ponawia pobieranie rozmowy po chwilowym błędzie. Panel kampanii ogranicza równoczesne odczyty stanu emisji. Harmonogram reklamy działa osobno.
+- Po błędzie inicjalizacji sprawdź etap i kod. Tryb awaryjny wstrzymuje automatyczne ładowanie źródeł i chroni uszkodzone ustawienia przed nadpisaniem. Raporty ukrywają dodatkowe adresy i klucze transmisji.
+
+Testy regresji wykorzystują konta symulowane i lokalne wyjścia. Przed transmisją sprawdź urządzenia, podgląd i zgody na swoim koncie.
+
+---
+
 ## DaCrew Help Desk 2.8.15 • Moje reklamy i kampanie sponsorów
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.15/DaCrew-Setup-BETA-testy-2.8.15-Windows-x64.exe)
