@@ -1,5 +1,26 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.22
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.22/DaCrew-Setup-BETA-testy-2.8.22-Windows-x64.exe)
+
+- Wszystkie 31 kolekcji czatu obsługuje do 12 wpisów. Opcja „Od góry” zachowuje najnowszą wiadomość. Skala, kolor i krycie tła działają niezależnie od krycia tekstu.
+- Odliczanie planszy rozpoczyna się w programie, również po starcie transmisji. Podgląd sceny nie skraca odliczania. Oba kadry korzystają z jednego zegara.
+- Aktywność pokazuje ograniczenia wspólnego obrazu Twitch, stan osłony, wstrzymaną kolejkę i wyłączenie alertów na scenie. Ten sam alert nie zostanie dodany drugi raz do kolejki.
+- Test dźwięku alertu można usłyszeć lokalnie poza nagrywaniem i transmisją, gdy nie jest przechwytywany dźwięk aplikacji ani pulpitu.
+- Szybkie napisy wcześniej zamykają krótkie frazy. Poprawiliśmy rozpoznawanie polskich poleceń powtórki i filtrowanie cytowanych komend SHOT.
+- Ograniczyliśmy ponowne rysowanie statycznego czatu i ramek kamer oraz odświeżanie studia przy wczytywaniu galerii.
+
+Testy lokalne korzystały z symulowanych zdarzeń i wyjść bez nadawania na platformy. Odbiór alertów zależy od uprawnień i subskrypcji zdarzeń. Stan sprawdzisz w Aktywności.
+
+Obsługa prezentów KICKs wymaga osobnego wdrożenia po stronie serwera. Dostępne typy zdarzeń sprawdzisz w Aktywności.
+
+SHA-256 instalatora Windows x64 (beta)
+
+`80d177eb7ed2d341b0c1bb13a322d50ccb39f20eba3c61c2ca72b44bd01c36f3`
+
+---
+
 ## DaCrew Help Desk 2.8.21 • Galeria DaCrew
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.21/DaCrew-Setup-BETA-testy-2.8.21-Windows-x64.exe)
