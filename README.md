@@ -1,5 +1,22 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.21 • Galeria DaCrew
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.21/DaCrew-Setup-BETA-testy-2.8.21-Windows-x64.exe)
+
+- W studiu otwórz Narzędzia → Galeria DaCrew. Wybierz jedną z 31 kolekcji, w tym DaCrew Original, Cyberpunk Tokyo, Esport Elite i Luxury Minimal. Szukaj po nazwie lub filtruj według stylu.
+- Kliknij miniaturę, wpisz nick i wybierz element. Do sceny dodasz planszę startową, przerwę, zakończenie, wizytówkę, ramkę kamery, partnera i czat. We właściwościach planszy zmienisz tekst i odliczanie. Wpisz 0, żeby pokazać dopisek.
+- Brand Studio dodaje cztery sceny z wybraną kolekcją. Zapisane warstwy z poprzednich wersji zachowują dotychczasowe wzory.
+- Wygląd alertów ustawisz dla każdej sceny osobno. W Aktywności wybierz dźwięk z kolekcji. Własne multimedia alertu mają pierwszeństwo. Podgląd w galerii korzysta z przykładowych danych.
+- Dopasowane przejście można ustawić globalnie lub dla wybranych scen. Dźwięk przejścia włączysz w jego ustawieniach.
+
+Beta dla Windows x64. Czat i alerty w galerii sprawdzono na symulowanych zdarzeniach. Nowe oprawy działają bezpośrednio w studiu DaCrew.
+
+SHA-256 instalatora  
+`cab8edb2389a6df8192362a8aacdcc3ab38ce2c3b7fe7111a7d51d4e4239e68a`
+
+---
+
 ## DaCrew Help Desk 2.8.19 • Stabilność studia i alertów
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.19/DaCrew-Setup-BETA-testy-2.8.19-Windows-x64.exe)
