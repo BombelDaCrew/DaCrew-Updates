@@ -1,0 +1,30 @@
+name: Windows x64 • DaCrew 2.8.23
+on:
+  push:
+    branches: [stage-2.8.23-studio]
+permissions:
+  contents: read
+env:
+  SETUP: DaCrew-Setup-BETA-testy-2.8.23-Windows-x64.exe
+  SHA: '06c91fc52e36e8f946c29d5ab63b7415b1dbc3f9392f303c30ac23c11258e25f'
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Attach verified files to draft only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git init -q .
+          git fetch -q --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git -c core.autocrlf=false checkout FETCH_HEAD -- package.01 package.02 dacrew.json PIERWSZE-URUCHOMIENIE.txt DaCrew-AI-Instrukcja.txt
+          cat package.01 package.02 > "$SETUP"
+          echo "$SHA  $SETUP" | sha256sum -c
+          echo "2f0785dfe0e558155c2e7ff818ca7571444db86c922c793d4eb4bcf8cfa1582b  dacrew.json" | sha256sum -c
+          echo "2f2966edd8ced3b06a7bfba8de57407196a06437e0998a52bb34d3438a0acb91  PIERWSZE-URUCHOMIENIE.txt" | sha256sum -c
+          echo "1989e73f71031a2e9b3e4615e93c2fb5f28450d249fbb5d2c7f31abcf9d8b39c  DaCrew-AI-Instrukcja.txt" | sha256sum -c
+          test "$(gh release view v2.8.23 --repo "$GITHUB_REPOSITORY" --json isDraft -q .isDraft)" = true
+          gh release upload v2.8.23 --repo "$GITHUB_REPOSITORY" "$SETUP" dacrew.json PIERWSZE-URUCHOMIENIE.txt DaCrew-AI-Instrukcja.txt
