@@ -1,5 +1,22 @@
 # DaCrew Help Desk
 
+## DaCrew Help Desk 2.8.23 • 100 kolekcji w ruchu
+
+[Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.23/DaCrew-Setup-BETA-testy-2.8.23-Windows-x64.exe)
+
+- W studiu otwórz Narzędzia → Galeria DaCrew. Dodaliśmy 69 kolekcji w 23 rodzinach. Wśród nich są animowane miasta, rysunkowe maskotki, pikselowe światy, winyle i pejzaże.
+- Filtr „Nowe” pokazuje pozycje 32–100. Szukaj po numerze lub nazwie, także bez polskich znaków. Najedź na miniaturę lub wybierz ją klawiszem Tab, aby zobaczyć ruch.
+- Nowe plansze startu, przerwy i końca mają osobne kompozycje dla poziomu i pionu. Dopasuj nick, tekst i kolor we właściwościach. Ruchome detale pojawiają się także na ramkach kamery, wizytówkach, planszach partnera, czacie i alertach.
+- W nowych kolekcjach znajdziesz 12 układów przejść, w tym migawkę, rozsypujące się piksele, pasy i falę. Wybierz Przejście → Ustaw przejście. Indywidualne ustawienie sceny nadal ma pierwszeństwo.
+- Dotychczasowe 31 kolekcji, w tym DaCrew Original, zachowuje swoją numerację. Nie trzeba ponownie dodawać ich do scen.
+
+Beta dla Windows x64. Podglądy czatu i alertów sprawdzono na symulowanych zdarzeniach.
+
+SHA-256 instalatora  
+`06c91fc52e36e8f946c29d5ab63b7415b1dbc3f9392f303c30ac23c11258e25f`
+
+---
+
 ## DaCrew Help Desk 2.8.22
 
 [Pobierz instalator Windows x64](https://github.com/BombelDaCrew/DaCrew-Updates/releases/download/v2.8.22/DaCrew-Setup-BETA-testy-2.8.22-Windows-x64.exe)
